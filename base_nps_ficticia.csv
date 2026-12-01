@@ -1,0 +1,1251 @@
+﻿id_respuesta,fecha_respuesta,audiencia,provincia,puntaje,grupo_nps,motivo,tema_motivo,comentario,tema_comentario,sentimiento,encuesta_completa
+R0001,2026-02-01 08:02:46,Activo,Salta,10,Promotor,Puedo transferir mis dólares fácilmente,Transferencias,Pude comprar a último momento antes de viajar.,Disponibilidad y agilidad,Positivo,Sí
+R0002,2026-02-01 08:04:16,Activo,Sin dato,10,Promotor,El precio de compra o venta me parece adecuado,Precio,"Todo instantáneo, sin demoras.",Disponibilidad y agilidad,Positivo,No
+R0003,2026-02-01 08:39:32,No convertido,Santiago Del Estero,5,Detractor,Por el precio de compra o venta,Precio,No me dejaron operar y no me dijeron por qué.,Seguridad y normativa,Negativo,No
+R0004,2026-02-01 08:59:28,No convertido,Cordoba,9,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,Transferir a otro banco fue rápido y sin problemas.,Disponibilidad y agilidad,Positivo,Sí
+R0005,2026-02-01 09:49:13,Activo,Buenos Aires,10,Promotor,El precio de compra o venta me parece adecuado,Precio,Conviene más que en el banco.,Propuesta de valor y precio,Positivo,Sí
+R0006,2026-02-01 09:53:13,Churn,Cordoba,10,Promotor,Puedo transferir mis dólares fácilmente,Transferencias,,,,No
+R0007,2026-02-01 10:26:10,Churn,Rio Negro,10,Promotor,El precio de compra o venta me parece adecuado,Precio,Buena cotización y sin comisiones raras.,Propuesta de valor y precio,Positivo,Sí
+R0008,2026-02-01 10:35:03,Churn,San Juan,9,Promotor,,,,,,No
+R0009,2026-02-01 10:50:32,Churn,Salta,9,Promotor,,,,,,No
+R0010,2026-02-01 10:59:35,Activo,Corrientes,9,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,Transferir a otro banco fue rápido y sin problemas.,Disponibilidad y agilidad,Positivo,Sí
+R0011,2026-02-01 11:39:52,No convertido,Sin dato,10,Promotor,Puedo transferir mis dólares fácilmente,Transferencias,,,,No
+R0012,2026-02-01 11:48:17,Activo,Cordoba,10,Promotor,Es la mejor opción para comprar o vender dólares,Precio,,,,Sí
+R0013,2026-02-01 12:03:37,No convertido,Santa Cruz,10,Promotor,Es la mejor opción para comprar o vender dólares,Precio,Buena cotización y sin comisiones raras.,Propuesta de valor y precio,Positivo,Sí
+R0014,2026-02-01 12:20:59,Activo,Buenos Aires,10,Promotor,,,,,,No
+R0015,2026-02-01 12:34:31,Churn,Cordoba,10,Promotor,El precio de compra o venta me parece adecuado,Precio,"La acreditación es inmediata, eso es lo mejor.",Disponibilidad y agilidad,Positivo,Sí
+R0016,2026-02-01 12:52:48,Activo,Cordoba,7,Pasivo,Brindarme una opción para generar rendimientos con mis dólares,Rendimientos en USD,Sería bueno poder comprar otras monedas además del dólar.,Evolución del producto,Neutro,Sí
+R0017,2026-02-01 12:55:18,Churn,Corrientes,9,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,,,,No
+R0018,2026-02-01 13:13:40,No convertido,Cordoba,10,Promotor,Es la mejor opción para comprar o vender dólares,Precio,Buena cotización y sin comisiones raras.,Propuesta de valor y precio,Positivo,Sí
+R0019,2026-02-01 14:13:32,Activo,Cordoba,10,Promotor,Es la mejor opción para comprar o vender dólares,Precio,,,,No
+R0020,2026-02-01 14:44:40,Churn,Salta,10,Promotor,,,,,,No
+R0021,2026-02-01 15:08:37,Activo,Santa Fe,8,Pasivo,Mejorar el precio de compra o venta,Precio,La transferencia tardó más de lo esperado.,Disponibilidad y agilidad,Negativo,Sí
+R0022,2026-02-01 15:52:43,Activo,Santa Fe,10,Promotor,Es la mejor opción para comprar o vender dólares,Precio,,,,Sí
+R0023,2026-02-01 15:55:46,Churn,CABA,1,Detractor,Mis dólares tardaron en acreditarse en mi cuenta,Acreditación,,,,No
+R0024,2026-02-01 15:59:55,Activo,Santiago Del Estero,10,Promotor,El precio de compra o venta me parece adecuado,Precio,Buena cotización y sin comisiones raras.,Propuesta de valor y precio,Positivo,Sí
+R0025,2026-02-01 16:05:18,Churn,Cordoba,10,Promotor,Es la mejor opción para comprar o vender dólares,Precio,Transferir a otro banco fue rápido y sin problemas.,Disponibilidad y agilidad,Positivo,Sí
+R0026,2026-02-01 16:32:56,Activo,Tucuman,9,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,"La acreditación es inmediata, eso es lo mejor.",Disponibilidad y agilidad,Positivo,Sí
+R0027,2026-02-01 16:35:25,Activo,Cordoba,9,Promotor,El precio de compra o venta me parece adecuado,Precio,"Depende del día, comparo antes de comprar.",Propuesta de valor y precio,Neutro,Sí
+R0028,2026-02-01 16:45:17,Churn,Cordoba,8,Pasivo,Solucionar mis problemas a la hora de vender mis dólares,Compra y venta,,,,No
+R0029,2026-02-01 17:17:15,No convertido,Neuquen,10,Promotor,El precio de compra o venta me parece adecuado,Precio,"Antes esperaba un día con el MEP, acá es inmediato.",Disponibilidad y agilidad,Positivo,Sí
+R0030,2026-02-01 17:17:54,Activo,Buenos Aires,8,Pasivo,Brindarme una opción para generar rendimientos con mis dólares,Rendimientos en USD,La transferencia tardó más de lo esperado.,Disponibilidad y agilidad,Negativo,Sí
+R0031,2026-02-01 17:39:59,Activo,Cordoba,10,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,"La acreditación es inmediata, eso es lo mejor.",Disponibilidad y agilidad,Positivo,Sí
+R0032,2026-02-01 17:52:24,Churn,Cordoba,7,Pasivo,Brindarme una opción para generar rendimientos con mis dólares,Rendimientos en USD,Tuve una demora en la acreditación y nadie me avisó.,Disponibilidad y agilidad,Negativo,Sí
+R0033,2026-02-01 18:40:24,Activo,Santa Fe,10,Promotor,,,Ok.,Sin tema,Neutro,Sí
+R0034,2026-02-01 19:18:09,Activo,Corrientes,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"Muy fácil de usar, en pocos pasos compré.",UX y experiencia operativa,Positivo,Sí
+R0035,2026-02-01 19:35:24,Activo,Capital Federal,9,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"Es muy cómoda de usar, sin vueltas.",UX y experiencia operativa,Positivo,Sí
+R0036,2026-02-01 19:37:09,No convertido,Cordoba,3,Detractor,Tuve problemas para comprar mis dólares,Compra y venta,El cambio de precio entre el inicio y el final de la operación me confundió.,UX y experiencia operativa,Negativo,Sí
+R0037,2026-02-01 19:40:20,Churn,Cordoba,9,Promotor,El precio de compra o venta me parece adecuado,Precio,Buena cotización y sin comisiones raras.,Propuesta de valor y precio,Positivo,Sí
+R0038,2026-02-01 20:19:06,No convertido,Neuquen,0,Detractor,,,,,,No
+R0039,2026-02-01 21:43:46,Activo,Cordoba,7,Pasivo,Evitar demoras en la acreditación de mis dólares,Acreditación,,,,No
+R0040,2026-02-01 21:51:48,Activo,Mendoza,10,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,,,,No
+R0041,2026-02-02 08:01:29,Activo,Buenos Aires,9,Promotor,Puedo vender dólares fácilmente en la app,Compra y venta,Comprar dólares nunca fue tan sencillo.,UX y experiencia operativa,Positivo,Sí
+R0042,2026-02-02 08:18:30,Activo,Cordoba,9,Promotor,,,"Todo instantáneo, sin demoras.",Disponibilidad y agilidad,Positivo,Sí
+R0043,2026-02-02 08:27:08,Activo,Santa Fe,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"Práctica y fácil, la recomiendo siempre.",UX y experiencia operativa,Positivo,Sí
+R0044,2026-02-02 08:44:04,Activo,Chubut,6,Detractor,No me brindan una opción para generar rendimientos en dólares,Rendimientos en USD,"Los dólares quedan quietos, no generan nada.",Evolución del producto,Negativo,Sí
+R0045,2026-02-02 09:04:38,Activo,Entre Rios,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,Me gusta lo simple que es el proceso de compra.,UX y experiencia operativa,Positivo,Sí
+R0046,2026-02-02 09:46:24,Churn,Neuquen,10,Promotor,,,,,,No
+R0047,2026-02-02 10:04:47,Churn,CABA,10,Promotor,El precio de compra o venta me parece adecuado,Precio,Nada para agregar.,Sin tema,Neutro,Sí
+R0048,2026-02-02 10:28:51,Activo,Tucuman,10,Promotor,Es la mejor opción para comprar o vender dólares,Precio,,,,No
+R0049,2026-02-02 10:53:19,Churn,Santa Fe,9,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"Práctica y fácil, la recomiendo siempre.",UX y experiencia operativa,Positivo,Sí
+R0050,2026-02-02 10:58:01,Churn,Cordoba,9,Promotor,El precio de compra o venta me parece adecuado,Precio,Conviene más que en el banco.,Propuesta de valor y precio,Positivo,Sí
+R0051,2026-02-02 11:01:19,No convertido,Cordoba,8,Pasivo,Mejorar el precio de compra o venta,Precio,"Precio razonable, nada especial.",Propuesta de valor y precio,Neutro,Sí
+R0052,2026-02-02 11:01:52,Activo,Buenos Aires,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,Comprar dólares nunca fue tan sencillo.,UX y experiencia operativa,Positivo,Sí
+R0053,2026-02-02 11:07:32,No convertido,Cordoba,8,Pasivo,Solucionar los problemas para transferir mis dólares,Transferencias,La operación quedó pendiente un buen rato.,Disponibilidad y agilidad,Negativo,Sí
+R0054,2026-02-02 12:29:26,Activo,Santa Fe,8,Pasivo,Brindarme una opción para generar rendimientos con mis dólares,Rendimientos en USD,Sería útil poder invertir los dólares desde la app.,Evolución del producto,Neutro,Sí
+R0055,2026-02-02 12:31:37,Activo,Cordoba,8,Pasivo,Brindarme una opción para extraer mis dólares,Extracción,Falta una cuenta remunerada en dólares.,Evolución del producto,Neutro,Sí
+R0056,2026-02-02 12:48:24,Churn,San Juan,10,Promotor,Puedo vender dólares fácilmente en la app,Compra y venta,,,,No
+R0057,2026-02-02 12:49:59,Churn,Chubut,10,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,"Antes esperaba un día con el MEP, acá es inmediato.",Disponibilidad y agilidad,Positivo,No
+R0058,2026-02-02 13:09:09,Activo,Cordoba,10,Promotor,Es la mejor opción para comprar o vender dólares,Precio,Buena cotización y sin comisiones raras.,Propuesta de valor y precio,Positivo,Sí
+R0059,2026-02-02 13:21:37,No convertido,Tucuman,10,Promotor,Puedo transferir mis dólares fácilmente,Transferencias,Pude comprar a último momento antes de viajar.,Disponibilidad y agilidad,Positivo,Sí
+R0060,2026-02-02 14:22:17,Churn,Santiago Del Estero,10,Promotor,Puedo vender dólares fácilmente en la app,Compra y venta,"Es muy cómoda de usar, sin vueltas.",UX y experiencia operativa,Positivo,Sí
+R0061,2026-02-02 15:00:52,Activo,Cordoba,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,,,,No
+R0062,2026-02-02 16:10:01,Churn,Buenos Aires,10,Promotor,Es la mejor opción para comprar o vender dólares,Precio,Tienen mejor cotización que mi banco.,Propuesta de valor y precio,Positivo,Sí
+R0063,2026-02-02 17:47:16,Activo,Santa Fe,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,Comprar dólares nunca fue tan sencillo.,UX y experiencia operativa,Positivo,Sí
+R0064,2026-02-02 18:04:27,Activo,Santa Fe,5,Detractor,Por el precio de compra o venta,Precio,La cotización no es competitiva.,Propuesta de valor y precio,Negativo,Sí
+R0065,2026-02-02 18:13:04,No convertido,Santa Cruz,0,Detractor,,,,,,No
+R0066,2026-02-02 18:31:15,Churn,Neuquen,10,Promotor,Es la mejor opción para comprar o vender dólares,Precio,,,,No
+R0067,2026-02-02 18:52:35,Churn,Cordoba,10,Promotor,,,,,,No
+R0068,2026-02-02 19:04:43,Activo,Buenos Aires,10,Promotor,El precio de compra o venta me parece adecuado,Precio,Buena cotización y sin comisiones raras.,Propuesta de valor y precio,Positivo,Sí
+R0069,2026-02-02 19:59:17,Activo,Buenos Aires,10,Promotor,El precio de compra o venta me parece adecuado,Precio,Tienen mejor cotización que mi banco.,Propuesta de valor y precio,Positivo,Sí
+R0070,2026-02-02 20:37:05,Activo,Corrientes,10,Promotor,,,,,,No
+R0071,2026-02-02 20:42:34,Churn,Entre Rios,10,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,,,,No
+R0072,2026-02-02 20:54:34,Churn,Santa Fe,10,Promotor,El precio de compra o venta me parece adecuado,Precio,El precio es bueno comparado con otras apps.,Propuesta de valor y precio,Positivo,Sí
+R0073,2026-02-02 21:07:34,No convertido,Cordoba,10,Promotor,,,,,,No
+R0074,2026-02-02 21:09:02,Activo,San Juan,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"Todo muy intuitivo, lo hice desde el celular en un minuto.",UX y experiencia operativa,Positivo,Sí
+R0075,2026-02-02 21:12:55,Activo,Cordoba,9,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,Me gusta lo simple que es el proceso de compra.,UX y experiencia operativa,Positivo,Sí
+R0076,2026-02-02 21:24:51,Churn,Buenos Aires,10,Promotor,,,,,,No
+R0077,2026-02-02 22:02:20,Churn,Cordoba,10,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,,,,No
+R0078,2026-02-02 22:16:32,Activo,Neuquen,4,Detractor,No me brindan una opción para generar rendimientos en dólares,Rendimientos en USD,No puedo extraer mis dólares en efectivo.,Evolución del producto,Negativo,Sí
+R0079,2026-02-03 08:26:19,Activo,Cordoba,10,Promotor,,,,,,No
+R0080,2026-02-03 08:32:15,Activo,La Rioja,10,Promotor,,,,,,No
+R0081,2026-02-03 08:32:53,Activo,Catamarca,10,Promotor,Puedo transferir mis dólares fácilmente,Transferencias,"Rapidísimo, compré y transferí en el momento.",Disponibilidad y agilidad,Positivo,Sí
+R0082,2026-02-03 09:53:05,Activo,Cordoba,9,Promotor,Puedo transferir mis dólares fácilmente,Transferencias,"La app es clara y simple, no hace falta saber de finanzas.",UX y experiencia operativa,Positivo,Sí
+R0083,2026-02-03 11:08:58,Churn,Mendoza,10,Promotor,Puedo vender dólares fácilmente en la app,Compra y venta,"Excelente experiencia, todo claro y ordenado.",UX y experiencia operativa,Positivo,Sí
+R0084,2026-02-03 11:10:55,Activo,Santa Fe,10,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,Pude comprar a último momento antes de viajar.,Disponibilidad y agilidad,Positivo,Sí
+R0085,2026-02-03 11:19:44,Activo,Buenos Aires,3,Detractor,,,,,,No
+R0086,2026-02-03 11:32:39,Activo,Buenos Aires,10,Promotor,El precio de compra o venta me parece adecuado,Precio,El precio es bueno comparado con otras apps.,Propuesta de valor y precio,Positivo,Sí
+R0087,2026-02-03 11:37:43,Sin dato,CABA,2,Detractor,,,,,,No
+R0088,2026-02-03 11:51:42,No convertido,CABA,7,Pasivo,Brindarme una opción para generar rendimientos con mis dólares,Rendimientos en USD,"Sumaría una opción de inversión en dólares, como un fondo.",Evolución del producto,Neutro,Sí
+R0089,2026-02-03 12:20:41,Churn,Neuquen,10,Promotor,,,,,,No
+R0090,2026-02-03 12:34:01,Activo,Buenos Aires,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"Práctica y fácil, la recomiendo siempre.",UX y experiencia operativa,Positivo,Sí
+R0091,2026-02-03 12:46:29,Churn,Chaco,10,Promotor,Puedo vender dólares fácilmente en la app,Compra y venta,,,,No
+R0092,2026-02-03 12:49:22,Activo,Cordoba,10,Promotor,Puedo vender dólares fácilmente en la app,Compra y venta,"Todo muy intuitivo, lo hice desde el celular en un minuto.",UX y experiencia operativa,Positivo,Sí
+R0093,2026-02-03 13:00:42,Churn,Buenos Aires,10,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,"La acreditación es inmediata, eso es lo mejor.",Disponibilidad y agilidad,Positivo,Sí
+R0094,2026-02-03 13:08:09,Churn,Buenos Aires,0,Detractor,Por el precio de compra o venta,Precio,La cotización no es competitiva.,Propuesta de valor y precio,Negativo,Sí
+R0095,2026-02-03 13:12:02,Activo,Salta,7,Pasivo,Brindarme una opción para generar rendimientos con mis dólares,Rendimientos en USD,,,,Sí
+R0096,2026-02-03 13:19:21,Activo,Mendoza,9,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"Práctica y fácil, la recomiendo siempre.",UX y experiencia operativa,Positivo,Sí
+R0097,2026-02-03 13:29:23,Churn,Santa Fe,9,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"Es muy cómoda de usar, sin vueltas.",UX y experiencia operativa,Positivo,No
+R0098,2026-02-03 13:42:07,Activo,Buenos Aires,10,Promotor,Puedo vender dólares fácilmente en la app,Compra y venta,,,,Sí
+R0099,2026-02-03 13:46:03,Activo,Cordoba,10,Promotor,,,,,,No
+R0100,2026-02-03 13:54:05,Activo,Cordoba,6,Detractor,Mis dólares tardaron en acreditarse en mi cuenta,Acreditación,El cambio de precio entre el inicio y el final de la operación me confundió.,UX y experiencia operativa,Negativo,Sí
+R0101,2026-02-03 13:57:46,Churn,Cordoba,8,Pasivo,Brindarme una opción para extraer mis dólares,Extracción,La operación quedó pendiente un buen rato.,Disponibilidad y agilidad,Negativo,Sí
+R0102,2026-02-03 14:07:20,Churn,Tucuman,10,Promotor,El precio de compra o venta me parece adecuado,Precio,,,,No
+R0103,2026-02-03 14:28:11,Activo,Catamarca,10,Promotor,,,,,,No
+R0104,2026-02-03 14:31:06,Activo,Santiago Del Estero,9,Promotor,Puedo transferir mis dólares fácilmente,Transferencias,Transferir a otro banco fue rápido y sin problemas.,Disponibilidad y agilidad,Positivo,Sí
+R0105,2026-02-03 14:44:04,Activo,Cordoba,0,Detractor,Prefiero comprar o vender dólares en otra app o banco,Precio,En otras apps el dólar está más barato.,Propuesta de valor y precio,Negativo,Sí
+R0106,2026-02-03 14:57:30,No convertido,Corrientes,9,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"La app es clara y simple, no hace falta saber de finanzas.",UX y experiencia operativa,Positivo,Sí
+R0107,2026-02-03 15:11:52,Activo,Cordoba,10,Promotor,,,,,,No
+R0108,2026-02-03 15:17:34,No convertido,Chaco,10,Promotor,El precio de compra o venta me parece adecuado,Precio,Tienen mejor cotización que mi banco.,Propuesta de valor y precio,Positivo,Sí
+R0109,2026-02-03 16:49:44,Activo,Sin dato,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"Práctica y fácil, la recomiendo siempre.",UX y experiencia operativa,Positivo,Sí
+R0110,2026-02-03 17:32:00,Activo,Santa Fe,10,Promotor,,,,,,No
+R0111,2026-02-03 17:34:25,Activo,Tucuman,8,Pasivo,,,,,,No
+R0112,2026-02-03 18:30:43,Churn,Cordoba,9,Promotor,Es la mejor opción para comprar o vender dólares,Precio,Conviene más que en el banco.,Propuesta de valor y precio,Positivo,Sí
+R0113,2026-02-03 18:46:11,Churn,Tucuman,10,Promotor,Es la mejor opción para comprar o vender dólares,Precio,Buena cotización y sin comisiones raras.,Propuesta de valor y precio,Positivo,Sí
+R0114,2026-02-03 20:01:51,Activo,Santa Fe,5,Detractor,,,,,,No
+R0115,2026-02-03 20:20:47,No convertido,Chaco,9,Promotor,,,,,,No
+R0116,2026-02-03 21:09:57,Churn,Neuquen,9,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"Todo muy intuitivo, lo hice desde el celular en un minuto.",UX y experiencia operativa,Positivo,Sí
+R0117,2026-02-03 21:36:22,Churn,CABA,9,Promotor,,,,,,No
+R0118,2026-02-03 21:44:09,No convertido,Mendoza,3,Detractor,Por el precio de compra o venta,Precio,,,,No
+R0119,2026-02-03 21:46:56,Activo,Entre Rios,10,Promotor,,,"Me gustaría que sigan sumando funciones, vamos bien.",Evolución del producto,Positivo,Sí
+R0120,2026-02-03 22:01:50,Activo,Salta,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,,,,No
+R0121,2026-02-03 22:05:31,Activo,Salta,10,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,"La acreditación es inmediata, eso es lo mejor.",Disponibilidad y agilidad,Positivo,No
+R0122,2026-02-03 22:08:21,Activo,La Rioja,10,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,,,,No
+R0123,2026-02-03 22:14:56,Activo,Rio Negro,8,Pasivo,Mejorar el precio de compra o venta,Precio,La operación quedó pendiente un buen rato.,Disponibilidad y agilidad,Negativo,Sí
+R0124,2026-02-03 22:26:06,Activo,Rio Negro,8,Pasivo,Brindarme una opción para generar rendimientos con mis dólares,Rendimientos en USD,,,,No
+R0125,2026-02-03 22:44:07,Activo,Mendoza,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,Comprar dólares nunca fue tan sencillo.,UX y experiencia operativa,Positivo,Sí
+R0126,2026-02-03 22:53:46,Activo,Santa Fe,10,Promotor,El precio de compra o venta me parece adecuado,Precio,Tienen mejor cotización que mi banco.,Propuesta de valor y precio,Positivo,Sí
+R0127,2026-02-03 22:55:13,Activo,Buenos Aires,7,Pasivo,Mejorar el precio de compra o venta,Precio,"Depende del día, comparo antes de comprar.",Propuesta de valor y precio,Neutro,Sí
+R0128,2026-02-04 08:45:05,Churn,Buenos  Aires,0,Detractor,Por el precio de compra o venta,Precio,El spread es alto comparado con la competencia.,Propuesta de valor y precio,Negativo,Sí
+R0129,2026-02-04 08:49:44,No convertido,Buenos Aires,10,Promotor,Puedo transferir mis dólares fácilmente,Transferencias,,,,No
+R0130,2026-02-04 08:54:12,Activo,Chaco,10,Promotor,El precio de compra o venta me parece adecuado,Precio,Tienen mejor cotización que mi banco.,Propuesta de valor y precio,Positivo,Sí
+R0131,2026-02-04 09:21:37,Churn,Cordoba,8,Pasivo,Mejorar el precio de compra o venta,Precio,"Depende del día, comparo antes de comprar.",Propuesta de valor y precio,Neutro,Sí
+R0132,2026-02-04 09:23:28,No convertido,La Pampa,8,Pasivo,,,,,,No
+R0133,2026-02-04 09:29:01,Activo,Buenos Aires,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,Comprar dólares nunca fue tan sencillo.,UX y experiencia operativa,Positivo,Sí
+R0134,2026-02-04 09:34:09,Activo,Tucuman,10,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,Pude comprar a último momento antes de viajar.,Disponibilidad y agilidad,Positivo,Sí
+R0135,2026-02-04 09:41:40,Activo,Cordoba,10,Promotor,El precio de compra o venta me parece adecuado,Precio,"Se acreditó al instante, excelente.",Disponibilidad y agilidad,Positivo,Sí
+R0136,2026-02-04 10:24:16,Activo,Corrientes,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"Es muy cómoda de usar, sin vueltas.",UX y experiencia operativa,Positivo,Sí
+R0137,2026-02-04 10:26:28,Activo,Santa Fe,9,Promotor,El precio de compra o venta me parece adecuado,Precio,Conviene más que en el banco.,Propuesta de valor y precio,Positivo,Sí
+R0138,2026-02-04 10:55:56,No convertido,Buenos Aires,9,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"Práctica y fácil, la recomiendo siempre.",UX y experiencia operativa,Positivo,Sí
+R0139,2026-02-04 11:43:37,Activo,Cordoba,10,Promotor,El precio de compra o venta me parece adecuado,Precio,El precio es bueno comparado con otras apps.,Propuesta de valor y precio,Positivo,Sí
+R0140,2026-02-04 12:07:21,Activo,San Juan,10,Promotor,,,,,,No
+R0141,2026-02-04 12:25:34,Churn,Salta,10,Promotor,Puedo transferir mis dólares fácilmente,Transferencias,Pude comprar a último momento antes de viajar.,Disponibilidad y agilidad,Positivo,Sí
+R0142,2026-02-04 13:07:14,Churn,Neuquen,6,Detractor,Por el precio de compra o venta,Precio,,,,No
+R0143,2026-02-04 13:12:18,Activo,Cordoba,7,Pasivo,Mejorar el precio de compra o venta,Precio,,,,No
+R0144,2026-02-04 13:25:22,Activo,Tucuman,10,Promotor,El precio de compra o venta me parece adecuado,Precio,Ok.,Sin tema,Neutro,Sí
+R0145,2026-02-04 13:33:55,No convertido,Chaco,10,Promotor,El precio de compra o venta me parece adecuado,Precio,,,,Sí
+R0146,2026-02-04 13:35:25,Activo,Buenos Aires,5,Detractor,,,,,,No
+R0147,2026-02-04 14:02:26,Churn,Mendoza,10,Promotor,,,,,,No
+R0148,2026-02-04 14:47:57,Activo,Cordoba,8,Pasivo,Brindarme una opción para extraer mis dólares,Extracción,Estaría bueno que los dólares generen algún rendimiento.,Evolución del producto,Neutro,Sí
+R0149,2026-02-04 15:02:49,Activo,Chubut,10,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,"La acreditación es inmediata, eso es lo mejor.",Disponibilidad y agilidad,Positivo,Sí
+R0150,2026-02-04 15:13:49,Activo,Buenos Aires,10,Promotor,Puedo transferir mis dólares fácilmente,Transferencias,Pude comprar a último momento antes de viajar.,Disponibilidad y agilidad,Positivo,Sí
+R0151,2026-02-04 15:48:12,Activo,Cordoba,10,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,"Antes esperaba un día con el MEP, acá es inmediato.",Disponibilidad y agilidad,Positivo,No
+R0152,2026-02-04 15:49:17,No convertido,Sin dato,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"La app es clara y simple, no hace falta saber de finanzas.",UX y experiencia operativa,Positivo,Sí
+R0153,2026-02-04 15:56:46,Activo,Mendoza,10,Promotor,Puedo transferir mis dólares fácilmente,Transferencias,"Antes esperaba un día con el MEP, acá es inmediato.",Disponibilidad y agilidad,Positivo,Sí
+R0154,2026-02-04 16:02:34,Activo,Buenos Aires,10,Promotor,Es la mejor opción para comprar o vender dólares,Precio,,,,No
+R0155,2026-02-04 16:18:11,Activo,Santa Cruz,10,Promotor,Es la mejor opción para comprar o vender dólares,Precio,"El precio está bien, a veces otras apps están un poco mejor.",Propuesta de valor y precio,Neutro,Sí
+R0156,2026-02-04 16:44:08,Churn,Chubut,10,Promotor,Es la mejor opción para comprar o vender dólares,Precio,,,,No
+R0157,2026-02-04 16:55:41,Activo,Mendoza,8,Pasivo,,,,,,No
+R0158,2026-02-04 17:09:03,Churn,Buenos Aires,10,Promotor,Es la mejor opción para comprar o vender dólares,Precio,,,,No
+R0159,2026-02-04 17:31:05,Activo,Salta,8,Pasivo,Brindarme una opción para extraer mis dólares,Extracción,La transferencia tardó más de lo esperado.,Disponibilidad y agilidad,Negativo,Sí
+R0160,2026-02-04 17:35:26,No convertido,Chubut,10,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,"Todo instantáneo, sin demoras.",Disponibilidad y agilidad,Positivo,Sí
+R0161,2026-02-04 17:51:40,Activo,CABA,10,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,"Rapidísimo, compré y transferí en el momento.",Disponibilidad y agilidad,Positivo,Sí
+R0162,2026-02-04 17:51:41,Churn,Buenos Aires,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,,,,No
+R0163,2026-02-04 18:09:51,Activo,Corrientes,10,Promotor,Es la mejor opción para comprar o vender dólares,Precio,Pude comprar a último momento antes de viajar.,Disponibilidad y agilidad,Positivo,Sí
+R0164,2026-02-04 18:10:17,Churn,Buenos Aires,7,Pasivo,Prefiero comprar o vender dólares en otra app o banco,Precio,,,,No
+R0165,2026-02-04 18:47:36,Churn,Mendoza,7,Pasivo,Brindarme una opción para generar rendimientos con mis dólares,Rendimientos en USD,Estaría bueno que los dólares generen algún rendimiento.,Evolución del producto,Neutro,Sí
+R0166,2026-02-04 19:04:39,Churn,Neuquen,10,Promotor,,,,,,No
+R0167,2026-02-04 19:35:07,Activo,Chaco,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"Todo muy intuitivo, lo hice desde el celular en un minuto.",UX y experiencia operativa,Positivo,Sí
+R0168,2026-02-04 19:48:52,Churn,Buenos Aires,7,Pasivo,Brindarme una opción para extraer mis dólares,Extracción,Estaría bueno que los dólares generen algún rendimiento.,Evolución del producto,Neutro,Sí
+R0169,2026-02-04 19:56:25,Activo,Rio Negro,9,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,,,,No
+R0170,2026-02-04 20:14:27,Churn,Buenos Aires,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,,,,No
+R0171,2026-02-04 20:25:52,Churn,Buenos Aires,0,Detractor,No puedo extraer mis dólares,Extracción,Sin rendimientos no tiene sentido dejar los dólares acá.,Evolución del producto,Negativo,Sí
+R0172,2026-02-04 20:49:56,Activo,Rio Negro,10,Promotor,El precio de compra o venta me parece adecuado,Precio,Conviene más que en el banco.,Propuesta de valor y precio,Positivo,Sí
+R0173,2026-02-04 20:54:30,Churn,Santa Fe,9,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,,,,No
+R0174,2026-02-04 21:17:54,Activo,Buenos Aires,1,Detractor,Prefiero comprar o vender dólares en otra app o banco,Precio,La cotización no es competitiva.,Propuesta de valor y precio,Negativo,Sí
+R0175,2026-02-04 21:23:43,No convertido,Tucuman,5,Detractor,No puedo extraer mis dólares,Extracción,,,,No
+R0176,2026-02-04 21:28:00,Activo,Cordoba,9,Promotor,,,,,,No
+R0177,2026-02-04 21:42:57,Churn,Cordoba,10,Promotor,El precio de compra o venta me parece adecuado,Precio,Ok.,Sin tema,Neutro,Sí
+R0178,2026-02-04 21:58:08,Activo,Buenos Aires,10,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,"Todo instantáneo, sin demoras.",Disponibilidad y agilidad,Positivo,Sí
+R0179,2026-02-04 22:15:03,Churn,Corrientes,7,Pasivo,Evitar demoras en la acreditación de mis dólares,Acreditación,El cambio de precio entre el inicio y el final de la operación me confundió.,UX y experiencia operativa,Negativo,Sí
+R0180,2026-02-04 22:23:47,Activo,Cordoba,9,Promotor,,,,,,No
+R0181,2026-02-04 22:33:51,Activo,Tierra Del Fuego,9,Promotor,Puedo vender dólares fácilmente en la app,Compra y venta,Me gusta lo simple que es el proceso de compra.,UX y experiencia operativa,Positivo,Sí
+R0182,2026-02-04 22:38:59,Churn,Neuquen,10,Promotor,Puedo vender dólares fácilmente en la app,Compra y venta,,,,No
+R0183,2026-02-04 22:49:13,Activo,Chubut,10,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,"Antes esperaba un día con el MEP, acá es inmediato.",Disponibilidad y agilidad,Positivo,Sí
+R0184,2026-02-05 08:08:29,No convertido,Mendoza,10,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,"Rapidísimo, compré y transferí en el momento.",Disponibilidad y agilidad,Positivo,Sí
+R0185,2026-02-05 08:21:19,Activo,Cordoba,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"Es muy cómoda de usar, sin vueltas.",UX y experiencia operativa,Positivo,Sí
+R0186,2026-02-05 08:55:51,Churn,Buenos Aires,8,Pasivo,Brindarme una opción para extraer mis dólares,Extracción,La operación quedó pendiente un buen rato.,Disponibilidad y agilidad,Negativo,Sí
+R0187,2026-02-05 09:04:34,Activo,Chaco,10,Promotor,Puedo vender dólares fácilmente en la app,Compra y venta,"Muy fácil de usar, en pocos pasos compré.",UX y experiencia operativa,Positivo,Sí
+R0188,2026-02-05 09:06:53,Activo,Catamarca,10,Promotor,Puedo transferir mis dólares fácilmente,Transferencias,"Antes esperaba un día con el MEP, acá es inmediato.",Disponibilidad y agilidad,Positivo,Sí
+R0189,2026-02-05 09:10:00,No convertido,Jujuy,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"Excelente experiencia, todo claro y ordenado.",UX y experiencia operativa,Positivo,Sí
+R0190,2026-02-05 10:12:02,Activo,Mendoza,10,Promotor,Puedo transferir mis dólares fácilmente,Transferencias,"Todo instantáneo, sin demoras.",Disponibilidad y agilidad,Positivo,Sí
+R0191,2026-02-05 10:13:08,Activo,Cordoba,10,Promotor,El precio de compra o venta me parece adecuado,Precio,El precio es bueno comparado con otras apps.,Propuesta de valor y precio,Positivo,Sí
+R0192,2026-02-05 10:18:12,Activo,Tucuman,10,Promotor,El precio de compra o venta me parece adecuado,Precio,,,,No
+R0193,2026-02-05 10:26:35,Activo,Rio Negro,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,,,,Sí
+R0194,2026-02-05 10:31:12,No convertido,Cordoba,8,Pasivo,,,,,,No
+R0195,2026-02-05 10:46:39,Activo,Chaco,8,Pasivo,Solucionar los problemas para transferir mis dólares,Transferencias,,,,No
+R0196,2026-02-05 10:52:13,Activo,Chaco,10,Promotor,,,Ok.,Sin tema,Neutro,Sí
+R0197,2026-02-05 11:25:25,Activo,Neuquen,9,Promotor,,,,,,No
+R0198,2026-02-05 11:30:17,Activo,Mendoza,4,Detractor,No me brindan una opción para generar rendimientos en dólares,Rendimientos en USD,Me bloquearon la cuenta sin explicación.,Seguridad y normativa,Negativo,Sí
+R0199,2026-02-05 11:33:53,Activo,La Rioja,6,Detractor,Por el precio de compra o venta,Precio,Me pidieron justificar ingresos por un monto chico.,Seguridad y normativa,Negativo,Sí
+R0200,2026-02-05 11:38:14,Activo,Buenos Aires,10,Promotor,,,,,,No
+R0201,2026-02-05 11:39:14,Activo,Rio Negro,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,Comprar dólares nunca fue tan sencillo.,UX y experiencia operativa,Positivo,Sí
+R0202,2026-02-05 11:52:01,Churn,Rio Negro,10,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,Pude comprar a último momento antes de viajar.,Disponibilidad y agilidad,Positivo,Sí
+R0203,2026-02-05 12:05:52,Activo,Rio Negro,9,Promotor,Es la mejor opción para comprar o vender dólares,Precio,Nada para agregar.,Sin tema,Neutro,No
+R0204,2026-02-05 12:10:18,Activo,Buenos Aires,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,Me gusta lo simple que es el proceso de compra.,UX y experiencia operativa,Positivo,Sí
+R0205,2026-02-05 12:12:48,Churn,San  Juan,7,Pasivo,Brindarme una opción para extraer mis dólares,Extracción,"Sumaría una opción de inversión en dólares, como un fondo.",Evolución del producto,Neutro,Sí
+R0206,2026-02-05 12:34:50,Churn,Misiones,10,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,Pude comprar a último momento antes de viajar.,Disponibilidad y agilidad,Positivo,Sí
+R0207,2026-02-05 13:05:31,Activo,Mendoza,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"La app es clara y simple, no hace falta saber de finanzas.",UX y experiencia operativa,Positivo,No
+R0208,2026-02-05 13:18:00,No convertido,Cordoba,4,Detractor,,,,,,No
+R0209,2026-02-05 13:39:29,Activo,Cordoba,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,,,,No
+R0210,2026-02-05 13:59:42,Churn,Jujuy,10,Promotor,Es la mejor opción para comprar o vender dólares,Precio,Sin comentarios.,Sin tema,Neutro,Sí
+R0211,2026-02-05 14:00:58,Churn,Rio Negro,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,Me gusta lo simple que es el proceso de compra.,UX y experiencia operativa,Positivo,Sí
+R0212,2026-02-05 14:14:56,Activo,Cordoba,10,Promotor,,,,,,No
+R0213,2026-02-05 14:22:23,Activo,Cordoba,0,Detractor,Tuve problemas para comprar mis dólares,Compra y venta,Es más caro que en otras billeteras.,Propuesta de valor y precio,Negativo,Sí
+R0214,2026-02-05 14:24:25,Activo,Mendoza,10,Promotor,,,,,,No
+R0215,2026-02-05 14:34:32,Activo,Neuquen,8,Pasivo,Mejorar el precio de compra o venta,Precio,Estaría bueno que los dólares generen algún rendimiento.,Evolución del producto,Neutro,Sí
+R0216,2026-02-05 14:58:12,No convertido,Buenos Aires,8,Pasivo,Mejorar el precio de compra o venta,Precio,"Precio razonable, nada especial.",Propuesta de valor y precio,Neutro,Sí
+R0217,2026-02-05 14:58:30,Activo,San Juan,10,Promotor,Puedo vender dólares fácilmente en la app,Compra y venta,"Práctica y fácil, la recomiendo siempre.",UX y experiencia operativa,Positivo,Sí
+R0218,2026-02-05 15:27:03,Churn,Cordoba,8,Pasivo,Brindarme una opción para extraer mis dólares,Extracción,,,,No
+R0219,2026-02-05 15:39:01,No convertido,CABA,5,Detractor,Prefiero comprar o vender dólares en otra app o banco,Precio,Es más caro que en otras billeteras.,Propuesta de valor y precio,Negativo,Sí
+R0220,2026-02-05 17:03:01,Activo,San Juan,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"Todo muy intuitivo, lo hice desde el celular en un minuto.",UX y experiencia operativa,Positivo,Sí
+R0221,2026-02-05 17:17:42,Activo,Mendoza,10,Promotor,Es la mejor opción para comprar o vender dólares,Precio,Ok.,Sin tema,Neutro,Sí
+R0222,2026-02-05 17:28:58,Churn,Santa Fe,9,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,Transferir a otro banco fue rápido y sin problemas.,Disponibilidad y agilidad,Positivo,Sí
+R0223,2026-02-05 17:41:17,Activo,Cordoba,10,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,"Se acreditó al instante, excelente.",Disponibilidad y agilidad,Positivo,Sí
+R0224,2026-02-05 18:00:44,Churn,Santa Cruz,10,Promotor,El precio de compra o venta me parece adecuado,Precio,,,,Sí
+R0225,2026-02-05 18:29:54,Churn,Buenos Aires,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"Muy fácil de usar, en pocos pasos compré.",UX y experiencia operativa,Positivo,Sí
+R0226,2026-02-05 18:37:16,Activo,Buenos Aires,10,Promotor,El precio de compra o venta me parece adecuado,Precio,Me da confianza operar acá.,Seguridad y normativa,Positivo,Sí
+R0227,2026-02-05 19:28:12,Churn,Cordoba,10,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,"Todo instantáneo, sin demoras.",Disponibilidad y agilidad,Positivo,Sí
+R0228,2026-02-05 20:01:15,No convertido,Chaco,5,Detractor,No me brindan una opción para generar rendimientos en dólares,Rendimientos en USD,Le pondría más nota si los dólares rindieran algo.,Evolución del producto,Negativo,Sí
+R0229,2026-02-05 20:20:48,No convertido,San Luis,7,Pasivo,,,,,,No
+R0230,2026-02-05 20:23:57,No convertido,Buenos  Aires,10,Promotor,Es la mejor opción para comprar o vender dólares,Precio,Conviene más que en el banco.,Propuesta de valor y precio,Positivo,Sí
+R0231,2026-02-05 20:56:56,Activo,Cordoba,10,Promotor,,,,,,No
+R0232,2026-02-05 21:06:29,Activo,Buenos Aires,9,Promotor,Es la mejor opción para comprar o vender dólares,Precio,"Todo muy intuitivo, lo hice desde el celular en un minuto.",UX y experiencia operativa,Positivo,Sí
+R0233,2026-02-05 21:32:17,Activo,Cordoba,8,Pasivo,Mejorar el precio de compra o venta,Precio,"Precio razonable, nada especial.",Propuesta de valor y precio,Neutro,Sí
+R0234,2026-02-05 22:05:45,Churn,Santa Fe,10,Promotor,El precio de compra o venta me parece adecuado,Precio,Tienen mejor cotización que mi banco.,Propuesta de valor y precio,Positivo,Sí
+R0235,2026-02-05 22:45:10,Activo,Cordoba,10,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,Pude comprar a último momento antes de viajar.,Disponibilidad y agilidad,Positivo,Sí
+R0236,2026-02-06 08:20:54,Churn,Formosa,10,Promotor,Es la mejor opción para comprar o vender dólares,Precio,Todo bien.,Sin tema,Neutro,Sí
+R0237,2026-02-06 08:31:21,No convertido,Santiago Del Estero,7,Pasivo,,,,,,No
+R0238,2026-02-06 08:45:28,Activo,Corrientes,9,Promotor,Es la mejor opción para comprar o vender dólares,Precio,Me da confianza operar acá.,Seguridad y normativa,Positivo,Sí
+R0239,2026-02-06 11:06:19,Activo,CABA,9,Promotor,,,,,,No
+R0240,2026-02-06 11:26:06,Activo,Salta,10,Promotor,,,,,,No
+R0241,2026-02-06 11:39:47,Churn,Formosa,10,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,"La acreditación es inmediata, eso es lo mejor.",Disponibilidad y agilidad,Positivo,Sí
+R0242,2026-02-06 12:07:20,Activo,Formosa,0,Detractor,Prefiero comprar o vender dólares en otra app o banco,Precio,El spread es alto comparado con la competencia.,Propuesta de valor y precio,Negativo,Sí
+R0243,2026-02-06 13:09:26,Activo,Buenos Aires,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"La app es clara y simple, no hace falta saber de finanzas.",UX y experiencia operativa,Positivo,Sí
+R0244,2026-02-06 13:26:25,Activo,Cordoba,9,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,,,,No
+R0245,2026-02-06 13:31:06,No convertido,Sin dato,8,Pasivo,Mejorar el precio de compra o venta,Precio,Quise operar fuera de horario y no pude.,Disponibilidad y agilidad,Negativo,Sí
+R0246,2026-02-06 13:46:49,No convertido,Catamarca,10,Promotor,Es la mejor opción para comprar o vender dólares,Precio,Todo bien.,Sin tema,Neutro,Sí
+R0247,2026-02-06 13:53:07,Activo,Cordoba,7,Pasivo,,,,,,No
+R0248,2026-02-06 14:01:13,Activo,Sin dato,0,Detractor,No puedo extraer mis dólares,Extracción,No puedo extraer mis dólares en efectivo.,Evolución del producto,Negativo,Sí
+R0249,2026-02-06 14:11:42,Activo,Cordoba,10,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,"Antes esperaba un día con el MEP, acá es inmediato.",Disponibilidad y agilidad,Positivo,Sí
+R0250,2026-02-06 14:47:19,Churn,Cordoba,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"Todo muy intuitivo, lo hice desde el celular en un minuto.",UX y experiencia operativa,Positivo,Sí
+R0251,2026-02-06 15:25:57,Activo,Neuquen,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"Práctica y fácil, la recomiendo siempre.",UX y experiencia operativa,Positivo,Sí
+R0252,2026-02-06 15:56:45,Activo,Entre Rios,10,Promotor,,,,,,No
+R0253,2026-02-06 16:06:22,Activo,Santiago Del Estero,0,Detractor,,,,,,No
+R0254,2026-02-06 16:17:50,No convertido,Santa Fe,8,Pasivo,,,,,,No
+R0255,2026-02-06 17:15:56,Activo,Cordoba,9,Promotor,Puedo transferir mis dólares fácilmente,Transferencias,,,,No
+R0256,2026-02-06 17:33:35,Churn,Cordoba,0,Detractor,Tuve problemas para transferir mis dólares,Transferencias,Sin rendimientos no tiene sentido dejar los dólares acá.,Evolución del producto,Negativo,Sí
+R0257,2026-02-06 17:56:37,Churn,Buenos Aires,10,Promotor,El precio de compra o venta me parece adecuado,Precio,"Me gustaría que sigan sumando funciones, vamos bien.",Evolución del producto,Positivo,No
+R0258,2026-02-06 17:57:15,Activo,Cordoba,9,Promotor,Es la mejor opción para comprar o vender dólares,Precio,Conviene más que en el banco.,Propuesta de valor y precio,Positivo,Sí
+R0259,2026-02-06 18:47:56,Activo,Formosa,10,Promotor,Puedo transferir mis dólares fácilmente,Transferencias,Transferir a otro banco fue rápido y sin problemas.,Disponibilidad y agilidad,Positivo,Sí
+R0260,2026-02-06 19:23:45,No convertido,Santa Cruz,9,Promotor,,,,,,No
+R0261,2026-02-06 19:39:37,Activo,Misiones,10,Promotor,Puedo transferir mis dólares fácilmente,Transferencias,Pude comprar a último momento antes de viajar.,Disponibilidad y agilidad,Positivo,Sí
+R0262,2026-02-06 20:40:42,Activo,Cordoba,10,Promotor,El precio de compra o venta me parece adecuado,Precio,Buena cotización y sin comisiones raras.,Propuesta de valor y precio,Positivo,Sí
+R0263,2026-02-06 20:55:41,Activo,Buenos Aires,10,Promotor,El precio de compra o venta me parece adecuado,Precio,El precio es bueno comparado con otras apps.,Propuesta de valor y precio,Positivo,Sí
+R0264,2026-02-06 21:58:24,Activo,Sin dato,5,Detractor,,,,,,No
+R0265,2026-02-06 22:17:37,Churn,Santa Fe,10,Promotor,Es la mejor opción para comprar o vender dólares,Precio,,,,No
+R0266,2026-02-06 22:25:39,No convertido,San Luis,10,Promotor,,,,,,No
+R0267,2026-02-06 22:45:04,Activo,Rio Negro,9,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,,,,No
+R0268,2026-02-07 08:28:35,Churn,Neuquen,10,Promotor,Puedo transferir mis dólares fácilmente,Transferencias,"Todo muy intuitivo, lo hice desde el celular en un minuto.",UX y experiencia operativa,Positivo,Sí
+R0269,2026-02-07 09:16:19,Activo,Cordoba,1,Detractor,Prefiero comprar o vender dólares en otra app o banco,Precio,El spread es alto comparado con la competencia.,Propuesta de valor y precio,Negativo,Sí
+R0270,2026-02-07 09:22:33,Churn,Santa Cruz,9,Promotor,El precio de compra o venta me parece adecuado,Precio,,,,No
+R0271,2026-02-07 09:39:37,Activo,Buenos Aires,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,Me gusta lo simple que es el proceso de compra.,UX y experiencia operativa,Positivo,Sí
+R0272,2026-02-07 09:39:53,Activo,Tucuman,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,Me gusta lo simple que es el proceso de compra.,UX y experiencia operativa,Positivo,Sí
+R0273,2026-02-07 09:44:08,Churn,Rio Negro,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"Muy fácil de usar, en pocos pasos compré.",UX y experiencia operativa,Positivo,Sí
+R0274,2026-02-07 09:48:35,Activo,Cordoba,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"Todo muy intuitivo, lo hice desde el celular en un minuto.",UX y experiencia operativa,Positivo,Sí
+R0275,2026-02-07 09:56:25,Churn,Cordoba,10,Promotor,El precio de compra o venta me parece adecuado,Precio,Tienen mejor cotización que mi banco.,Propuesta de valor y precio,Positivo,Sí
+R0276,2026-02-07 10:30:39,No convertido,Cordoba,0,Detractor,No me brindan una opción para generar rendimientos en dólares,Rendimientos en USD,"Los dólares quedan quietos, no generan nada.",Evolución del producto,Negativo,Sí
+R0277,2026-02-07 11:29:51,Churn,Santa Cruz,10,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,"Rapidísimo, compré y transferí en el momento.",Disponibilidad y agilidad,Positivo,Sí
+R0278,2026-02-07 11:30:37,Activo,Cordoba,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"Práctica y fácil, la recomiendo siempre.",UX y experiencia operativa,Positivo,Sí
+R0279,2026-02-07 11:47:11,Activo,Santa Fe,9,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"Funciona, aunque podría ser más clara en algunos pasos.",UX y experiencia operativa,Neutro,Sí
+R0280,2026-02-07 12:46:33,Activo,Cordoba,10,Promotor,El precio de compra o venta me parece adecuado,Precio,Conviene más que en el banco.,Propuesta de valor y precio,Positivo,Sí
+R0281,2026-02-07 12:47:03,Activo,Santa Fe,10,Promotor,,,,,,No
+R0282,2026-02-07 13:58:39,No convertido,Santa Fe,9,Promotor,,,,,,No
+R0283,2026-02-07 14:10:25,No convertido,Buenos Aires,8,Pasivo,Mejorar el precio de compra o venta,Precio,"Depende del día, comparo antes de comprar.",Propuesta de valor y precio,Neutro,Sí
+R0284,2026-02-07 15:08:33,Churn,Buenos Aires,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"Excelente experiencia, todo claro y ordenado.",UX y experiencia operativa,Positivo,Sí
+R0285,2026-02-07 15:56:35,Activo,La Rioja,8,Pasivo,Brindarme una opción para generar rendimientos con mis dólares,Rendimientos en USD,Falta una cuenta remunerada en dólares.,Evolución del producto,Neutro,Sí
+R0286,2026-02-07 16:13:21,Activo,Rio Negro,9,Promotor,El precio de compra o venta me parece adecuado,Precio,Ok.,Sin tema,Neutro,Sí
+R0287,2026-02-07 16:21:14,Activo,Buenos Aires,10,Promotor,El precio de compra o venta me parece adecuado,Precio,Buena cotización y sin comisiones raras.,Propuesta de valor y precio,Positivo,Sí
+R0288,2026-02-07 16:42:53,Activo,Cordoba,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,,,,No
+R0289,2026-02-07 17:07:52,Activo,Chaco,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,,,,No
+R0290,2026-02-07 17:09:41,Activo,Entre Rios,10,Promotor,Es la mejor opción para comprar o vender dólares,Precio,Sin comentarios.,Sin tema,Neutro,Sí
+R0291,2026-02-07 17:17:42,Churn,Cordoba,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"Muy fácil de usar, en pocos pasos compré.",UX y experiencia operativa,Positivo,Sí
+R0292,2026-02-07 17:45:37,Activo,Cordoba,10,Promotor,Puedo transferir mis dólares fácilmente,Transferencias,,,,No
+R0293,2026-02-07 17:48:05,Activo,Buenos Aires,7,Pasivo,Brindarme una opción para generar rendimientos con mis dólares,Rendimientos en USD,"Sumaría una opción de inversión en dólares, como un fondo.",Evolución del producto,Neutro,Sí
+R0294,2026-02-07 18:03:12,Activo,Cordoba,10,Promotor,El precio de compra o venta me parece adecuado,Precio,Todo bien.,Sin tema,Neutro,Sí
+R0295,2026-02-07 19:05:29,Activo,Mendoza,0,Detractor,,,El cambio de precio entre el inicio y el final de la operación me confundió.,UX y experiencia operativa,Negativo,Sí
+R0296,2026-02-07 19:16:20,No convertido,San Juan,10,Promotor,,,,,,No
+R0297,2026-02-07 19:29:18,Churn,Chubut,9,Promotor,El precio de compra o venta me parece adecuado,Precio,Me siento seguro con mis dólares en la app.,Seguridad y normativa,Positivo,Sí
+R0298,2026-02-07 19:58:17,Activo,Buenos Aires,9,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,"Antes esperaba un día con el MEP, acá es inmediato.",Disponibilidad y agilidad,Positivo,Sí
+R0299,2026-02-07 20:14:50,Activo,Cordoba,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"Muy fácil de usar, en pocos pasos compré.",UX y experiencia operativa,Positivo,Sí
+R0300,2026-02-07 20:24:30,Churn,Jujuy,9,Promotor,El precio de compra o venta me parece adecuado,Precio,,,,No
+R0301,2026-02-07 20:35:17,Churn,CABA,6,Detractor,No me brindan una opción para generar rendimientos en dólares,Rendimientos en USD,Compro acá y después los paso a otra app que paga intereses.,Evolución del producto,Negativo,Sí
+R0302,2026-02-07 20:50:06,Activo,Sin dato,7,Pasivo,,,,,,No
+R0303,2026-02-07 20:50:57,Churn,Buenos Aires,10,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,"Práctica y fácil, la recomiendo siempre.",UX y experiencia operativa,Positivo,No
+R0304,2026-02-07 21:12:20,Activo,Santa Fe,9,Promotor,Es la mejor opción para comprar o vender dólares,Precio,,,,No
+R0305,2026-02-07 22:26:49,Activo,Jujuy,8,Pasivo,Brindarme una opción para extraer mis dólares,Extracción,Me gustaría poder retirar los dólares en efectivo.,Evolución del producto,Neutro,Sí
+R0306,2026-02-08 08:00:57,No convertido,Santa  Cruz,9,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,Pude comprar a último momento antes de viajar.,Disponibilidad y agilidad,Positivo,Sí
+R0307,2026-02-08 08:21:23,Churn,Tucuman,10,Promotor,Puedo transferir mis dólares fácilmente,Transferencias,Pude comprar a último momento antes de viajar.,Disponibilidad y agilidad,Positivo,Sí
+R0308,2026-02-08 08:46:16,No convertido,Buenos Aires,5,Detractor,,,,,,No
+R0309,2026-02-08 08:55:00,No convertido,La Rioja,10,Promotor,,,,,,No
+R0310,2026-02-08 08:58:58,Activo,Tucuman,10,Promotor,,,,,,No
+R0311,2026-02-08 09:14:10,Activo,Cordoba,8,Pasivo,Brindarme una opción para generar rendimientos con mis dólares,Rendimientos en USD,,,,No
+R0312,2026-02-08 09:20:50,Activo,Tucuman,10,Promotor,,,Sin comentarios.,Sin tema,Neutro,Sí
+R0313,2026-02-08 09:31:42,Activo,CABA,6,Detractor,No me brindan una opción para generar rendimientos en dólares,Rendimientos en USD,"Los dólares quedan quietos, no generan nada.",Evolución del producto,Negativo,Sí
+R0314,2026-02-08 09:40:26,Activo,Cordoba,10,Promotor,,,,,,No
+R0315,2026-02-08 09:47:03,Activo,San Juan,9,Promotor,Puedo vender dólares fácilmente en la app,Compra y venta,"La app es clara y simple, no hace falta saber de finanzas.",UX y experiencia operativa,Positivo,Sí
+R0316,2026-02-08 09:54:13,Activo,Corrientes,10,Promotor,El precio de compra o venta me parece adecuado,Precio,Tienen mejor cotización que mi banco.,Propuesta de valor y precio,Positivo,Sí
+R0317,2026-02-08 10:28:56,Activo,Chubut,10,Promotor,El precio de compra o venta me parece adecuado,Precio,Me siento seguro con mis dólares en la app.,Seguridad y normativa,Positivo,Sí
+R0318,2026-02-08 10:30:55,Churn,Cordoba,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"Es muy cómoda de usar, sin vueltas.",UX y experiencia operativa,Positivo,No
+R0319,2026-02-08 10:46:43,Activo,Cordoba,10,Promotor,Es la mejor opción para comprar o vender dólares,Precio,Buena cotización y sin comisiones raras.,Propuesta de valor y precio,Positivo,Sí
+R0320,2026-02-08 11:37:14,Activo,Mendoza,8,Pasivo,Brindarme una opción para generar rendimientos con mis dólares,Rendimientos en USD,Me gustaría poder retirar los dólares en efectivo.,Evolución del producto,Neutro,Sí
+R0321,2026-02-08 11:37:28,Activo,Salta,9,Promotor,El precio de compra o venta me parece adecuado,Precio,,,,Sí
+R0322,2026-02-08 11:57:27,Activo,Cordoba,10,Promotor,,,,,,No
+R0323,2026-02-08 12:31:27,Activo,Misiones,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,Me gusta lo simple que es el proceso de compra.,UX y experiencia operativa,Positivo,Sí
+R0324,2026-02-08 14:00:03,Churn,Neuquen,10,Promotor,Es la mejor opción para comprar o vender dólares,Precio,Buena cotización y sin comisiones raras.,Propuesta de valor y precio,Positivo,Sí
+R0325,2026-02-08 15:07:11,No convertido,Buenos Aires,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,,,,No
+R0326,2026-02-08 15:24:35,Activo,Cordoba,10,Promotor,El precio de compra o venta me parece adecuado,Precio,El precio es bueno comparado con otras apps.,Propuesta de valor y precio,Positivo,No
+R0327,2026-02-08 15:53:00,Churn,Santiago Del Estero,8,Pasivo,Evitar demoras en la acreditación de mis dólares,Acreditación,Tuve una demora en la acreditación y nadie me avisó.,Disponibilidad y agilidad,Negativo,Sí
+R0328,2026-02-08 16:34:15,Activo,Santa Fe,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,,,,No
+R0329,2026-02-08 17:05:35,Churn,Chubut,10,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,"Rapidísimo, compré y transferí en el momento.",Disponibilidad y agilidad,Positivo,Sí
+R0330,2026-02-08 17:23:59,Activo,Jujuy,9,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,Transferir a otro banco fue rápido y sin problemas.,Disponibilidad y agilidad,Positivo,Sí
+R0331,2026-02-08 17:35:06,Churn,Buenos Aires,8,Pasivo,,,,,,No
+R0332,2026-02-08 18:29:32,Activo,Cordoba,10,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,Pude comprar a último momento antes de viajar.,Disponibilidad y agilidad,Positivo,Sí
+R0333,2026-02-08 18:47:48,Churn,Chaco,10,Promotor,,,,,,No
+R0334,2026-02-08 19:19:08,No convertido,Santa Fe,10,Promotor,Es la mejor opción para comprar o vender dólares,Precio,Todo bien.,Sin tema,Neutro,Sí
+R0335,2026-02-08 19:24:00,Activo,Santa  Fe,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"Es muy cómoda de usar, sin vueltas.",UX y experiencia operativa,Positivo,Sí
+R0336,2026-02-08 19:51:08,Activo,CABA,9,Promotor,,,,,,No
+R0337,2026-02-08 21:46:54,Activo,Rio Negro,10,Promotor,El precio de compra o venta me parece adecuado,Precio,Conviene más que en el banco.,Propuesta de valor y precio,Positivo,Sí
+R0338,2026-02-08 22:02:28,Churn,CABA,10,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,"La acreditación es inmediata, eso es lo mejor.",Disponibilidad y agilidad,Positivo,Sí
+R0339,2026-02-08 22:19:24,Activo,Rio Negro,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"Muy fácil de usar, en pocos pasos compré.",UX y experiencia operativa,Positivo,Sí
+R0340,2026-02-08 22:39:02,Activo,Misiones,10,Promotor,Es la mejor opción para comprar o vender dólares,Precio,"Práctica y fácil, la recomiendo siempre.",UX y experiencia operativa,Positivo,Sí
+R0341,2026-02-08 22:45:35,Activo,CABA,7,Pasivo,Brindarme una opción para generar rendimientos con mis dólares,Rendimientos en USD,Sería útil poder invertir los dólares desde la app.,Evolución del producto,Neutro,Sí
+R0342,2026-02-09 08:06:45,Churn,La Rioja,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,Comprar dólares nunca fue tan sencillo.,UX y experiencia operativa,Positivo,Sí
+R0343,2026-02-09 08:46:43,Activo,Neuquen,10,Promotor,Es la mejor opción para comprar o vender dólares,Precio,Sin comentarios.,Sin tema,Neutro,Sí
+R0344,2026-02-09 09:10:17,Activo,Buenos Aires,10,Promotor,El precio de compra o venta me parece adecuado,Precio,Conviene más que en el banco.,Propuesta de valor y precio,Positivo,Sí
+R0345,2026-02-09 09:11:30,Activo,Cordoba,10,Promotor,El precio de compra o venta me parece adecuado,Precio,El tipo de cambio es justo.,Propuesta de valor y precio,Positivo,Sí
+R0346,2026-02-09 09:39:59,Activo,Salta,10,Promotor,,,,,,No
+R0347,2026-02-09 09:47:01,No convertido,Cordoba,9,Promotor,,,,,,No
+R0348,2026-02-09 09:57:59,Activo,Cordoba,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,,,,Sí
+R0349,2026-02-09 10:01:13,No convertido,Cordoba,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"Práctica y fácil, la recomiendo siempre.",UX y experiencia operativa,Positivo,Sí
+R0350,2026-02-09 10:21:58,No convertido,Buenos Aires,10,Promotor,Es la mejor opción para comprar o vender dólares,Precio,"La acreditación es inmediata, eso es lo mejor.",Disponibilidad y agilidad,Positivo,Sí
+R0351,2026-02-09 11:09:18,Activo,CABA,10,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,"Se acreditó al instante, excelente.",Disponibilidad y agilidad,Positivo,Sí
+R0352,2026-02-09 11:31:35,Activo,Neuquen,8,Pasivo,Brindarme una opción para generar rendimientos con mis dólares,Rendimientos en USD,Me gustaría poder retirar los dólares en efectivo.,Evolución del producto,Neutro,Sí
+R0353,2026-02-09 11:53:29,Activo,San Luis,9,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,Me gusta lo simple que es el proceso de compra.,UX y experiencia operativa,Positivo,Sí
+R0354,2026-02-09 12:03:34,Churn,Cordoba,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"Es muy cómoda de usar, sin vueltas.",UX y experiencia operativa,Positivo,Sí
+R0355,2026-02-09 12:12:34,Churn,Santa Fe,7,Pasivo,Brindarme una opción para extraer mis dólares,Extracción,La operación quedó pendiente un buen rato.,Disponibilidad y agilidad,Negativo,No
+R0356,2026-02-09 12:26:43,Activo,CABA,8,Pasivo,,,,,,No
+R0357,2026-02-09 12:31:51,Activo,Mendoza,10,Promotor,,,,,,No
+R0358,2026-02-09 12:32:13,Churn,Cordoba,10,Promotor,,,,,,No
+R0359,2026-02-09 12:38:14,No convertido,Cordoba,8,Pasivo,Mejorar el precio de compra o venta,Precio,"Precio razonable, nada especial.",Propuesta de valor y precio,Neutro,Sí
+R0360,2026-02-09 12:50:14,Activo,Sin dato,7,Pasivo,Evitar demoras en la acreditación de mis dólares,Acreditación,La transferencia tardó más de lo esperado.,Disponibilidad y agilidad,Negativo,No
+R0361,2026-02-09 13:11:49,Activo,Mendoza,10,Promotor,El precio de compra o venta me parece adecuado,Precio,Nada para agregar.,Sin tema,Neutro,Sí
+R0362,2026-02-09 13:45:33,No convertido,Santa Fe,9,Promotor,El precio de compra o venta me parece adecuado,Precio,,,,No
+R0363,2026-02-09 14:12:12,Activo,La Pampa,10,Promotor,Puedo transferir mis dólares fácilmente,Transferencias,,,,No
+R0364,2026-02-09 15:01:55,Activo,Santa Fe,10,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,Pude comprar a último momento antes de viajar.,Disponibilidad y agilidad,Positivo,Sí
+R0365,2026-02-09 15:12:32,Churn,Cordoba,10,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,Pude comprar a último momento antes de viajar.,Disponibilidad y agilidad,Positivo,Sí
+R0366,2026-02-09 15:36:33,Activo,Santa Fe,10,Promotor,El precio de compra o venta me parece adecuado,Precio,El tipo de cambio es justo.,Propuesta de valor y precio,Positivo,Sí
+R0367,2026-02-09 15:43:51,Activo,Buenos Aires,10,Promotor,El precio de compra o venta me parece adecuado,Precio,Conviene más que en el banco.,Propuesta de valor y precio,Positivo,Sí
+R0368,2026-02-09 15:44:48,Churn,San Luis,10,Promotor,Puedo transferir mis dólares fácilmente,Transferencias,"Rapidísimo, compré y transferí en el momento.",Disponibilidad y agilidad,Positivo,Sí
+R0369,2026-02-09 15:52:38,No convertido,Buenos  Aires,9,Promotor,Puedo transferir mis dólares fácilmente,Transferencias,"Se acreditó al instante, excelente.",Disponibilidad y agilidad,Positivo,Sí
+R0370,2026-02-09 15:59:23,Activo,Cordoba,10,Promotor,Es la mejor opción para comprar o vender dólares,Precio,"Precio razonable, nada especial.",Propuesta de valor y precio,Neutro,Sí
+R0371,2026-02-09 16:00:27,No convertido,Mendoza,3,Detractor,Por el precio de compra o venta,Precio,El spread es alto comparado con la competencia.,Propuesta de valor y precio,Negativo,Sí
+R0372,2026-02-09 16:27:41,No convertido,Buenos Aires,10,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,"Antes esperaba un día con el MEP, acá es inmediato.",Disponibilidad y agilidad,Positivo,No
+R0373,2026-02-09 17:31:25,Activo,CABA,8,Pasivo,Mejorar el precio de compra o venta,Precio,Estaría bueno que los dólares generen algún rendimiento.,Evolución del producto,Neutro,No
+R0374,2026-02-09 19:08:39,Activo,Buenos Aires,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"Excelente experiencia, todo claro y ordenado.",UX y experiencia operativa,Positivo,Sí
+R0375,2026-02-09 19:09:32,Activo,Jujuy,9,Promotor,,,,,,No
+R0376,2026-02-09 19:15:51,Churn,Santa Fe,10,Promotor,,,,,,No
+R0377,2026-02-09 19:32:01,Activo,Tierra Del Fuego,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,,,,No
+R0378,2026-02-09 19:40:48,Activo,Corrientes,10,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,"La acreditación es inmediata, eso es lo mejor.",Disponibilidad y agilidad,Positivo,Sí
+R0379,2026-02-09 19:48:43,No convertido,Misiones,0,Detractor,,,,,,No
+R0380,2026-02-09 20:23:21,Activo,Buenos Aires,10,Promotor,El precio de compra o venta me parece adecuado,Precio,"Todo instantáneo, sin demoras.",Disponibilidad y agilidad,Positivo,Sí
+R0381,2026-02-09 20:32:37,Activo,Neuquen,10,Promotor,Es la mejor opción para comprar o vender dólares,Precio,Transferir a otro banco fue rápido y sin problemas.,Disponibilidad y agilidad,Positivo,Sí
+R0382,2026-02-09 20:57:34,Activo,Tucuman,9,Promotor,,,"Me gustaría que sigan sumando funciones, vamos bien.",Evolución del producto,Positivo,Sí
+R0383,2026-02-09 21:04:02,Churn,CABA,10,Promotor,El precio de compra o venta me parece adecuado,Precio,Me siento seguro con mis dólares en la app.,Seguridad y normativa,Positivo,Sí
+R0384,2026-02-09 21:18:37,Churn,Cordoba,10,Promotor,El precio de compra o venta me parece adecuado,Precio,Me da confianza operar acá.,Seguridad y normativa,Positivo,Sí
+R0385,2026-02-09 21:20:41,Activo,Buenos Aires,10,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,"Rapidísimo, compré y transferí en el momento.",Disponibilidad y agilidad,Positivo,Sí
+R0386,2026-02-09 21:27:02,Activo,Tucuman,9,Promotor,El precio de compra o venta me parece adecuado,Precio,Conviene más que en el banco.,Propuesta de valor y precio,Positivo,Sí
+R0387,2026-02-09 22:06:01,Activo,Cordoba,9,Promotor,Puedo transferir mis dólares fácilmente,Transferencias,"Todo instantáneo, sin demoras.",Disponibilidad y agilidad,Positivo,Sí
+R0388,2026-02-09 22:11:18,Churn,Buenos Aires,9,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"Práctica y fácil, la recomiendo siempre.",UX y experiencia operativa,Positivo,Sí
+R0389,2026-02-09 22:19:48,Activo,Cordoba,10,Promotor,,,,,,No
+R0390,2026-02-09 22:25:23,Activo,Sin dato,10,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,Transferir a otro banco fue rápido y sin problemas.,Disponibilidad y agilidad,Positivo,Sí
+R0391,2026-02-09 22:52:37,Churn,Cordoba,9,Promotor,,,,,,No
+R0392,2026-02-09 22:54:01,Churn,Cordoba,7,Pasivo,Brindarme una opción para extraer mis dólares,Extracción,,,,Sí
+R0393,2026-02-09 22:55:39,Activo,Santa Fe,9,Promotor,El precio de compra o venta me parece adecuado,Precio,Me da confianza operar acá.,Seguridad y normativa,Positivo,Sí
+R0394,2026-02-09 22:57:49,Activo,Santa Fe,8,Pasivo,,,,,,No
+R0395,2026-02-09 22:58:44,Churn,Cordoba,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"La app es clara y simple, no hace falta saber de finanzas.",UX y experiencia operativa,Positivo,Sí
+R0396,2026-02-10 08:04:03,Activo,Salta,1,Detractor,No me brindan una opción para generar rendimientos en dólares,Rendimientos en USD,Compro acá y después los paso a otra app que paga intereses.,Evolución del producto,Negativo,Sí
+R0397,2026-02-10 08:23:55,No convertido,Cordoba,10,Promotor,El precio de compra o venta me parece adecuado,Precio,Todo bien.,Sin tema,Neutro,Sí
+R0398,2026-02-10 08:29:05,No convertido,Buenos Aires,9,Promotor,Puedo vender dólares fácilmente en la app,Compra y venta,"Excelente experiencia, todo claro y ordenado.",UX y experiencia operativa,Positivo,Sí
+R0399,2026-02-10 08:43:42,Activo,Entre Rios,10,Promotor,,,Todo bien.,Sin tema,Neutro,No
+R0400,2026-02-10 10:53:04,No convertido,Chaco,10,Promotor,,,,,,No
+R0401,2026-02-10 11:10:45,Churn,Entre Rios,8,Pasivo,,,,,,No
+R0402,2026-02-10 11:21:14,Churn,CABA,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"Muy fácil de usar, en pocos pasos compré.",UX y experiencia operativa,Positivo,Sí
+R0403,2026-02-10 11:29:37,Activo,Neuquen,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"Todo muy intuitivo, lo hice desde el celular en un minuto.",UX y experiencia operativa,Positivo,Sí
+R0404,2026-02-10 11:58:05,Activo,Mendoza,9,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"Es muy cómoda de usar, sin vueltas.",UX y experiencia operativa,Positivo,Sí
+R0405,2026-02-10 11:58:29,Activo,Sin dato,10,Promotor,El precio de compra o venta me parece adecuado,Precio,Conviene más que en el banco.,Propuesta de valor y precio,Positivo,Sí
+R0406,2026-02-10 12:20:40,Churn,Santa Fe,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"Todo muy intuitivo, lo hice desde el celular en un minuto.",UX y experiencia operativa,Positivo,Sí
+R0407,2026-02-10 12:29:02,Activo,Rio Negro,5,Detractor,Por el precio de compra o venta,Precio,Es más caro que en otras billeteras.,Propuesta de valor y precio,Negativo,Sí
+R0408,2026-02-10 12:50:14,Activo,San Luis,10,Promotor,,,,,,No
+R0409,2026-02-10 13:24:40,No convertido,CABA,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,Comprar dólares nunca fue tan sencillo.,UX y experiencia operativa,Positivo,Sí
+R0410,2026-02-10 13:37:29,Activo,Misiones,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,Comprar dólares nunca fue tan sencillo.,UX y experiencia operativa,Positivo,Sí
+R0411,2026-02-10 15:05:50,No convertido,Buenos Aires,10,Promotor,,,,,,No
+R0412,2026-02-10 15:32:35,Activo,Salta,10,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,Pude comprar a último momento antes de viajar.,Disponibilidad y agilidad,Positivo,Sí
+R0413,2026-02-10 16:25:06,No convertido,Misiones,10,Promotor,Es la mejor opción para comprar o vender dólares,Precio,Sin comentarios.,Sin tema,Neutro,Sí
+R0414,2026-02-10 16:32:17,Activo,Buenos Aires,10,Promotor,El precio de compra o venta me parece adecuado,Precio,Conviene más que en el banco.,Propuesta de valor y precio,Positivo,No
+R0415,2026-02-10 16:48:47,No convertido,Buenos  Aires,8,Pasivo,Brindarme una opción para generar rendimientos con mis dólares,Rendimientos en USD,Quise operar fuera de horario y no pude.,Disponibilidad y agilidad,Negativo,Sí
+R0416,2026-02-10 18:05:02,No convertido,Santa Cruz,0,Detractor,,,,,,No
+R0417,2026-02-10 18:11:23,Activo,Cordoba,0,Detractor,Prefiero comprar o vender dólares en otra app o banco,Precio,En otras apps el dólar está más barato.,Propuesta de valor y precio,Negativo,Sí
+R0418,2026-02-10 19:05:19,Activo,Cordoba,10,Promotor,,,,,,No
+R0419,2026-02-10 20:45:38,No convertido,Santa Fe,5,Detractor,Tuve problemas para comprar mis dólares,Compra y venta,,,,No
+R0420,2026-02-10 20:46:12,Activo,Buenos Aires,10,Promotor,Puedo transferir mis dólares fácilmente,Transferencias,,,,Sí
+R0421,2026-02-10 20:54:52,Activo,Rio Negro,8,Pasivo,Mejorar el precio de compra o venta,Precio,La operación quedó pendiente un buen rato.,Disponibilidad y agilidad,Negativo,Sí
+R0422,2026-02-10 21:21:47,Activo,Santa Fe,7,Pasivo,Brindarme una opción para generar rendimientos con mis dólares,Rendimientos en USD,Falta una cuenta remunerada en dólares.,Evolución del producto,Neutro,Sí
+R0423,2026-02-10 22:04:13,Activo,Chubut,9,Promotor,,,,,,No
+R0424,2026-02-11 08:00:28,No convertido,Corrientes,2,Detractor,Prefiero comprar o vender dólares en otra app o banco,Precio,Es más caro que en otras billeteras.,Propuesta de valor y precio,Negativo,Sí
+R0425,2026-02-11 08:02:04,Churn,Tucuman,8,Pasivo,,,,,,No
+R0426,2026-02-11 08:05:48,No convertido,Mendoza,10,Promotor,,,"Me pidieron documentación, lo resolví sin problema.",Seguridad y normativa,Neutro,Sí
+R0427,2026-02-11 08:14:55,Activo,Buenos Aires,10,Promotor,El precio de compra o venta me parece adecuado,Precio,Buena cotización y sin comisiones raras.,Propuesta de valor y precio,Positivo,Sí
+R0428,2026-02-11 09:30:21,Activo,Tierra Del Fuego,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"Es muy cómoda de usar, sin vueltas.",UX y experiencia operativa,Positivo,Sí
+R0429,2026-02-11 09:33:26,No convertido,Misiones,10,Promotor,Es la mejor opción para comprar o vender dólares,Precio,,,,Sí
+R0430,2026-02-11 09:38:21,Activo,Tucuman,3,Detractor,,,,,,No
+R0431,2026-02-11 10:09:31,No convertido,Tucuman,6,Detractor,Por el precio de compra o venta,Precio,,,,No
+R0432,2026-02-11 10:17:05,Churn,CABA,8,Pasivo,Brindarme una opción para extraer mis dólares,Extracción,Estaría bueno que los dólares generen algún rendimiento.,Evolución del producto,Neutro,Sí
+R0433,2026-02-11 10:38:43,Churn,San  Juan,10,Promotor,Puedo transferir mis dólares fácilmente,Transferencias,,,,No
+R0434,2026-02-11 11:14:43,Activo,Cordoba,10,Promotor,El precio de compra o venta me parece adecuado,Precio,El precio es bueno comparado con otras apps.,Propuesta de valor y precio,Positivo,Sí
+R0435,2026-02-11 12:12:36,Activo,Entre Rios,10,Promotor,El precio de compra o venta me parece adecuado,Precio,Tienen mejor cotización que mi banco.,Propuesta de valor y precio,Positivo,No
+R0436,2026-02-11 12:24:17,Activo,Corrientes,10,Promotor,,,,,,No
+R0437,2026-02-11 13:04:14,Activo,Santa Fe,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,,,,No
+R0438,2026-02-11 13:34:07,Activo,Buenos Aires,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"Muy fácil de usar, en pocos pasos compré.",UX y experiencia operativa,Positivo,Sí
+R0439,2026-02-11 13:39:25,Activo,Buenos Aires,10,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,"Se acreditó al instante, excelente.",Disponibilidad y agilidad,Positivo,Sí
+R0440,2026-02-11 13:49:21,Activo,Tucuman,9,Promotor,El precio de compra o venta me parece adecuado,Precio,"Se acreditó al instante, excelente.",Disponibilidad y agilidad,Positivo,Sí
+R0441,2026-02-11 13:54:47,Churn,Santiago Del Estero,9,Promotor,,,,,,No
+R0442,2026-02-11 14:02:32,Churn,Neuquen,10,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,Transferir a otro banco fue rápido y sin problemas.,Disponibilidad y agilidad,Positivo,Sí
+R0443,2026-02-11 14:29:40,Activo,Tucuman,10,Promotor,,,,,,No
+R0444,2026-02-11 14:42:27,Activo,Santa Fe,9,Promotor,Es la mejor opción para comprar o vender dólares,Precio,Tienen mejor cotización que mi banco.,Propuesta de valor y precio,Positivo,Sí
+R0445,2026-02-11 14:54:59,Churn,Cordoba,8,Pasivo,Brindarme una opción para generar rendimientos con mis dólares,Rendimientos en USD,No encontraba dónde ver el comprobante.,UX y experiencia operativa,Negativo,Sí
+R0446,2026-02-11 14:57:43,No convertido,Cordoba,10,Promotor,El precio de compra o venta me parece adecuado,Precio,Nada para agregar.,Sin tema,Neutro,Sí
+R0447,2026-02-11 16:37:23,Activo,Salta,8,Pasivo,,,,,,No
+R0448,2026-02-11 16:51:17,Activo,CABA,5,Detractor,Prefiero comprar o vender dólares en otra app o banco,Precio,,,,No
+R0449,2026-02-11 17:42:53,Churn,Corrientes,8,Pasivo,Brindarme una opción para generar rendimientos con mis dólares,Rendimientos en USD,Falta una cuenta remunerada en dólares.,Evolución del producto,Neutro,Sí
+R0450,2026-02-11 17:47:37,Activo,Cordoba,10,Promotor,,,,,,No
+R0451,2026-02-11 18:15:03,Churn,Cordoba,10,Promotor,Puedo transferir mis dólares fácilmente,Transferencias,"La acreditación es inmediata, eso es lo mejor.",Disponibilidad y agilidad,Positivo,Sí
+R0452,2026-02-11 18:29:50,Activo,Entre Rios,3,Detractor,No puedo extraer mis dólares,Extracción,Compro acá y después los paso a otra app que paga intereses.,Evolución del producto,Negativo,Sí
+R0453,2026-02-11 19:04:01,No convertido,CABA,8,Pasivo,Brindarme una opción para generar rendimientos con mis dólares,Rendimientos en USD,Tuve una demora en la acreditación y nadie me avisó.,Disponibilidad y agilidad,Negativo,Sí
+R0454,2026-02-11 19:13:56,No convertido,Buenos Aires,4,Detractor,No me brindan una opción para generar rendimientos en dólares,Rendimientos en USD,"Los dólares quedan quietos, no generan nada.",Evolución del producto,Negativo,Sí
+R0455,2026-02-11 19:41:38,Activo,CABA,3,Detractor,Por el precio de compra o venta,Precio,Me pidieron justificar ingresos por un monto chico.,Seguridad y normativa,Negativo,Sí
+R0456,2026-02-11 20:11:40,Churn,Entre  Rios,9,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,"Se acreditó al instante, excelente.",Disponibilidad y agilidad,Positivo,Sí
+R0457,2026-02-11 20:41:49,Activo,Santa Fe,10,Promotor,Puedo transferir mis dólares fácilmente,Transferencias,,,,No
+R0458,2026-02-11 21:26:30,Activo,Mendoza,9,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,Comprar dólares nunca fue tan sencillo.,UX y experiencia operativa,Positivo,Sí
+R0459,2026-02-11 21:31:28,Activo,Cordoba,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,Me gusta lo simple que es el proceso de compra.,UX y experiencia operativa,Positivo,Sí
+R0460,2026-02-11 22:38:02,No convertido,Sin dato,9,Promotor,,,,,,No
+R0461,2026-02-12 08:23:42,No convertido,Buenos Aires,7,Pasivo,,,,,,No
+R0462,2026-02-12 09:24:39,Activo,CABA,10,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,Transferir a otro banco fue rápido y sin problemas.,Disponibilidad y agilidad,Positivo,No
+R0463,2026-02-12 09:34:11,No convertido,Santa Fe,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"Práctica y fácil, la recomiendo siempre.",UX y experiencia operativa,Positivo,Sí
+R0464,2026-02-12 10:00:52,Churn,Buenos Aires,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"Es muy cómoda de usar, sin vueltas.",UX y experiencia operativa,Positivo,Sí
+R0465,2026-02-12 10:04:29,Churn,Corrientes,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,Comprar dólares nunca fue tan sencillo.,UX y experiencia operativa,Positivo,Sí
+R0466,2026-02-12 10:18:34,Churn,Cordoba,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"Es muy cómoda de usar, sin vueltas.",UX y experiencia operativa,Positivo,Sí
+R0467,2026-02-12 10:41:36,No convertido,Buenos Aires,9,Promotor,,,,,,No
+R0468,2026-02-12 11:31:42,No convertido,Cordoba,0,Detractor,,,No encontraba dónde ver el comprobante.,UX y experiencia operativa,Negativo,Sí
+R0469,2026-02-12 11:45:32,Activo,Santa  Fe,8,Pasivo,Mejorar el precio de compra o venta,Precio,,,,No
+R0470,2026-02-12 11:54:09,No convertido,Buenos  Aires,10,Promotor,El precio de compra o venta me parece adecuado,Precio,Me da confianza operar acá.,Seguridad y normativa,Positivo,Sí
+R0471,2026-02-12 12:37:04,No convertido,Buenos Aires,3,Detractor,Por el precio de compra o venta,Precio,En otras apps el dólar está más barato.,Propuesta de valor y precio,Negativo,Sí
+R0472,2026-02-12 13:02:31,Churn,Ciudad  Autonoma  De  Buenos  Aires,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"Es muy cómoda de usar, sin vueltas.",UX y experiencia operativa,Positivo,Sí
+R0473,2026-02-12 13:26:05,No convertido,Buenos Aires,10,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,"La acreditación es inmediata, eso es lo mejor.",Disponibilidad y agilidad,Positivo,Sí
+R0474,2026-02-12 13:35:20,Activo,Santa Fe,10,Promotor,Puedo transferir mis dólares fácilmente,Transferencias,"Me pidieron documentación, lo resolví sin problema.",Seguridad y normativa,Neutro,Sí
+R0475,2026-02-12 14:08:59,Churn,Chaco,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,,,,No
+R0476,2026-02-12 14:09:06,Activo,CABA,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"Todo muy intuitivo, lo hice desde el celular en un minuto.",UX y experiencia operativa,Positivo,Sí
+R0477,2026-02-12 14:38:29,Churn,Cordoba,10,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,"Todo instantáneo, sin demoras.",Disponibilidad y agilidad,Positivo,No
+R0478,2026-02-12 14:45:24,No convertido,Tierra Del Fuego,9,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,,,,No
+R0479,2026-02-12 15:01:34,Activo,Entre Rios,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"Todo muy intuitivo, lo hice desde el celular en un minuto.",UX y experiencia operativa,Positivo,Sí
+R0480,2026-02-12 16:46:30,Activo,CABA,7,Pasivo,Mejorar el precio de compra o venta,Precio,,,,Sí
+R0481,2026-02-12 17:03:14,Activo,Cordoba,10,Promotor,,,"Muy buena app, ojalá agreguen inversiones en dólares.",Evolución del producto,Positivo,Sí
+R0482,2026-02-12 17:12:31,Churn,Cordoba,8,Pasivo,Evitar demoras en la acreditación de mis dólares,Acreditación,La transferencia tardó más de lo esperado.,Disponibilidad y agilidad,Negativo,No
+R0483,2026-02-12 17:20:26,Churn,CABA,3,Detractor,Prefiero comprar o vender dólares en otra app o banco,Precio,Compro acá y después los paso a otra app que paga intereses.,Evolución del producto,Negativo,Sí
+R0484,2026-02-12 17:23:36,Churn,Tierra Del Fuego,10,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,Pude comprar a último momento antes de viajar.,Disponibilidad y agilidad,Positivo,Sí
+R0485,2026-02-12 17:51:19,Activo,Cordoba,5,Detractor,,,,,,No
+R0486,2026-02-12 18:45:51,Activo,Santiago Del Estero,10,Promotor,Es la mejor opción para comprar o vender dólares,Precio,Nada para agregar.,Sin tema,Neutro,Sí
+R0487,2026-02-12 18:47:22,Activo,Buenos Aires,10,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,Transferir a otro banco fue rápido y sin problemas.,Disponibilidad y agilidad,Positivo,Sí
+R0488,2026-02-12 19:00:08,Activo,Chubut,9,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,"Todo instantáneo, sin demoras.",Disponibilidad y agilidad,Positivo,Sí
+R0489,2026-02-12 19:08:05,Activo,Cordoba,8,Pasivo,Brindarme una opción para generar rendimientos con mis dólares,Rendimientos en USD,Sería útil poder invertir los dólares desde la app.,Evolución del producto,Neutro,Sí
+R0490,2026-02-12 19:28:19,Activo,Corrientes,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"Práctica y fácil, la recomiendo siempre.",UX y experiencia operativa,Positivo,Sí
+R0491,2026-02-12 19:36:54,Churn,Catamarca,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"Muy fácil de usar, en pocos pasos compré.",UX y experiencia operativa,Positivo,Sí
+R0492,2026-02-12 19:42:31,Activo,Cordoba,10,Promotor,,,,,,No
+R0493,2026-02-12 19:52:46,Activo,Cordoba,8,Pasivo,Mejorar el precio de compra o venta,Precio,,,,No
+R0494,2026-02-12 21:32:16,Activo,Buenos Aires,0,Detractor,Por el precio de compra o venta,Precio,En otras apps el dólar está más barato.,Propuesta de valor y precio,Negativo,Sí
+R0495,2026-02-12 21:51:44,Activo,CABA,10,Promotor,El precio de compra o venta me parece adecuado,Precio,Conviene más que en el banco.,Propuesta de valor y precio,Positivo,Sí
+R0496,2026-02-12 22:07:23,Activo,CABA,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"Es muy cómoda de usar, sin vueltas.",UX y experiencia operativa,Positivo,Sí
+R0497,2026-02-12 22:41:18,Activo,Santa  Fe,10,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,"Todo instantáneo, sin demoras.",Disponibilidad y agilidad,Positivo,Sí
+R0498,2026-02-13 08:01:06,Activo,Mendoza,9,Promotor,,,,,,No
+R0499,2026-02-13 08:38:50,Activo,Entre Rios,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,Comprar dólares nunca fue tan sencillo.,UX y experiencia operativa,Positivo,Sí
+R0500,2026-02-13 08:43:49,Activo,Sin dato,0,Detractor,,,,,,No
+R0501,2026-02-13 08:45:51,Activo,Buenos Aires,10,Promotor,,,,,,No
+R0502,2026-02-13 09:31:42,Activo,Cordoba,10,Promotor,,,,,,No
+R0503,2026-02-13 09:40:39,Churn,Chubut,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"Es muy cómoda de usar, sin vueltas.",UX y experiencia operativa,Positivo,Sí
+R0504,2026-02-13 09:56:07,Churn,Jujuy,8,Pasivo,Brindarme una opción para extraer mis dólares,Extracción,Me gustaría poder retirar los dólares en efectivo.,Evolución del producto,Neutro,Sí
+R0505,2026-02-13 10:16:20,Activo,Buenos Aires,10,Promotor,,,,,,No
+R0506,2026-02-13 10:39:38,Activo,La Rioja,8,Pasivo,Evitar demoras en la acreditación de mis dólares,Acreditación,La transferencia tardó más de lo esperado.,Disponibilidad y agilidad,Negativo,Sí
+R0507,2026-02-13 10:40:02,Activo,Santa Fe,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,Comprar dólares nunca fue tan sencillo.,UX y experiencia operativa,Positivo,Sí
+R0508,2026-02-13 10:58:22,Activo,Santa Fe,9,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"Excelente experiencia, todo claro y ordenado.",UX y experiencia operativa,Positivo,Sí
+R0509,2026-02-13 11:01:46,Activo,Chaco,8,Pasivo,Brindarme una opción para extraer mis dólares,Extracción,Algunos pasos no son claros y tuve que reintentar.,UX y experiencia operativa,Negativo,Sí
+R0510,2026-02-13 11:12:40,No convertido,Cordoba,9,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"Práctica y fácil, la recomiendo siempre.",UX y experiencia operativa,Positivo,Sí
+R0511,2026-02-13 11:56:40,Activo,Salta,5,Detractor,No me brindan una opción para generar rendimientos en dólares,Rendimientos en USD,No puedo extraer mis dólares en efectivo.,Evolución del producto,Negativo,Sí
+R0512,2026-02-13 12:09:58,Churn,Buenos Aires,10,Promotor,,,,,,No
+R0513,2026-02-13 12:26:25,Activo,Buenos Aires,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"Muy fácil de usar, en pocos pasos compré.",UX y experiencia operativa,Positivo,Sí
+R0514,2026-02-13 12:43:16,No convertido,Neuquen,10,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,,,,No
+R0515,2026-02-13 12:45:26,Activo,Buenos Aires,10,Promotor,El precio de compra o venta me parece adecuado,Precio,"Antes esperaba un día con el MEP, acá es inmediato.",Disponibilidad y agilidad,Positivo,Sí
+R0516,2026-02-13 12:47:13,Activo,Cordoba,10,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,"Todo instantáneo, sin demoras.",Disponibilidad y agilidad,Positivo,Sí
+R0517,2026-02-13 12:52:23,Churn,Chaco,10,Promotor,El precio de compra o venta me parece adecuado,Precio,,,,No
+R0518,2026-02-13 12:53:18,No convertido,San Luis,1,Detractor,Por el precio de compra o venta,Precio,En otras apps el dólar está más barato.,Propuesta de valor y precio,Negativo,Sí
+R0519,2026-02-13 13:22:35,Activo,CABA,10,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,,,,Sí
+R0520,2026-02-13 13:55:02,No convertido,Cordoba,7,Pasivo,Brindarme una opción para extraer mis dólares,Extracción,Sería útil poder invertir los dólares desde la app.,Evolución del producto,Neutro,Sí
+R0521,2026-02-13 14:55:35,Churn,Neuquen,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,,,,No
+R0522,2026-02-13 15:06:42,No convertido,Santiago Del Estero,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"Muy fácil de usar, en pocos pasos compré.",UX y experiencia operativa,Positivo,Sí
+R0523,2026-02-13 15:14:22,Activo,Formosa,10,Promotor,,,"Me gustaría que sigan sumando funciones, vamos bien.",Evolución del producto,Positivo,No
+R0524,2026-02-13 15:33:45,No convertido,Entre Rios,7,Pasivo,Mejorar el precio de compra o venta,Precio,Tuve una demora en la acreditación y nadie me avisó.,Disponibilidad y agilidad,Negativo,Sí
+R0525,2026-02-13 15:47:32,Churn,Mendoza,9,Promotor,Es la mejor opción para comprar o vender dólares,Precio,Todo bien.,Sin tema,Neutro,Sí
+R0526,2026-02-13 15:58:16,Churn,Cordoba,9,Promotor,,,,,,No
+R0527,2026-02-13 16:00:45,Activo,Misiones,8,Pasivo,,,,,,No
+R0528,2026-02-13 16:11:22,Churn,Cordoba,10,Promotor,El precio de compra o venta me parece adecuado,Precio,Buena cotización y sin comisiones raras.,Propuesta de valor y precio,Positivo,Sí
+R0529,2026-02-13 16:14:41,Activo,Buenos  Aires,3,Detractor,Prefiero comprar o vender dólares en otra app o banco,Precio,Me pidieron justificar ingresos por un monto chico.,Seguridad y normativa,Negativo,Sí
+R0530,2026-02-13 16:34:55,Activo,Neuquen,9,Promotor,,,,,,No
+R0531,2026-02-13 16:36:52,Activo,Corrientes,9,Promotor,Puedo transferir mis dólares fácilmente,Transferencias,Pude comprar a último momento antes de viajar.,Disponibilidad y agilidad,Positivo,No
+R0532,2026-02-13 17:30:24,Churn,Buenos Aires,10,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,"La acreditación es inmediata, eso es lo mejor.",Disponibilidad y agilidad,Positivo,Sí
+R0533,2026-02-13 17:32:08,Activo,Mendoza,10,Promotor,El precio de compra o venta me parece adecuado,Precio,El tipo de cambio es justo.,Propuesta de valor y precio,Positivo,Sí
+R0534,2026-02-13 17:44:51,Activo,Corrientes,1,Detractor,,,,,,No
+R0535,2026-02-13 17:47:29,Activo,Tierra Del Fuego,10,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,Pude comprar a último momento antes de viajar.,Disponibilidad y agilidad,Positivo,Sí
+R0536,2026-02-13 17:53:59,Churn,CABA,10,Promotor,,,,,,No
+R0537,2026-02-13 18:28:22,Activo,Buenos Aires,10,Promotor,,,,,,No
+R0538,2026-02-13 18:34:11,Churn,CABA,9,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,Transferir a otro banco fue rápido y sin problemas.,Disponibilidad y agilidad,Positivo,No
+R0539,2026-02-13 18:45:52,Activo,Sin dato,5,Detractor,Tuve problemas para comprar mis dólares,Compra y venta,El cambio de precio entre el inicio y el final de la operación me confundió.,UX y experiencia operativa,Negativo,Sí
+R0540,2026-02-13 19:05:52,Activo,Sin dato,0,Detractor,,,,,,No
+R0541,2026-02-13 19:11:19,No convertido,CABA,10,Promotor,,,"Todo instantáneo, sin demoras.",Disponibilidad y agilidad,Positivo,Sí
+R0542,2026-02-13 19:32:11,Churn,Catamarca,9,Promotor,Es la mejor opción para comprar o vender dólares,Precio,,,,No
+R0543,2026-02-13 19:39:45,Activo,Santiago Del Estero,10,Promotor,,,,,,No
+R0544,2026-02-13 19:54:18,Sin dato,Buenos Aires,3,Detractor,Tuve problemas para comprar mis dólares,Compra y venta,,,,Sí
+R0545,2026-02-13 20:13:10,Activo,Santa Fe,7,Pasivo,Mejorar el precio de compra o venta,Precio,Me gustaría poder retirar los dólares en efectivo.,Evolución del producto,Neutro,Sí
+R0546,2026-02-13 20:14:54,Activo,Cordoba,10,Promotor,El precio de compra o venta me parece adecuado,Precio,,,,No
+R0547,2026-02-13 20:42:39,Activo,Santa Fe,10,Promotor,Es la mejor opción para comprar o vender dólares,Precio,Ok.,Sin tema,Neutro,Sí
+R0548,2026-02-13 20:44:29,Activo,San Juan,10,Promotor,El precio de compra o venta me parece adecuado,Precio,Todo bien.,Sin tema,Neutro,No
+R0549,2026-02-13 20:55:04,Activo,Buenos Aires,10,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,Pude comprar a último momento antes de viajar.,Disponibilidad y agilidad,Positivo,Sí
+R0550,2026-02-13 20:58:54,Activo,Mendoza,1,Detractor,,,,,,No
+R0551,2026-02-13 21:12:38,Activo,CABA,8,Pasivo,Brindarme una opción para extraer mis dólares,Extracción,Estaría bueno que los dólares generen algún rendimiento.,Evolución del producto,Neutro,Sí
+R0552,2026-02-13 21:23:14,Churn,Corrientes,10,Promotor,,,,,,No
+R0553,2026-02-13 21:38:09,Activo,Cordoba,8,Pasivo,Brindarme una opción para generar rendimientos con mis dólares,Rendimientos en USD,"Sumaría una opción de inversión en dólares, como un fondo.",Evolución del producto,Neutro,Sí
+R0554,2026-02-13 21:51:29,Churn,Cordoba,10,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,"Antes esperaba un día con el MEP, acá es inmediato.",Disponibilidad y agilidad,Positivo,Sí
+R0555,2026-02-13 22:02:50,No convertido,Sin dato,3,Detractor,,,,,,No
+R0556,2026-02-13 22:23:49,Activo,Buenos Aires,10,Promotor,Puedo transferir mis dólares fácilmente,Transferencias,"La acreditación es inmediata, eso es lo mejor.",Disponibilidad y agilidad,Positivo,Sí
+R0557,2026-02-13 22:38:04,Activo,Tucuman,9,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"Es muy cómoda de usar, sin vueltas.",UX y experiencia operativa,Positivo,Sí
+R0558,2026-02-13 22:57:04,Churn,Tucuman,10,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,Pude comprar a último momento antes de viajar.,Disponibilidad y agilidad,Positivo,Sí
+R0559,2026-02-14 08:08:20,Activo,Buenos Aires,10,Promotor,El precio de compra o venta me parece adecuado,Precio,,,,No
+R0560,2026-02-14 08:23:45,Churn,Tucuman,9,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"Muy fácil de usar, en pocos pasos compré.",UX y experiencia operativa,Positivo,Sí
+R0561,2026-02-14 08:42:38,Activo,Santa Cruz,10,Promotor,,,"Me gustaría que sigan sumando funciones, vamos bien.",Evolución del producto,Positivo,Sí
+R0562,2026-02-14 08:44:30,No convertido,Misiones,10,Promotor,El precio de compra o venta me parece adecuado,Precio,Sin comentarios.,Sin tema,Neutro,Sí
+R0563,2026-02-14 08:46:07,Activo,Formosa,10,Promotor,,,,,,No
+R0564,2026-02-14 08:51:23,Churn,CABA,6,Detractor,Por el precio de compra o venta,Precio,En otras apps el dólar está más barato.,Propuesta de valor y precio,Negativo,Sí
+R0565,2026-02-14 09:00:54,Activo,Tucuman,9,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,,,,No
+R0566,2026-02-14 09:17:23,No convertido,Buenos Aires,9,Promotor,,,,,,No
+R0567,2026-02-14 09:32:42,Activo,Misiones,8,Pasivo,Brindarme una opción para extraer mis dólares,Extracción,,,,No
+R0568,2026-02-14 10:20:38,Activo,Buenos Aires,10,Promotor,Es la mejor opción para comprar o vender dólares,Precio,Conviene más que en el banco.,Propuesta de valor y precio,Positivo,Sí
+R0569,2026-02-14 10:34:04,Activo,Cordoba,8,Pasivo,Solucionar los problemas para transferir mis dólares,Transferencias,,,,No
+R0570,2026-02-14 10:37:48,No convertido,Chaco,10,Promotor,,,,,,No
+R0571,2026-02-14 10:48:30,Churn,Santa  Fe,0,Detractor,,,,,,No
+R0572,2026-02-14 10:48:50,Activo,Jujuy,5,Detractor,Prefiero comprar o vender dólares en otra app o banco,Precio,Le pondría más nota si los dólares rindieran algo.,Evolución del producto,Negativo,Sí
+R0573,2026-02-14 10:49:29,Activo,La Rioja,10,Promotor,El precio de compra o venta me parece adecuado,Precio,,,,No
+R0574,2026-02-14 11:06:07,Activo,Santa Fe,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"Funciona, aunque podría ser más clara en algunos pasos.",UX y experiencia operativa,Neutro,Sí
+R0575,2026-02-14 11:16:58,Churn,Cordoba,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,,,,No
+R0576,2026-02-14 11:54:18,Activo,Corrientes,9,Promotor,,,,,,No
+R0577,2026-02-14 12:47:06,Activo,Entre Rios,9,Promotor,,,Me da confianza operar acá.,Seguridad y normativa,Positivo,Sí
+R0578,2026-02-14 12:47:30,Activo,Cordoba,9,Promotor,,,,,,No
+R0579,2026-02-14 13:55:30,Activo,Santa Fe,10,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,"Práctica y fácil, la recomiendo siempre.",UX y experiencia operativa,Positivo,Sí
+R0580,2026-02-14 13:57:14,Activo,Buenos Aires,0,Detractor,Prefiero comprar o vender dólares en otra app o banco,Precio,Me pidieron justificar ingresos por un monto chico.,Seguridad y normativa,Negativo,Sí
+R0581,2026-02-14 14:13:18,Activo,Cordoba,10,Promotor,,,,,,No
+R0582,2026-02-14 14:18:20,Activo,Tucuman,7,Pasivo,Brindarme una opción para extraer mis dólares,Extracción,Falta una cuenta remunerada en dólares.,Evolución del producto,Neutro,Sí
+R0583,2026-02-14 14:20:31,Churn,Buenos Aires,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"Todo muy intuitivo, lo hice desde el celular en un minuto.",UX y experiencia operativa,Positivo,Sí
+R0584,2026-02-14 15:01:53,Churn,CABA,4,Detractor,No me brindan una opción para generar rendimientos en dólares,Rendimientos en USD,Le pondría más nota si los dólares rindieran algo.,Evolución del producto,Negativo,Sí
+R0585,2026-02-14 16:01:22,Activo,CABA,10,Promotor,Puedo transferir mis dólares fácilmente,Transferencias,"Rapidísimo, compré y transferí en el momento.",Disponibilidad y agilidad,Positivo,Sí
+R0586,2026-02-14 16:04:54,No convertido,Mendoza,7,Pasivo,Mejorar el precio de compra o venta,Precio,"El precio está bien, a veces otras apps están un poco mejor.",Propuesta de valor y precio,Neutro,Sí
+R0587,2026-02-14 17:09:26,No convertido,Buenos Aires,10,Promotor,Puedo transferir mis dólares fácilmente,Transferencias,Me gusta lo simple que es el proceso de compra.,UX y experiencia operativa,Positivo,Sí
+R0588,2026-02-14 17:09:33,Activo,Buenos  Aires,4,Detractor,Por el precio de compra o venta,Precio,,,,No
+R0589,2026-02-14 17:18:08,Activo,Cordoba,10,Promotor,El precio de compra o venta me parece adecuado,Precio,,,,No
+R0590,2026-02-14 17:50:27,No convertido,Cordoba,10,Promotor,,,,,,No
+R0591,2026-02-14 17:54:24,Churn,Cordoba,4,Detractor,,,,,,No
+R0592,2026-02-14 18:06:08,Activo,Salta,9,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"Todo muy intuitivo, lo hice desde el celular en un minuto.",UX y experiencia operativa,Positivo,Sí
+R0593,2026-02-14 18:13:46,Activo,Buenos Aires,10,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,Comprar dólares nunca fue tan sencillo.,UX y experiencia operativa,Positivo,Sí
+R0594,2026-02-14 18:39:13,Activo,La Rioja,10,Promotor,Puedo transferir mis dólares fácilmente,Transferencias,,,,No
+R0595,2026-02-14 18:53:33,Churn,Santa Fe,8,Pasivo,Brindarme una opción para generar rendimientos con mis dólares,Rendimientos en USD,El cambio de precio entre el inicio y el final de la operación me confundió.,UX y experiencia operativa,Negativo,Sí
+R0596,2026-02-14 18:55:03,Churn,Buenos Aires,10,Promotor,Puedo vender dólares fácilmente en la app,Compra y venta,,,,No
+R0597,2026-02-14 18:58:01,Activo,Mendoza,10,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,"Muy fácil de usar, en pocos pasos compré.",UX y experiencia operativa,Positivo,Sí
+R0598,2026-02-14 19:12:03,No convertido,Santiago Del Estero,8,Pasivo,,,,,,No
+R0599,2026-02-14 19:15:14,No convertido,La Rioja,8,Pasivo,Mejorar el precio de compra o venta,Precio,Tuve una demora en la acreditación y nadie me avisó.,Disponibilidad y agilidad,Negativo,Sí
+R0600,2026-02-14 19:26:46,No convertido,Buenos Aires,0,Detractor,,,,,,No
+R0601,2026-02-14 19:54:55,Activo,Santa Fe,9,Promotor,El precio de compra o venta me parece adecuado,Precio,El tipo de cambio es justo.,Propuesta de valor y precio,Positivo,Sí
+R0602,2026-02-14 21:19:31,No convertido,CABA,10,Promotor,Puedo vender dólares fácilmente en la app,Compra y venta,"Todo muy intuitivo, lo hice desde el celular en un minuto.",UX y experiencia operativa,Positivo,Sí
+R0603,2026-02-14 21:21:14,No convertido,Mendoza,10,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,"La acreditación es inmediata, eso es lo mejor.",Disponibilidad y agilidad,Positivo,Sí
+R0604,2026-02-14 21:26:04,Activo,CABA,6,Detractor,No puedo extraer mis dólares,Extracción,Compro acá y después los paso a otra app que paga intereses.,Evolución del producto,Negativo,Sí
+R0605,2026-02-14 22:47:33,Churn,Chaco,7,Pasivo,Solucionar los problemas para transferir mis dólares,Transferencias,,,,No
+R0606,2026-02-15 08:01:22,Activo,Cordoba,7,Pasivo,Mejorar el precio de compra o venta,Precio,,,,No
+R0607,2026-02-15 08:17:07,Activo,CABA,10,Promotor,El precio de compra o venta me parece adecuado,Precio,Ok.,Sin tema,Neutro,Sí
+R0608,2026-02-15 08:40:39,Activo,Santa Fe,9,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"Es muy cómoda de usar, sin vueltas.",UX y experiencia operativa,Positivo,Sí
+R0609,2026-02-15 08:49:32,Activo,Catamarca,0,Detractor,,,,,,No
+R0610,2026-02-15 09:29:52,Activo,Buenos Aires,9,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,"Se acreditó al instante, excelente.",Disponibilidad y agilidad,Positivo,Sí
+R0611,2026-02-15 09:35:22,Churn,San Juan,10,Promotor,Puedo transferir mis dólares fácilmente,Transferencias,Pude comprar a último momento antes de viajar.,Disponibilidad y agilidad,Positivo,Sí
+R0612,2026-02-15 10:24:00,Activo,Cordoba,10,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,"La acreditación es inmediata, eso es lo mejor.",Disponibilidad y agilidad,Positivo,Sí
+R0613,2026-02-15 10:35:38,Activo,Tucuman,10,Promotor,El precio de compra o venta me parece adecuado,Precio,"Antes esperaba un día con el MEP, acá es inmediato.",Disponibilidad y agilidad,Positivo,Sí
+R0614,2026-02-15 10:38:48,Churn,Buenos Aires,9,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,,,,No
+R0615,2026-02-15 10:44:15,Activo,Chaco,10,Promotor,Puedo transferir mis dólares fácilmente,Transferencias,"Todo instantáneo, sin demoras.",Disponibilidad y agilidad,Positivo,Sí
+R0616,2026-02-15 11:28:09,Activo,Formosa,10,Promotor,Es la mejor opción para comprar o vender dólares,Precio,Tienen mejor cotización que mi banco.,Propuesta de valor y precio,Positivo,Sí
+R0617,2026-02-15 11:40:19,Activo,Corrientes,10,Promotor,Puedo transferir mis dólares fácilmente,Transferencias,"La acreditación es inmediata, eso es lo mejor.",Disponibilidad y agilidad,Positivo,Sí
+R0618,2026-02-15 11:49:35,Churn,Neuquen,10,Promotor,Es la mejor opción para comprar o vender dólares,Precio,Ok.,Sin tema,Neutro,No
+R0619,2026-02-15 11:59:29,Activo,Cordoba,1,Detractor,,,,,,No
+R0620,2026-02-15 12:00:40,No convertido,Buenos Aires,0,Detractor,No puedo extraer mis dólares,Extracción,Me preocupa perder beneficios por comprar dólares.,Seguridad y normativa,Negativo,Sí
+R0621,2026-02-15 12:13:59,Activo,Buenos Aires,10,Promotor,Puedo transferir mis dólares fácilmente,Transferencias,"Todo instantáneo, sin demoras.",Disponibilidad y agilidad,Positivo,Sí
+R0622,2026-02-15 12:31:02,No convertido,Buenos Aires,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"Práctica y fácil, la recomiendo siempre.",UX y experiencia operativa,Positivo,Sí
+R0623,2026-02-15 12:31:21,Activo,La Rioja,10,Promotor,El precio de compra o venta me parece adecuado,Precio,Conviene más que en el banco.,Propuesta de valor y precio,Positivo,Sí
+R0624,2026-02-15 13:08:01,No convertido,Corrientes,9,Promotor,Puedo transferir mis dólares fácilmente,Transferencias,Transferir a otro banco fue rápido y sin problemas.,Disponibilidad y agilidad,Positivo,Sí
+R0625,2026-02-15 13:13:16,Activo,Sin dato,9,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,"Todo instantáneo, sin demoras.",Disponibilidad y agilidad,Positivo,Sí
+R0626,2026-02-15 13:23:41,Activo,Tucuman,10,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,"Antes esperaba un día con el MEP, acá es inmediato.",Disponibilidad y agilidad,Positivo,Sí
+R0627,2026-02-15 13:25:04,Churn,Mendoza,9,Promotor,,,,,,No
+R0628,2026-02-15 13:32:04,Activo,Santa Fe,6,Detractor,,,,,,No
+R0629,2026-02-15 13:33:47,Churn,Santa Cruz,5,Detractor,Mis dólares tardaron en acreditarse en mi cuenta,Acreditación,Algunos pasos no son claros y tuve que reintentar.,UX y experiencia operativa,Negativo,Sí
+R0630,2026-02-15 13:34:49,No convertido,Cordoba,10,Promotor,El precio de compra o venta me parece adecuado,Precio,Buena cotización y sin comisiones raras.,Propuesta de valor y precio,Positivo,Sí
+R0631,2026-02-15 14:21:02,No convertido,Mendoza,8,Pasivo,Brindarme una opción para extraer mis dólares,Extracción,Falta una cuenta remunerada en dólares.,Evolución del producto,Neutro,Sí
+R0632,2026-02-15 14:21:08,Churn,Salta,10,Promotor,Puedo transferir mis dólares fácilmente,Transferencias,,,,No
+R0633,2026-02-15 15:10:58,Activo,Santiago Del Estero,9,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"Práctica y fácil, la recomiendo siempre.",UX y experiencia operativa,Positivo,Sí
+R0634,2026-02-15 16:17:22,Churn,Jujuy,8,Pasivo,Brindarme una opción para extraer mis dólares,Extracción,,,,No
+R0635,2026-02-15 16:19:19,Activo,Cordoba,8,Pasivo,Brindarme una opción para extraer mis dólares,Extracción,Sería útil poder invertir los dólares desde la app.,Evolución del producto,Neutro,Sí
+R0636,2026-02-15 16:29:46,No convertido,Buenos Aires,10,Promotor,,,"Me gustaría que sigan sumando funciones, vamos bien.",Evolución del producto,Positivo,Sí
+R0637,2026-02-15 16:32:52,No convertido,Neuquen,1,Detractor,Por el precio de compra o venta,Precio,,,,No
+R0638,2026-02-15 16:38:04,Churn,Buenos Aires,10,Promotor,Puedo transferir mis dólares fácilmente,Transferencias,,,,No
+R0639,2026-02-15 16:45:48,Activo,Cordoba,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"La app es clara y simple, no hace falta saber de finanzas.",UX y experiencia operativa,Positivo,Sí
+R0640,2026-02-15 16:47:21,Churn,Buenos Aires,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,,,,No
+R0641,2026-02-15 16:51:10,Activo,CABA,10,Promotor,El precio de compra o venta me parece adecuado,Precio,Buena cotización y sin comisiones raras.,Propuesta de valor y precio,Positivo,No
+R0642,2026-02-15 16:58:19,No convertido,Neuquen,9,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,Pude comprar a último momento antes de viajar.,Disponibilidad y agilidad,Positivo,Sí
+R0643,2026-02-15 17:01:24,No convertido,CABA,10,Promotor,El precio de compra o venta me parece adecuado,Precio,Conviene más que en el banco.,Propuesta de valor y precio,Positivo,Sí
+R0644,2026-02-15 17:47:01,No convertido,Salta,8,Pasivo,,,,,,No
+R0645,2026-02-15 17:47:25,Churn,Buenos Aires,10,Promotor,Puedo transferir mis dólares fácilmente,Transferencias,"Se acreditó al instante, excelente.",Disponibilidad y agilidad,Positivo,Sí
+R0646,2026-02-15 18:39:47,Churn,Chubut,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"Muy fácil de usar, en pocos pasos compré.",UX y experiencia operativa,Positivo,Sí
+R0647,2026-02-15 18:53:11,Activo,Buenos Aires,10,Promotor,Es la mejor opción para comprar o vender dólares,Precio,Nada para agregar.,Sin tema,Neutro,Sí
+R0648,2026-02-15 18:54:03,Activo,CABA,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"Muy fácil de usar, en pocos pasos compré.",UX y experiencia operativa,Positivo,Sí
+R0649,2026-02-15 19:48:49,Activo,Sin dato,8,Pasivo,Prefiero comprar o vender dólares en otra app o banco,Precio,"Depende del día, comparo antes de comprar.",Propuesta de valor y precio,Neutro,Sí
+R0650,2026-02-15 20:36:25,No convertido,Cordoba,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,,,,No
+R0651,2026-02-15 21:07:07,Activo,Cordoba,10,Promotor,Puedo transferir mis dólares fácilmente,Transferencias,"Se acreditó al instante, excelente.",Disponibilidad y agilidad,Positivo,No
+R0652,2026-02-15 21:43:52,Activo,Buenos Aires,10,Promotor,Puedo vender dólares fácilmente en la app,Compra y venta,"Es muy cómoda de usar, sin vueltas.",UX y experiencia operativa,Positivo,Sí
+R0653,2026-02-15 22:11:55,No convertido,Neuquen,9,Promotor,,,,,,No
+R0654,2026-02-15 22:26:12,Churn,Buenos Aires,9,Promotor,Es la mejor opción para comprar o vender dólares,Precio,"La acreditación es inmediata, eso es lo mejor.",Disponibilidad y agilidad,Positivo,Sí
+R0655,2026-02-15 22:46:06,Activo,Chubut,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,Me gusta lo simple que es el proceso de compra.,UX y experiencia operativa,Positivo,Sí
+R0656,2026-02-15 22:49:44,Churn,Chubut,5,Detractor,,,,,,No
+R0657,2026-02-15 22:52:50,Churn,Salta,10,Promotor,Puedo transferir mis dólares fácilmente,Transferencias,Transferir a otro banco fue rápido y sin problemas.,Disponibilidad y agilidad,Positivo,Sí
+R0658,2026-02-16 08:07:18,Activo,CABA,0,Detractor,,,,,,No
+R0659,2026-02-16 08:15:54,Activo,Neuquen,8,Pasivo,Brindarme una opción para extraer mis dólares,Extracción,Me gustaría poder retirar los dólares en efectivo.,Evolución del producto,Neutro,Sí
+R0660,2026-02-16 08:57:42,Churn,Corrientes,9,Promotor,Es la mejor opción para comprar o vender dólares,Precio,"Se acreditó al instante, excelente.",Disponibilidad y agilidad,Positivo,Sí
+R0661,2026-02-16 09:29:14,No convertido,Misiones,9,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"La app es clara y simple, no hace falta saber de finanzas.",UX y experiencia operativa,Positivo,Sí
+R0662,2026-02-16 09:34:43,Churn,Corrientes,10,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,"La acreditación es inmediata, eso es lo mejor.",Disponibilidad y agilidad,Positivo,Sí
+R0663,2026-02-16 11:27:29,Activo,Entre Rios,10,Promotor,,,,,,No
+R0664,2026-02-16 11:27:38,Activo,Santa Fe,9,Promotor,El precio de compra o venta me parece adecuado,Precio,Nada para agregar.,Sin tema,Neutro,No
+R0665,2026-02-16 11:39:17,Churn,Buenos Aires,10,Promotor,Puedo transferir mis dólares fácilmente,Transferencias,"Rapidísimo, compré y transferí en el momento.",Disponibilidad y agilidad,Positivo,No
+R0666,2026-02-16 11:40:16,Activo,Santa Cruz,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"La app es clara y simple, no hace falta saber de finanzas.",UX y experiencia operativa,Positivo,Sí
+R0667,2026-02-16 11:49:11,Activo,Cordoba,0,Detractor,Por el precio de compra o venta,Precio,La cotización no es competitiva.,Propuesta de valor y precio,Negativo,Sí
+R0668,2026-02-16 12:16:05,Activo,Cordoba,8,Pasivo,Brindarme una opción para generar rendimientos con mis dólares,Rendimientos en USD,,,,Sí
+R0669,2026-02-16 12:25:17,Activo,Neuquen,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"Práctica y fácil, la recomiendo siempre.",UX y experiencia operativa,Positivo,Sí
+R0670,2026-02-16 12:26:47,Activo,Buenos  Aires,10,Promotor,El precio de compra o venta me parece adecuado,Precio,"La acreditación es inmediata, eso es lo mejor.",Disponibilidad y agilidad,Positivo,Sí
+R0671,2026-02-16 12:36:56,Churn,Buenos Aires,10,Promotor,Es la mejor opción para comprar o vender dólares,Precio,Tienen mejor cotización que mi banco.,Propuesta de valor y precio,Positivo,Sí
+R0672,2026-02-16 12:44:26,Churn,Santa Fe,10,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,"Todo instantáneo, sin demoras.",Disponibilidad y agilidad,Positivo,Sí
+R0673,2026-02-16 12:59:46,Activo,Cordoba,10,Promotor,Puedo transferir mis dólares fácilmente,Transferencias,Pude comprar a último momento antes de viajar.,Disponibilidad y agilidad,Positivo,Sí
+R0674,2026-02-16 13:15:46,Activo,Buenos Aires,8,Pasivo,Brindarme una opción para extraer mis dólares,Extracción,Tuve una demora en la acreditación y nadie me avisó.,Disponibilidad y agilidad,Negativo,Sí
+R0675,2026-02-16 13:31:51,No convertido,Santa Fe,5,Detractor,,,,,,No
+R0676,2026-02-16 13:53:38,Churn,Santa Fe,7,Pasivo,Brindarme una opción para generar rendimientos con mis dólares,Rendimientos en USD,Estaría bueno que los dólares generen algún rendimiento.,Evolución del producto,Neutro,No
+R0677,2026-02-16 14:00:24,Activo,Rio Negro,10,Promotor,Puedo vender dólares fácilmente en la app,Compra y venta,"Práctica y fácil, la recomiendo siempre.",UX y experiencia operativa,Positivo,Sí
+R0678,2026-02-16 14:25:12,Activo,Cordoba,10,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,"Antes esperaba un día con el MEP, acá es inmediato.",Disponibilidad y agilidad,Positivo,No
+R0679,2026-02-16 14:52:02,Activo,Cordoba,10,Promotor,El precio de compra o venta me parece adecuado,Precio,Conviene más que en el banco.,Propuesta de valor y precio,Positivo,Sí
+R0680,2026-02-16 15:05:35,Activo,Buenos Aires,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,Comprar dólares nunca fue tan sencillo.,UX y experiencia operativa,Positivo,Sí
+R0681,2026-02-16 17:00:39,Activo,Buenos Aires,10,Promotor,El precio de compra o venta me parece adecuado,Precio,Transferir a otro banco fue rápido y sin problemas.,Disponibilidad y agilidad,Positivo,Sí
+R0682,2026-02-16 17:57:06,Churn,Cordoba,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"Muy fácil de usar, en pocos pasos compré.",UX y experiencia operativa,Positivo,Sí
+R0683,2026-02-16 18:07:30,Activo,Buenos Aires,4,Detractor,Tuve problemas para comprar mis dólares,Compra y venta,,,,No
+R0684,2026-02-16 18:29:51,Churn,Santiago Del Estero,10,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,"Todo instantáneo, sin demoras.",Disponibilidad y agilidad,Positivo,Sí
+R0685,2026-02-16 18:35:38,Activo,Cordoba,10,Promotor,El precio de compra o venta me parece adecuado,Precio,,,,No
+R0686,2026-02-16 19:01:15,Churn,Cordoba,10,Promotor,,,,,,No
+R0687,2026-02-16 19:35:38,Activo,Santa Fe,10,Promotor,El precio de compra o venta me parece adecuado,Precio,Todo bien.,Sin tema,Neutro,Sí
+R0688,2026-02-16 19:58:05,Churn,Formosa,7,Pasivo,Brindarme una opción para extraer mis dólares,Extracción,El cambio de precio entre el inicio y el final de la operación me confundió.,UX y experiencia operativa,Negativo,Sí
+R0689,2026-02-16 20:00:47,Activo,Mendoza,3,Detractor,No me brindan una opción para generar rendimientos en dólares,Rendimientos en USD,,,,No
+R0690,2026-02-16 20:20:48,No convertido,Neuquen,8,Pasivo,,,,,,No
+R0691,2026-02-16 20:39:51,No convertido,Mendoza,10,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,"Rapidísimo, compré y transferí en el momento.",Disponibilidad y agilidad,Positivo,Sí
+R0692,2026-02-16 20:46:44,Activo,Cordoba,9,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"Todo muy intuitivo, lo hice desde el celular en un minuto.",UX y experiencia operativa,Positivo,Sí
+R0693,2026-02-16 20:53:05,Activo,Cordoba,10,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,"Antes esperaba un día con el MEP, acá es inmediato.",Disponibilidad y agilidad,Positivo,Sí
+R0694,2026-02-16 21:05:34,No convertido,Cordoba,10,Promotor,,,,,,No
+R0695,2026-02-16 21:06:52,Activo,Sin dato,8,Pasivo,Mejorar el precio de compra o venta,Precio,,,,No
+R0696,2026-02-16 21:27:17,Activo,Santa Fe,7,Pasivo,Brindarme una opción para generar rendimientos con mis dólares,Rendimientos en USD,Sería útil poder invertir los dólares desde la app.,Evolución del producto,Neutro,Sí
+R0697,2026-02-16 22:04:36,Churn,Buenos Aires,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"Funciona, aunque podría ser más clara en algunos pasos.",UX y experiencia operativa,Neutro,Sí
+R0698,2026-02-16 22:23:17,Activo,Neuquen,8,Pasivo,Brindarme una opción para generar rendimientos con mis dólares,Rendimientos en USD,,,,No
+R0699,2026-02-16 22:42:27,Activo,San  Luis,8,Pasivo,Brindarme una opción para generar rendimientos con mis dólares,Rendimientos en USD,,,,No
+R0700,2026-02-16 22:42:44,Churn,Cordoba,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"Excelente experiencia, todo claro y ordenado.",UX y experiencia operativa,Positivo,Sí
+R0701,2026-02-16 22:48:57,No convertido,San  Luis,9,Promotor,,,,,,No
+R0702,2026-02-16 22:49:10,Churn,Jujuy,10,Promotor,,,,,,No
+R0703,2026-02-17 08:20:49,Activo,Cordoba,9,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,"Antes esperaba un día con el MEP, acá es inmediato.",Disponibilidad y agilidad,Positivo,Sí
+R0704,2026-02-17 08:42:05,Activo,Buenos Aires,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"Muy fácil de usar, en pocos pasos compré.",UX y experiencia operativa,Positivo,No
+R0705,2026-02-17 09:39:33,Activo,San Juan,9,Promotor,El precio de compra o venta me parece adecuado,Precio,,,,No
+R0706,2026-02-17 10:17:35,Churn,Jujuy,0,Detractor,No puedo extraer mis dólares,Extracción,Sin rendimientos no tiene sentido dejar los dólares acá.,Evolución del producto,Negativo,No
+R0707,2026-02-17 10:38:39,No convertido,Tucuman,10,Promotor,,,,,,No
+R0708,2026-02-17 10:47:11,Activo,Cordoba,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"Excelente experiencia, todo claro y ordenado.",UX y experiencia operativa,Positivo,Sí
+R0709,2026-02-17 10:57:04,Activo,Neuquen,9,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,,,,No
+R0710,2026-02-17 11:03:57,Activo,Tucuman,10,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,"Se acreditó al instante, excelente.",Disponibilidad y agilidad,Positivo,Sí
+R0711,2026-02-17 11:42:00,Churn,Cordoba,10,Promotor,El precio de compra o venta me parece adecuado,Precio,Tienen mejor cotización que mi banco.,Propuesta de valor y precio,Positivo,Sí
+R0712,2026-02-17 12:55:33,Activo,Cordoba,10,Promotor,Puedo transferir mis dólares fácilmente,Transferencias,"Antes esperaba un día con el MEP, acá es inmediato.",Disponibilidad y agilidad,Positivo,Sí
+R0713,2026-02-17 13:23:44,Activo,CABA,10,Promotor,Puedo transferir mis dólares fácilmente,Transferencias,Transferir a otro banco fue rápido y sin problemas.,Disponibilidad y agilidad,Positivo,Sí
+R0714,2026-02-17 13:41:08,Activo,Rio Negro,10,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,Transferir a otro banco fue rápido y sin problemas.,Disponibilidad y agilidad,Positivo,Sí
+R0715,2026-02-17 13:51:03,Churn,Cordoba,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,Me gusta lo simple que es el proceso de compra.,UX y experiencia operativa,Positivo,Sí
+R0716,2026-02-17 13:54:42,Activo,Buenos Aires,10,Promotor,,,,,,No
+R0717,2026-02-17 14:02:18,Activo,Santa Fe,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"La app es clara y simple, no hace falta saber de finanzas.",UX y experiencia operativa,Positivo,Sí
+R0718,2026-02-17 14:07:37,Activo,Cordoba,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"Práctica y fácil, la recomiendo siempre.",UX y experiencia operativa,Positivo,Sí
+R0719,2026-02-17 14:45:32,Churn,Buenos Aires,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,Me gusta lo simple que es el proceso de compra.,UX y experiencia operativa,Positivo,Sí
+R0720,2026-02-17 14:50:48,Churn,Santiago Del Estero,10,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,"Se acreditó al instante, excelente.",Disponibilidad y agilidad,Positivo,Sí
+R0721,2026-02-17 14:54:41,Activo,Santa Fe,10,Promotor,,,"Muy buena app, ojalá agreguen inversiones en dólares.",Evolución del producto,Positivo,Sí
+R0722,2026-02-17 15:20:33,Activo,Santa Fe,9,Promotor,,,,,,No
+R0723,2026-02-17 15:22:07,No convertido,Rio Negro,0,Detractor,No me brindan una opción para generar rendimientos en dólares,Rendimientos en USD,Me bloquearon la cuenta sin explicación.,Seguridad y normativa,Negativo,Sí
+R0724,2026-02-17 15:32:48,Activo,Sin dato,8,Pasivo,Brindarme una opción para generar rendimientos con mis dólares,Rendimientos en USD,,,,No
+R0725,2026-02-17 15:57:27,No convertido,Buenos Aires,9,Promotor,El precio de compra o venta me parece adecuado,Precio,"Precio razonable, nada especial.",Propuesta de valor y precio,Neutro,Sí
+R0726,2026-02-17 15:58:41,Churn,Chaco,0,Detractor,,,,,,No
+R0727,2026-02-17 16:18:58,Activo,Salta,10,Promotor,Puedo transferir mis dólares fácilmente,Transferencias,"La acreditación es inmediata, eso es lo mejor.",Disponibilidad y agilidad,Positivo,Sí
+R0728,2026-02-17 16:24:25,Activo,Corrientes,8,Pasivo,Brindarme una opción para generar rendimientos con mis dólares,Rendimientos en USD,No encontraba dónde ver el comprobante.,UX y experiencia operativa,Negativo,Sí
+R0729,2026-02-17 16:49:44,Churn,Catamarca,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"Muy fácil de usar, en pocos pasos compré.",UX y experiencia operativa,Positivo,Sí
+R0730,2026-02-17 16:55:06,Activo,Buenos Aires,10,Promotor,Es la mejor opción para comprar o vender dólares,Precio,El tipo de cambio es justo.,Propuesta de valor y precio,Positivo,Sí
+R0731,2026-02-17 17:29:23,Churn,Neuquen,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"Todo muy intuitivo, lo hice desde el celular en un minuto.",UX y experiencia operativa,Positivo,Sí
+R0732,2026-02-17 18:08:59,No convertido,Buenos Aires,10,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,"Rapidísimo, compré y transferí en el momento.",Disponibilidad y agilidad,Positivo,Sí
+R0733,2026-02-17 18:14:55,Activo,Buenos Aires,10,Promotor,,,,,,No
+R0734,2026-02-17 18:54:31,Activo,Cordoba,9,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"Excelente experiencia, todo claro y ordenado.",UX y experiencia operativa,Positivo,Sí
+R0735,2026-02-17 19:10:29,Churn,Chaco,10,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,"Se acreditó al instante, excelente.",Disponibilidad y agilidad,Positivo,Sí
+R0736,2026-02-17 19:22:34,Activo,Buenos Aires,10,Promotor,Es la mejor opción para comprar o vender dólares,Precio,"Precio razonable, nada especial.",Propuesta de valor y precio,Neutro,Sí
+R0737,2026-02-17 20:25:41,No convertido,Santa Fe,9,Promotor,El precio de compra o venta me parece adecuado,Precio,,,,Sí
+R0738,2026-02-17 20:41:24,Churn,Buenos Aires,7,Pasivo,Solucionar mis problemas a la hora de comprar mis dólares,Compra y venta,,,,No
+R0739,2026-02-17 21:45:09,Activo,Rio Negro,10,Promotor,Puedo vender dólares fácilmente en la app,Compra y venta,"Práctica y fácil, la recomiendo siempre.",UX y experiencia operativa,Positivo,Sí
+R0740,2026-02-17 21:47:55,Activo,Catamarca,10,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,"Antes esperaba un día con el MEP, acá es inmediato.",Disponibilidad y agilidad,Positivo,Sí
+R0741,2026-02-17 21:57:20,Activo,Tucuman,10,Promotor,,,,,,No
+R0742,2026-02-17 21:59:36,Churn,Buenos Aires,9,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"Excelente experiencia, todo claro y ordenado.",UX y experiencia operativa,Positivo,Sí
+R0743,2026-02-17 22:19:00,Churn,Buenos Aires,10,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,"La acreditación es inmediata, eso es lo mejor.",Disponibilidad y agilidad,Positivo,Sí
+R0744,2026-02-18 08:35:15,Churn,Salta,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"Excelente experiencia, todo claro y ordenado.",UX y experiencia operativa,Positivo,Sí
+R0745,2026-02-18 09:13:37,Activo,La Rioja,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"Excelente experiencia, todo claro y ordenado.",UX y experiencia operativa,Positivo,Sí
+R0746,2026-02-18 09:59:02,No convertido,Buenos Aires,10,Promotor,Es la mejor opción para comprar o vender dólares,Precio,Me da confianza operar acá.,Seguridad y normativa,Positivo,Sí
+R0747,2026-02-18 10:01:52,Activo,Cordoba,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"La app es clara y simple, no hace falta saber de finanzas.",UX y experiencia operativa,Positivo,Sí
+R0748,2026-02-18 10:03:29,No convertido,Formosa,10,Promotor,,,,,,No
+R0749,2026-02-18 10:25:07,Activo,Salta,10,Promotor,Puedo transferir mis dólares fácilmente,Transferencias,"Práctica y fácil, la recomiendo siempre.",UX y experiencia operativa,Positivo,Sí
+R0750,2026-02-18 10:28:46,Activo,Buenos Aires,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"Muy fácil de usar, en pocos pasos compré.",UX y experiencia operativa,Positivo,Sí
+R0751,2026-02-18 10:34:45,No convertido,Tucuman,10,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,"Práctica y fácil, la recomiendo siempre.",UX y experiencia operativa,Positivo,Sí
+R0752,2026-02-18 10:39:30,Churn,Sin dato,7,Pasivo,Mejorar el precio de compra o venta,Precio,Falta una cuenta remunerada en dólares.,Evolución del producto,Neutro,Sí
+R0753,2026-02-18 10:45:16,No convertido,Chaco,10,Promotor,,,,,,No
+R0754,2026-02-18 11:44:29,Churn,Buenos Aires,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"Muy fácil de usar, en pocos pasos compré.",UX y experiencia operativa,Positivo,Sí
+R0755,2026-02-18 11:52:42,No convertido,Corrientes,10,Promotor,El precio de compra o venta me parece adecuado,Precio,El precio es bueno comparado con otras apps.,Propuesta de valor y precio,Positivo,Sí
+R0756,2026-02-18 12:18:28,Churn,Santa Fe,8,Pasivo,,,,,,No
+R0757,2026-02-18 12:48:26,Churn,Buenos Aires,10,Promotor,Es la mejor opción para comprar o vender dólares,Precio,Me siento seguro con mis dólares en la app.,Seguridad y normativa,Positivo,Sí
+R0758,2026-02-18 13:06:02,No convertido,Neuquen,9,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"Práctica y fácil, la recomiendo siempre.",UX y experiencia operativa,Positivo,No
+R0759,2026-02-18 13:09:26,No convertido,CABA,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,Me gusta lo simple que es el proceso de compra.,UX y experiencia operativa,Positivo,Sí
+R0760,2026-02-18 13:25:14,Activo,Misiones,10,Promotor,Puedo transferir mis dólares fácilmente,Transferencias,Comprar dólares nunca fue tan sencillo.,UX y experiencia operativa,Positivo,Sí
+R0761,2026-02-18 13:45:00,Activo,Buenos Aires,10,Promotor,El precio de compra o venta me parece adecuado,Precio,Transferir a otro banco fue rápido y sin problemas.,Disponibilidad y agilidad,Positivo,Sí
+R0762,2026-02-18 14:04:22,Activo,Neuquen,9,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"Práctica y fácil, la recomiendo siempre.",UX y experiencia operativa,Positivo,Sí
+R0763,2026-02-18 14:09:07,Activo,Neuquen,10,Promotor,,,,,,No
+R0764,2026-02-18 14:12:32,Churn,Buenos Aires,8,Pasivo,Brindarme una opción para generar rendimientos con mis dólares,Rendimientos en USD,La operación quedó pendiente un buen rato.,Disponibilidad y agilidad,Negativo,Sí
+R0765,2026-02-18 14:32:41,No convertido,La Rioja,0,Detractor,Prefiero comprar o vender dólares en otra app o banco,Precio,En otras apps el dólar está más barato.,Propuesta de valor y precio,Negativo,Sí
+R0766,2026-02-18 14:39:32,Churn,San Juan,10,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,,,,No
+R0767,2026-02-18 15:25:17,Activo,La  Pampa,10,Promotor,,,"Me gustaría que sigan sumando funciones, vamos bien.",Evolución del producto,Positivo,Sí
+R0768,2026-02-18 15:37:21,Activo,Cordoba,9,Promotor,,,,,,No
+R0769,2026-02-18 15:41:27,Activo,Sin dato,10,Promotor,,,,,,No
+R0770,2026-02-18 15:48:53,Activo,Cordoba,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,Me gusta lo simple que es el proceso de compra.,UX y experiencia operativa,Positivo,Sí
+R0771,2026-02-18 16:00:13,Activo,Corrientes,0,Detractor,Tuve problemas para transferir mis dólares,Transferencias,Algunos pasos no son claros y tuve que reintentar.,UX y experiencia operativa,Negativo,Sí
+R0772,2026-02-18 16:00:32,Activo,Cordoba,10,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,Pude comprar a último momento antes de viajar.,Disponibilidad y agilidad,Positivo,Sí
+R0773,2026-02-18 16:02:54,Activo,Buenos Aires,10,Promotor,Puedo transferir mis dólares fácilmente,Transferencias,"Antes esperaba un día con el MEP, acá es inmediato.",Disponibilidad y agilidad,Positivo,Sí
+R0774,2026-02-18 16:06:46,Activo,San Juan,8,Pasivo,Brindarme una opción para generar rendimientos con mis dólares,Rendimientos en USD,,,,No
+R0775,2026-02-18 17:07:18,Activo,Buenos Aires,10,Promotor,Puedo vender dólares fácilmente en la app,Compra y venta,"Todo muy intuitivo, lo hice desde el celular en un minuto.",UX y experiencia operativa,Positivo,Sí
+R0776,2026-02-18 17:19:42,Activo,Cordoba,6,Detractor,No me brindan una opción para generar rendimientos en dólares,Rendimientos en USD,Le pondría más nota si los dólares rindieran algo.,Evolución del producto,Negativo,Sí
+R0777,2026-02-18 17:43:48,No convertido,Tucuman,8,Pasivo,Solucionar mis problemas a la hora de comprar mis dólares,Compra y venta,Me costó encontrar la opción de vender.,UX y experiencia operativa,Negativo,Sí
+R0778,2026-02-18 18:26:52,Churn,Buenos Aires,10,Promotor,,,"Muy buena app, ojalá agreguen inversiones en dólares.",Evolución del producto,Positivo,Sí
+R0779,2026-02-18 19:00:43,Activo,Cordoba,9,Promotor,El precio de compra o venta me parece adecuado,Precio,Todo bien.,Sin tema,Neutro,Sí
+R0780,2026-02-18 19:01:13,Activo,Cordoba,7,Pasivo,,,,,,No
+R0781,2026-02-18 19:02:18,Activo,Santa  Fe,10,Promotor,El precio de compra o venta me parece adecuado,Precio,Tienen mejor cotización que mi banco.,Propuesta de valor y precio,Positivo,Sí
+R0782,2026-02-18 19:22:07,No convertido,Corrientes,10,Promotor,Es la mejor opción para comprar o vender dólares,Precio,,,,No
+R0783,2026-02-18 19:57:45,Churn,Tierra Del Fuego,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"Práctica y fácil, la recomiendo siempre.",UX y experiencia operativa,Positivo,Sí
+R0784,2026-02-18 20:22:54,Activo,Buenos Aires,10,Promotor,Puedo transferir mis dólares fácilmente,Transferencias,Transferir a otro banco fue rápido y sin problemas.,Disponibilidad y agilidad,Positivo,Sí
+R0785,2026-02-18 20:29:16,Churn,Salta,9,Promotor,Puedo transferir mis dólares fácilmente,Transferencias,,,,No
+R0786,2026-02-18 20:35:15,Churn,Cordoba,9,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"Todo muy intuitivo, lo hice desde el celular en un minuto.",UX y experiencia operativa,Positivo,Sí
+R0787,2026-02-18 20:48:35,Churn,Santa Fe,9,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,,,,No
+R0788,2026-02-18 21:25:03,No convertido,Mendoza,10,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,"Es muy cómoda de usar, sin vueltas.",UX y experiencia operativa,Positivo,Sí
+R0789,2026-02-18 21:41:19,Activo,Corrientes,10,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,"Se acreditó al instante, excelente.",Disponibilidad y agilidad,Positivo,Sí
+R0790,2026-02-18 22:01:11,Activo,Cordoba,9,Promotor,,,,,,No
+R0791,2026-02-18 22:40:23,Churn,Cordoba,10,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,"Se acreditó al instante, excelente.",Disponibilidad y agilidad,Positivo,Sí
+R0792,2026-02-19 08:03:36,Activo,Cordoba,10,Promotor,El precio de compra o venta me parece adecuado,Precio,Comprar dólares nunca fue tan sencillo.,UX y experiencia operativa,Positivo,Sí
+R0793,2026-02-19 08:39:06,No convertido,Cordoba,8,Pasivo,,,,,,No
+R0794,2026-02-19 09:06:37,Sin dato,Mendoza,0,Detractor,No me brindan una opción para generar rendimientos en dólares,Rendimientos en USD,,,,No
+R0795,2026-02-19 09:28:56,No convertido,Cordoba,0,Detractor,Tuve problemas para comprar mis dólares,Compra y venta,El cambio de precio entre el inicio y el final de la operación me confundió.,UX y experiencia operativa,Negativo,Sí
+R0796,2026-02-19 10:00:55,Activo,Cordoba,8,Pasivo,,,,,,No
+R0797,2026-02-19 10:04:11,Churn,Cordoba,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,Me gusta lo simple que es el proceso de compra.,UX y experiencia operativa,Positivo,Sí
+R0798,2026-02-19 10:19:53,Activo,San Luis,8,Pasivo,Mejorar el precio de compra o venta,Precio,,,,No
+R0799,2026-02-19 10:26:18,Activo,Cordoba,10,Promotor,,,,,,No
+R0800,2026-02-19 10:46:42,Activo,Buenos Aires,10,Promotor,Puedo transferir mis dólares fácilmente,Transferencias,,,,No
+R0801,2026-02-19 11:06:17,No convertido,CABA,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"La app es clara y simple, no hace falta saber de finanzas.",UX y experiencia operativa,Positivo,Sí
+R0802,2026-02-19 11:19:45,No convertido,Cordoba,5,Detractor,No me brindan una opción para generar rendimientos en dólares,Rendimientos en USD,Le pondría más nota si los dólares rindieran algo.,Evolución del producto,Negativo,Sí
+R0803,2026-02-19 11:48:50,Activo,Cordoba,10,Promotor,El precio de compra o venta me parece adecuado,Precio,Me siento seguro con mis dólares en la app.,Seguridad y normativa,Positivo,Sí
+R0804,2026-02-19 12:12:29,Churn,Tucuman,10,Promotor,El precio de compra o venta me parece adecuado,Precio,"Antes esperaba un día con el MEP, acá es inmediato.",Disponibilidad y agilidad,Positivo,Sí
+R0805,2026-02-19 12:22:01,Activo,Cordoba,10,Promotor,El precio de compra o venta me parece adecuado,Precio,Buena cotización y sin comisiones raras.,Propuesta de valor y precio,Positivo,Sí
+R0806,2026-02-19 12:32:36,Churn,Buenos Aires,7,Pasivo,Brindarme una opción para generar rendimientos con mis dólares,Rendimientos en USD,Falta una cuenta remunerada en dólares.,Evolución del producto,Neutro,Sí
+R0807,2026-02-19 12:53:53,Churn,Neuquen,9,Promotor,El precio de compra o venta me parece adecuado,Precio,El precio es bueno comparado con otras apps.,Propuesta de valor y precio,Positivo,Sí
+R0808,2026-02-19 12:57:23,Churn,Chaco,10,Promotor,,,,,,No
+R0809,2026-02-19 12:59:47,Activo,Santa Fe,10,Promotor,,,,,,No
+R0810,2026-02-19 13:07:44,Activo,CABA,0,Detractor,Tuve problemas para comprar mis dólares,Compra y venta,Sin rendimientos no tiene sentido dejar los dólares acá.,Evolución del producto,Negativo,Sí
+R0811,2026-02-19 13:08:07,Churn,Buenos Aires,10,Promotor,,,Transferir a otro banco fue rápido y sin problemas.,Disponibilidad y agilidad,Positivo,Sí
+R0812,2026-02-19 13:08:57,Activo,Cordoba,7,Pasivo,Brindarme una opción para extraer mis dólares,Extracción,"Sumaría una opción de inversión en dólares, como un fondo.",Evolución del producto,Neutro,Sí
+R0813,2026-02-19 13:56:32,Activo,CABA,10,Promotor,Es la mejor opción para comprar o vender dólares,Precio,"El precio está bien, a veces otras apps están un poco mejor.",Propuesta de valor y precio,Neutro,Sí
+R0814,2026-02-19 14:39:56,Activo,Buenos Aires,10,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,Pude comprar a último momento antes de viajar.,Disponibilidad y agilidad,Positivo,Sí
+R0815,2026-02-19 14:43:51,No convertido,Buenos Aires,10,Promotor,,,,,,No
+R0816,2026-02-19 14:44:44,Activo,Buenos Aires,8,Pasivo,Brindarme una opción para extraer mis dólares,Extracción,Falta una cuenta remunerada en dólares.,Evolución del producto,Neutro,Sí
+R0817,2026-02-19 14:49:00,Activo,Cordoba,10,Promotor,El precio de compra o venta me parece adecuado,Precio,Conviene más que en el banco.,Propuesta de valor y precio,Positivo,Sí
+R0818,2026-02-19 15:57:32,Activo,Cordoba,5,Detractor,No puedo extraer mis dólares,Extracción,,,,Sí
+R0819,2026-02-19 15:57:45,Activo,Rio Negro,10,Promotor,Puedo transferir mis dólares fácilmente,Transferencias,"La acreditación es inmediata, eso es lo mejor.",Disponibilidad y agilidad,Positivo,Sí
+R0820,2026-02-19 16:25:20,Activo,Entre Rios,8,Pasivo,Mejorar el precio de compra o venta,Precio,,,,No
+R0821,2026-02-19 16:57:43,Activo,Buenos Aires,10,Promotor,,,,,,No
+R0822,2026-02-19 17:40:20,Churn,Cordoba,10,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,"Rapidísimo, compré y transferí en el momento.",Disponibilidad y agilidad,Positivo,Sí
+R0823,2026-02-19 17:42:21,Churn,Neuquen,10,Promotor,,,,,,No
+R0824,2026-02-19 17:48:11,No convertido,CABA,10,Promotor,,,,,,No
+R0825,2026-02-19 18:14:19,Activo,Formosa,9,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,Pude comprar a último momento antes de viajar.,Disponibilidad y agilidad,Positivo,Sí
+R0826,2026-02-19 18:41:55,Activo,Tucuman,0,Detractor,,,,,,No
+R0827,2026-02-19 19:51:39,Churn,Corrientes,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,Comprar dólares nunca fue tan sencillo.,UX y experiencia operativa,Positivo,Sí
+R0828,2026-02-19 19:54:16,Churn,Capital Federal,8,Pasivo,,,,,,No
+R0829,2026-02-19 19:55:00,Churn,Cordoba,0,Detractor,Prefiero comprar o vender dólares en otra app o banco,Precio,,,,No
+R0830,2026-02-19 20:27:02,No convertido,Buenos  Aires,10,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,Pude comprar a último momento antes de viajar.,Disponibilidad y agilidad,Positivo,Sí
+R0831,2026-02-19 21:18:48,Activo,Santa Fe,9,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,"Antes esperaba un día con el MEP, acá es inmediato.",Disponibilidad y agilidad,Positivo,Sí
+R0832,2026-02-19 21:23:06,No convertido,Sin dato,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"Práctica y fácil, la recomiendo siempre.",UX y experiencia operativa,Positivo,Sí
+R0833,2026-02-19 21:42:45,Activo,Santa Fe,10,Promotor,,,,,,No
+R0834,2026-02-19 21:59:36,Activo,CABA,10,Promotor,El precio de compra o venta me parece adecuado,Precio,,,,No
+R0835,2026-02-20 08:36:13,Churn,CABA,8,Pasivo,Solucionar mis problemas a la hora de vender mis dólares,Compra y venta,No encontraba dónde ver el comprobante.,UX y experiencia operativa,Negativo,Sí
+R0836,2026-02-20 08:47:31,No convertido,Buenos Aires,1,Detractor,Prefiero comprar o vender dólares en otra app o banco,Precio,La cotización no es competitiva.,Propuesta de valor y precio,Negativo,Sí
+R0837,2026-02-20 09:00:45,No convertido,Sin dato,2,Detractor,Por el precio de compra o venta,Precio,Es más caro que en otras billeteras.,Propuesta de valor y precio,Negativo,Sí
+R0838,2026-02-20 09:02:40,Churn,Neuquen,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"Todo muy intuitivo, lo hice desde el celular en un minuto.",UX y experiencia operativa,Positivo,Sí
+R0839,2026-02-20 10:14:33,Churn,Entre Rios,10,Promotor,,,,,,No
+R0840,2026-02-20 10:26:14,No convertido,CABA,10,Promotor,Es la mejor opción para comprar o vender dólares,Precio,Conviene más que en el banco.,Propuesta de valor y precio,Positivo,Sí
+R0841,2026-02-20 10:41:32,Activo,CABA,10,Promotor,Puedo transferir mis dólares fácilmente,Transferencias,,,,No
+R0842,2026-02-20 11:02:16,Churn,Cordoba,9,Promotor,El precio de compra o venta me parece adecuado,Precio,"El precio está bien, a veces otras apps están un poco mejor.",Propuesta de valor y precio,Neutro,Sí
+R0843,2026-02-20 11:11:02,No convertido,Formosa,10,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,Pude comprar a último momento antes de viajar.,Disponibilidad y agilidad,Positivo,Sí
+R0844,2026-02-20 11:36:12,Churn,Cordoba,10,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,Pude comprar a último momento antes de viajar.,Disponibilidad y agilidad,Positivo,Sí
+R0845,2026-02-20 11:41:27,Activo,La Pampa,10,Promotor,,,,,,No
+R0846,2026-02-20 11:46:43,No convertido,Santa Fe,10,Promotor,,,,,,No
+R0847,2026-02-20 11:50:05,Activo,Mendoza,8,Pasivo,Mejorar el precio de compra o venta,Precio,Falta una cuenta remunerada en dólares.,Evolución del producto,Neutro,Sí
+R0848,2026-02-20 13:07:59,No convertido,Cordoba,8,Pasivo,,,,,,No
+R0849,2026-02-20 13:26:16,Churn,Neuquen,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,,,,No
+R0850,2026-02-20 13:28:50,Activo,Buenos Aires,7,Pasivo,Brindarme una opción para extraer mis dólares,Extracción,,,,No
+R0851,2026-02-20 13:55:12,No convertido,Tierra Del Fuego,4,Detractor,,,,,,No
+R0852,2026-02-20 14:39:22,Activo,Neuquen,6,Detractor,No me brindan una opción para generar rendimientos en dólares,Rendimientos en USD,Me preocupa perder beneficios por comprar dólares.,Seguridad y normativa,Negativo,Sí
+R0853,2026-02-20 14:44:20,Activo,La Rioja,10,Promotor,,,,,,No
+R0854,2026-02-20 14:57:55,Churn,Tucuman,10,Promotor,El precio de compra o venta me parece adecuado,Precio,,,,No
+R0855,2026-02-20 15:20:50,Churn,Tucuman,10,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,Pude comprar a último momento antes de viajar.,Disponibilidad y agilidad,Positivo,No
+R0856,2026-02-20 15:45:53,Activo,Tierra Del Fuego,10,Promotor,Puedo transferir mis dólares fácilmente,Transferencias,"Todo instantáneo, sin demoras.",Disponibilidad y agilidad,Positivo,Sí
+R0857,2026-02-20 15:49:48,Activo,Entre Rios,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"Muy fácil de usar, en pocos pasos compré.",UX y experiencia operativa,Positivo,Sí
+R0858,2026-02-20 16:19:54,Activo,Corrientes,2,Detractor,,,,,,No
+R0859,2026-02-20 16:25:57,Activo,Buenos  Aires,7,Pasivo,Solucionar mis problemas a la hora de comprar mis dólares,Compra y venta,El cambio de precio entre el inicio y el final de la operación me confundió.,UX y experiencia operativa,Negativo,Sí
+R0860,2026-02-20 16:30:14,Activo,Buenos Aires,10,Promotor,Es la mejor opción para comprar o vender dólares,Precio,"Muy buena app, ojalá agreguen inversiones en dólares.",Evolución del producto,Positivo,Sí
+R0861,2026-02-20 16:45:47,Activo,Santa Cruz,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"Práctica y fácil, la recomiendo siempre.",UX y experiencia operativa,Positivo,Sí
+R0862,2026-02-20 18:30:47,Activo,Corrientes,7,Pasivo,,,,,,No
+R0863,2026-02-20 18:43:00,No convertido,Buenos Aires,5,Detractor,No me brindan una opción para generar rendimientos en dólares,Rendimientos en USD,No puedo extraer mis dólares en efectivo.,Evolución del producto,Negativo,Sí
+R0864,2026-02-20 19:10:58,Churn,Santa Fe,9,Promotor,Es la mejor opción para comprar o vender dólares,Precio,,,,Sí
+R0865,2026-02-20 19:36:11,No convertido,Chaco,10,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,"La acreditación es inmediata, eso es lo mejor.",Disponibilidad y agilidad,Positivo,Sí
+R0866,2026-02-20 19:41:35,Activo,Entre Rios,10,Promotor,,,,,,No
+R0867,2026-02-20 20:31:41,Activo,Rio Negro,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"Práctica y fácil, la recomiendo siempre.",UX y experiencia operativa,Positivo,Sí
+R0868,2026-02-20 20:35:42,Churn,Entre Rios,0,Detractor,,,,,,No
+R0869,2026-02-20 20:47:30,Activo,Sin dato,5,Detractor,Por el precio de compra o venta,Precio,El spread es alto comparado con la competencia.,Propuesta de valor y precio,Negativo,Sí
+R0870,2026-02-20 20:59:42,Activo,San Juan,6,Detractor,Prefiero comprar o vender dólares en otra app o banco,Precio,En otras apps el dólar está más barato.,Propuesta de valor y precio,Negativo,Sí
+R0871,2026-02-20 21:07:35,Churn,Santa Fe,10,Promotor,Es la mejor opción para comprar o vender dólares,Precio,Sin comentarios.,Sin tema,Neutro,Sí
+R0872,2026-02-20 22:07:09,Activo,Cordoba,9,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"Es muy cómoda de usar, sin vueltas.",UX y experiencia operativa,Positivo,Sí
+R0873,2026-02-20 22:58:52,Activo,Jujuy,2,Detractor,Tuve problemas para transferir mis dólares,Transferencias,El cambio de precio entre el inicio y el final de la operación me confundió.,UX y experiencia operativa,Negativo,Sí
+R0874,2026-02-21 08:01:07,Churn,Santa Cruz,10,Promotor,Puedo transferir mis dólares fácilmente,Transferencias,"Rapidísimo, compré y transferí en el momento.",Disponibilidad y agilidad,Positivo,Sí
+R0875,2026-02-21 08:07:43,Activo,Chaco,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,Me gusta lo simple que es el proceso de compra.,UX y experiencia operativa,Positivo,Sí
+R0876,2026-02-21 08:11:13,Activo,Salta,10,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,,,,No
+R0877,2026-02-21 09:19:53,Activo,Chaco,10,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,"Todo instantáneo, sin demoras.",Disponibilidad y agilidad,Positivo,Sí
+R0878,2026-02-21 09:20:28,Activo,Corrientes,10,Promotor,Puedo transferir mis dólares fácilmente,Transferencias,"Práctica y fácil, la recomiendo siempre.",UX y experiencia operativa,Positivo,Sí
+R0879,2026-02-21 09:53:25,Activo,Cordoba,10,Promotor,El precio de compra o venta me parece adecuado,Precio,Buena cotización y sin comisiones raras.,Propuesta de valor y precio,Positivo,Sí
+R0880,2026-02-21 09:58:34,Activo,Cordoba,10,Promotor,Puedo transferir mis dólares fácilmente,Transferencias,"Se acreditó al instante, excelente.",Disponibilidad y agilidad,Positivo,Sí
+R0881,2026-02-21 09:58:49,Activo,Salta,10,Promotor,Es la mejor opción para comprar o vender dólares,Precio,Buena cotización y sin comisiones raras.,Propuesta de valor y precio,Positivo,Sí
+R0882,2026-02-21 10:08:17,Churn,Buenos Aires,5,Detractor,,,,,,No
+R0883,2026-02-21 10:21:21,Activo,Neuquen,10,Promotor,Puedo vender dólares fácilmente en la app,Compra y venta,"La app es clara y simple, no hace falta saber de finanzas.",UX y experiencia operativa,Positivo,Sí
+R0884,2026-02-21 10:26:03,No convertido,Cordoba,10,Promotor,,,,,,No
+R0885,2026-02-21 11:09:34,Churn,Cordoba,8,Pasivo,,,,,,No
+R0886,2026-02-21 11:34:32,Activo,Cordoba,5,Detractor,,,,,,No
+R0887,2026-02-21 12:41:18,Activo,Rio Negro,10,Promotor,,,,,,No
+R0888,2026-02-21 12:48:21,No convertido,CABA,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"Práctica y fácil, la recomiendo siempre.",UX y experiencia operativa,Positivo,Sí
+R0889,2026-02-21 12:51:22,No convertido,Santa Fe,1,Detractor,,,,,,No
+R0890,2026-02-21 13:08:22,Activo,Cordoba,10,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,"Rapidísimo, compré y transferí en el momento.",Disponibilidad y agilidad,Positivo,Sí
+R0891,2026-02-21 13:13:13,Activo,Cordoba,5,Detractor,Por el precio de compra o venta,Precio,Es más caro que en otras billeteras.,Propuesta de valor y precio,Negativo,Sí
+R0892,2026-02-21 13:26:18,Churn,Mendoza,10,Promotor,Es la mejor opción para comprar o vender dólares,Precio,Tienen mejor cotización que mi banco.,Propuesta de valor y precio,Positivo,Sí
+R0893,2026-02-21 13:46:24,Activo,Cordoba,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"Es muy cómoda de usar, sin vueltas.",UX y experiencia operativa,Positivo,Sí
+R0894,2026-02-21 14:08:13,Activo,Tucuman,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,,,,No
+R0895,2026-02-21 14:13:30,Activo,Chaco,0,Detractor,Por el precio de compra o venta,Precio,No me dejaron operar y no me dijeron por qué.,Seguridad y normativa,Negativo,Sí
+R0896,2026-02-21 14:30:39,Churn,Santa Fe,8,Pasivo,Brindarme una opción para extraer mis dólares,Extracción,Estaría bueno que los dólares generen algún rendimiento.,Evolución del producto,Neutro,Sí
+R0897,2026-02-21 14:40:01,Activo,Buenos Aires,6,Detractor,,,,,,No
+R0898,2026-02-21 14:48:54,Activo,Buenos Aires,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"La app es clara y simple, no hace falta saber de finanzas.",UX y experiencia operativa,Positivo,Sí
+R0899,2026-02-21 15:43:07,Activo,Chaco,10,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,,,,No
+R0900,2026-02-21 16:16:57,Churn,CABA,10,Promotor,Puedo transferir mis dólares fácilmente,Transferencias,,,,No
+R0901,2026-02-21 16:40:01,Activo,Cordoba,9,Promotor,El precio de compra o venta me parece adecuado,Precio,Nada para agregar.,Sin tema,Neutro,Sí
+R0902,2026-02-21 16:46:10,Activo,Cordoba,10,Promotor,El precio de compra o venta me parece adecuado,Precio,Tienen mejor cotización que mi banco.,Propuesta de valor y precio,Positivo,Sí
+R0903,2026-02-21 16:59:43,Churn,Santa Fe,8,Pasivo,Brindarme una opción para generar rendimientos con mis dólares,Rendimientos en USD,Algunos pasos no son claros y tuve que reintentar.,UX y experiencia operativa,Negativo,Sí
+R0904,2026-02-21 17:03:04,Activo,Cordoba,10,Promotor,El precio de compra o venta me parece adecuado,Precio,"Se acreditó al instante, excelente.",Disponibilidad y agilidad,Positivo,Sí
+R0905,2026-02-21 17:22:55,Churn,Mendoza,10,Promotor,Es la mejor opción para comprar o vender dólares,Precio,Conviene más que en el banco.,Propuesta de valor y precio,Positivo,Sí
+R0906,2026-02-21 17:29:03,Churn,Cordoba,8,Pasivo,Brindarme una opción para extraer mis dólares,Extracción,Quise operar fuera de horario y no pude.,Disponibilidad y agilidad,Negativo,Sí
+R0907,2026-02-21 17:51:48,Churn,Santiago Del Estero,0,Detractor,Prefiero comprar o vender dólares en otra app o banco,Precio,La cotización no es competitiva.,Propuesta de valor y precio,Negativo,Sí
+R0908,2026-02-21 18:04:25,Activo,Sin dato,8,Pasivo,Mejorar el precio de compra o venta,Precio,No encontraba dónde ver el comprobante.,UX y experiencia operativa,Negativo,Sí
+R0909,2026-02-21 18:07:08,Activo,Buenos Aires,7,Pasivo,Mejorar el precio de compra o venta,Precio,"Precio razonable, nada especial.",Propuesta de valor y precio,Neutro,Sí
+R0910,2026-02-21 18:11:34,No convertido,Buenos Aires,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"Excelente experiencia, todo claro y ordenado.",UX y experiencia operativa,Positivo,Sí
+R0911,2026-02-21 18:16:53,Churn,Formosa,10,Promotor,Es la mejor opción para comprar o vender dólares,Precio,Conviene más que en el banco.,Propuesta de valor y precio,Positivo,Sí
+R0912,2026-02-21 18:43:03,Churn,Santa Fe,10,Promotor,,,,,,No
+R0913,2026-02-21 18:49:27,Activo,CABA,10,Promotor,Es la mejor opción para comprar o vender dólares,Precio,El tipo de cambio es justo.,Propuesta de valor y precio,Positivo,No
+R0914,2026-02-21 19:11:45,Churn,Buenos Aires,9,Promotor,,,,,,No
+R0915,2026-02-21 20:24:35,Churn,Mendoza,7,Pasivo,,,,,,No
+R0916,2026-02-21 20:28:54,No convertido,Santa Fe,5,Detractor,,,,,,No
+R0917,2026-02-21 20:46:47,Activo,Buenos  Aires,10,Promotor,,,,,,No
+R0918,2026-02-21 20:54:15,No convertido,Cordoba,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"Excelente experiencia, todo claro y ordenado.",UX y experiencia operativa,Positivo,Sí
+R0919,2026-02-21 20:56:29,Activo,Cordoba,10,Promotor,,,,,,No
+R0920,2026-02-21 21:11:59,Activo,Entre Rios,10,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,Pude comprar a último momento antes de viajar.,Disponibilidad y agilidad,Positivo,Sí
+R0921,2026-02-21 21:19:11,Activo,Neuquen,10,Promotor,Puedo transferir mis dólares fácilmente,Transferencias,"Se acreditó al instante, excelente.",Disponibilidad y agilidad,Positivo,Sí
+R0922,2026-02-21 21:58:37,Churn,Neuquen,6,Detractor,Por el precio de compra o venta,Precio,Me bloquearon la cuenta sin explicación.,Seguridad y normativa,Negativo,Sí
+R0923,2026-02-21 22:01:59,No convertido,Santa Fe,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,,,,No
+R0924,2026-02-21 22:17:40,No convertido,CABA,9,Promotor,,,,,,No
+R0925,2026-02-21 22:20:08,No convertido,CABA,10,Promotor,,,,,,No
+R0926,2026-02-21 22:31:26,Activo,Chaco,9,Promotor,El precio de compra o venta me parece adecuado,Precio,El tipo de cambio es justo.,Propuesta de valor y precio,Positivo,Sí
+R0927,2026-02-21 22:39:25,Activo,Buenos Aires,9,Promotor,,,,,,No
+R0928,2026-02-22 08:02:55,Activo,Neuquen,10,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,"Todo instantáneo, sin demoras.",Disponibilidad y agilidad,Positivo,Sí
+R0929,2026-02-22 08:16:20,Activo,Salta,10,Promotor,Es la mejor opción para comprar o vender dólares,Precio,Tienen mejor cotización que mi banco.,Propuesta de valor y precio,Positivo,Sí
+R0930,2026-02-22 08:26:38,Activo,Ciudad  Autonoma  De  Buenos  Aires,5,Detractor,No puedo extraer mis dólares,Extracción,No puedo extraer mis dólares en efectivo.,Evolución del producto,Negativo,Sí
+R0931,2026-02-22 09:00:27,Activo,Cordoba,8,Pasivo,Brindarme una opción para extraer mis dólares,Extracción,Falta una cuenta remunerada en dólares.,Evolución del producto,Neutro,No
+R0932,2026-02-22 09:40:51,Activo,CABA,10,Promotor,,,,,,No
+R0933,2026-02-22 10:00:40,Activo,Santa Cruz,9,Promotor,Puedo transferir mis dólares fácilmente,Transferencias,,,,Sí
+R0934,2026-02-22 10:04:23,Activo,Buenos Aires,10,Promotor,,,"Muy buena app, ojalá agreguen inversiones en dólares.",Evolución del producto,Positivo,Sí
+R0935,2026-02-22 10:18:10,No convertido,San Luis,0,Detractor,Por el precio de compra o venta,Precio,La cotización no es competitiva.,Propuesta de valor y precio,Negativo,Sí
+R0936,2026-02-22 11:06:56,Activo,Entre Rios,10,Promotor,Puedo transferir mis dólares fácilmente,Transferencias,Transferir a otro banco fue rápido y sin problemas.,Disponibilidad y agilidad,Positivo,Sí
+R0937,2026-02-22 11:13:39,No convertido,Cordoba,9,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"Es muy cómoda de usar, sin vueltas.",UX y experiencia operativa,Positivo,No
+R0938,2026-02-22 11:24:01,No convertido,Tucuman,0,Detractor,Prefiero comprar o vender dólares en otra app o banco,Precio,Es más caro que en otras billeteras.,Propuesta de valor y precio,Negativo,Sí
+R0939,2026-02-22 11:47:55,Activo,Mendoza,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"Excelente experiencia, todo claro y ordenado.",UX y experiencia operativa,Positivo,Sí
+R0940,2026-02-22 11:58:19,No convertido,Tucuman,10,Promotor,Puedo transferir mis dólares fácilmente,Transferencias,Transferir a otro banco fue rápido y sin problemas.,Disponibilidad y agilidad,Positivo,Sí
+R0941,2026-02-22 12:00:54,Activo,Buenos Aires,10,Promotor,Es la mejor opción para comprar o vender dólares,Precio,"Precio razonable, nada especial.",Propuesta de valor y precio,Neutro,Sí
+R0942,2026-02-22 12:12:30,No convertido,Cordoba,5,Detractor,Por el precio de compra o venta,Precio,El spread es alto comparado con la competencia.,Propuesta de valor y precio,Negativo,Sí
+R0943,2026-02-22 12:14:55,Activo,Tucuman,7,Pasivo,Mejorar el precio de compra o venta,Precio,,,,No
+R0944,2026-02-22 12:20:10,No convertido,Jujuy,10,Promotor,,,,,,No
+R0945,2026-02-22 12:26:31,Activo,Corrientes,10,Promotor,Puedo transferir mis dólares fácilmente,Transferencias,"Rapidísimo, compré y transferí en el momento.",Disponibilidad y agilidad,Positivo,Sí
+R0946,2026-02-22 12:47:14,Churn,Buenos Aires,8,Pasivo,Brindarme una opción para generar rendimientos con mis dólares,Rendimientos en USD,Estaría bueno que los dólares generen algún rendimiento.,Evolución del producto,Neutro,Sí
+R0947,2026-02-22 13:04:16,No convertido,Buenos Aires,8,Pasivo,,,,,,No
+R0948,2026-02-22 13:09:39,Activo,Salta,8,Pasivo,,,,,,No
+R0949,2026-02-22 13:29:42,Churn,CABA,10,Promotor,,,,,,No
+R0950,2026-02-22 13:53:37,No convertido,Mendoza,10,Promotor,,,,,,No
+R0951,2026-02-22 14:10:25,Sin dato,Buenos Aires,1,Detractor,,,,,,No
+R0952,2026-02-22 14:34:11,Churn,Rio Negro,7,Pasivo,,,,,,No
+R0953,2026-02-22 14:49:00,Churn,Buenos Aires,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,Comprar dólares nunca fue tan sencillo.,UX y experiencia operativa,Positivo,Sí
+R0954,2026-02-22 14:50:13,Activo,Buenos Aires,10,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,"La acreditación es inmediata, eso es lo mejor.",Disponibilidad y agilidad,Positivo,Sí
+R0955,2026-02-22 15:02:57,No convertido,Cordoba,10,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,"Todo instantáneo, sin demoras.",Disponibilidad y agilidad,Positivo,Sí
+R0956,2026-02-22 15:44:28,Activo,La Pampa,9,Promotor,,,,,,No
+R0957,2026-02-22 16:08:07,Activo,Buenos Aires,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"Excelente experiencia, todo claro y ordenado.",UX y experiencia operativa,Positivo,Sí
+R0958,2026-02-22 16:16:02,Activo,Cordoba,10,Promotor,,,,,,No
+R0959,2026-02-22 16:50:07,Activo,Cordoba,8,Pasivo,Mejorar el precio de compra o venta,Precio,Algunos pasos no son claros y tuve que reintentar.,UX y experiencia operativa,Negativo,Sí
+R0960,2026-02-22 16:50:36,Churn,CABA,10,Promotor,,,,,,No
+R0961,2026-02-22 17:49:57,Churn,Cordoba,9,Promotor,El precio de compra o venta me parece adecuado,Precio,,,,Sí
+R0962,2026-02-22 19:15:45,Churn,Cordoba,0,Detractor,Tuve problemas para comprar mis dólares,Compra y venta,Me costó encontrar la opción de vender.,UX y experiencia operativa,Negativo,Sí
+R0963,2026-02-22 19:16:46,Activo,Santa Fe,8,Pasivo,Brindarme una opción para generar rendimientos con mis dólares,Rendimientos en USD,,,,No
+R0964,2026-02-22 19:17:05,No convertido,Tucuman,8,Pasivo,Mejorar el precio de compra o venta,Precio,,,,No
+R0965,2026-02-22 19:23:40,Activo,Cordoba,0,Detractor,No puedo extraer mis dólares,Extracción,No puedo extraer mis dólares en efectivo.,Evolución del producto,Negativo,Sí
+R0966,2026-02-22 19:26:25,Activo,Cordoba,0,Detractor,,,,,,No
+R0967,2026-02-22 19:37:45,Activo,Cordoba,7,Pasivo,,,,,,No
+R0968,2026-02-22 19:44:39,Activo,Salta,10,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,Pude comprar a último momento antes de viajar.,Disponibilidad y agilidad,Positivo,Sí
+R0969,2026-02-22 20:08:13,Churn,Santiago Del Estero,10,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,"La acreditación es inmediata, eso es lo mejor.",Disponibilidad y agilidad,Positivo,Sí
+R0970,2026-02-22 20:16:28,Churn,Salta,4,Detractor,,,,,,No
+R0971,2026-02-22 20:20:19,Activo,Buenos Aires,5,Detractor,,,,,,No
+R0972,2026-02-22 20:38:59,Churn,Sin dato,10,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,"Rapidísimo, compré y transferí en el momento.",Disponibilidad y agilidad,Positivo,Sí
+R0973,2026-02-22 20:43:06,Activo,Chaco,9,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"Práctica y fácil, la recomiendo siempre.",UX y experiencia operativa,Positivo,Sí
+R0974,2026-02-22 20:52:18,Activo,CABA,4,Detractor,No me brindan una opción para generar rendimientos en dólares,Rendimientos en USD,Me bloquearon la cuenta sin explicación.,Seguridad y normativa,Negativo,Sí
+R0975,2026-02-22 21:39:17,Churn,Neuquen,9,Promotor,El precio de compra o venta me parece adecuado,Precio,Me da confianza operar acá.,Seguridad y normativa,Positivo,Sí
+R0976,2026-02-22 22:46:08,Activo,Córdoba,10,Promotor,,,,,,No
+R0977,2026-02-22 22:46:11,Activo,Mendoza,10,Promotor,El precio de compra o venta me parece adecuado,Precio,El tipo de cambio es justo.,Propuesta de valor y precio,Positivo,Sí
+R0978,2026-02-22 22:52:35,Activo,Santa Cruz,10,Promotor,El precio de compra o venta me parece adecuado,Precio,Buena cotización y sin comisiones raras.,Propuesta de valor y precio,Positivo,Sí
+R0979,2026-02-23 08:24:17,No convertido,Salta,9,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"Práctica y fácil, la recomiendo siempre.",UX y experiencia operativa,Positivo,Sí
+R0980,2026-02-23 08:33:16,Activo,Buenos Aires,4,Detractor,,,,,,No
+R0981,2026-02-23 08:42:45,Activo,Buenos Aires,10,Promotor,,,,,,No
+R0982,2026-02-23 08:51:20,Activo,Mendoza,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"Excelente experiencia, todo claro y ordenado.",UX y experiencia operativa,Positivo,Sí
+R0983,2026-02-23 08:55:19,Activo,Neuquen,10,Promotor,Puedo transferir mis dólares fácilmente,Transferencias,,,,No
+R0984,2026-02-23 09:20:51,Activo,Mendoza,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,Me gusta lo simple que es el proceso de compra.,UX y experiencia operativa,Positivo,Sí
+R0985,2026-02-23 09:43:05,Activo,Formosa,0,Detractor,Prefiero comprar o vender dólares en otra app o banco,Precio,El spread es alto comparado con la competencia.,Propuesta de valor y precio,Negativo,Sí
+R0986,2026-02-23 10:03:08,Activo,Mendoza,8,Pasivo,,,,,,No
+R0987,2026-02-23 10:27:13,Activo,La Pampa,9,Promotor,Puedo transferir mis dólares fácilmente,Transferencias,Transferir a otro banco fue rápido y sin problemas.,Disponibilidad y agilidad,Positivo,Sí
+R0988,2026-02-23 11:17:32,Activo,Neuquen,7,Pasivo,,,,,,No
+R0989,2026-02-23 11:43:33,Activo,CABA,10,Promotor,Puedo transferir mis dólares fácilmente,Transferencias,Pude comprar a último momento antes de viajar.,Disponibilidad y agilidad,Positivo,Sí
+R0990,2026-02-23 11:47:51,Activo,Cordoba,10,Promotor,Puedo vender dólares fácilmente en la app,Compra y venta,,,,No
+R0991,2026-02-23 12:15:10,Churn,Cordoba,10,Promotor,El precio de compra o venta me parece adecuado,Precio,"Se acreditó al instante, excelente.",Disponibilidad y agilidad,Positivo,Sí
+R0992,2026-02-23 12:45:52,Activo,Santiago Del Estero,9,Promotor,El precio de compra o venta me parece adecuado,Precio,El precio es bueno comparado con otras apps.,Propuesta de valor y precio,Positivo,Sí
+R0993,2026-02-23 13:00:01,Activo,Santa Fe,10,Promotor,,,,,,No
+R0994,2026-02-23 13:47:41,Activo,CABA,8,Pasivo,Brindarme una opción para generar rendimientos con mis dólares,Rendimientos en USD,Estaría bueno que los dólares generen algún rendimiento.,Evolución del producto,Neutro,Sí
+R0995,2026-02-23 14:17:20,Activo,San Juan,10,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,,,,No
+R0996,2026-02-23 14:22:38,Activo,Cordoba,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"Muy fácil de usar, en pocos pasos compré.",UX y experiencia operativa,Positivo,Sí
+R0997,2026-02-23 14:36:20,Churn,Salta,10,Promotor,Es la mejor opción para comprar o vender dólares,Precio,"Muy buena app, ojalá agreguen inversiones en dólares.",Evolución del producto,Positivo,Sí
+R0998,2026-02-23 14:49:18,No convertido,Cordoba,8,Pasivo,,,,,,No
+R0999,2026-02-23 15:00:30,Activo,Misiones,10,Promotor,,,,,,No
+R1000,2026-02-23 15:07:57,Activo,Jujuy,9,Promotor,El precio de compra o venta me parece adecuado,Precio,,,,No
+R1001,2026-02-23 15:21:27,Activo,Buenos Aires,10,Promotor,,,,,,No
+R1002,2026-02-23 15:26:13,Activo,Misiones,8,Pasivo,,,,,,No
+R1003,2026-02-23 15:27:13,Activo,Buenos Aires,8,Pasivo,,,,,,No
+R1004,2026-02-23 15:35:46,Churn,Buenos Aires,10,Promotor,Puedo transferir mis dólares fácilmente,Transferencias,,,,No
+R1005,2026-02-23 15:57:55,Churn,Santa  Fe,7,Pasivo,,,,,,No
+R1006,2026-02-23 16:23:14,Churn,Cordoba,0,Detractor,Por el precio de compra o venta,Precio,Es más caro que en otras billeteras.,Propuesta de valor y precio,Negativo,Sí
+R1007,2026-02-23 17:01:35,Activo,Corrientes,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,,,,No
+R1008,2026-02-23 17:15:04,Activo,Buenos Aires,9,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"Es muy cómoda de usar, sin vueltas.",UX y experiencia operativa,Positivo,Sí
+R1009,2026-02-23 18:01:03,Churn,Sin dato,10,Promotor,El precio de compra o venta me parece adecuado,Precio,Me da confianza operar acá.,Seguridad y normativa,Positivo,Sí
+R1010,2026-02-23 18:59:45,Churn,Tucuman,10,Promotor,El precio de compra o venta me parece adecuado,Precio,El precio es bueno comparado con otras apps.,Propuesta de valor y precio,Positivo,No
+R1011,2026-02-23 19:07:27,Churn,Santa Fe,0,Detractor,,,Me costó encontrar la opción de vender.,UX y experiencia operativa,Negativo,Sí
+R1012,2026-02-23 19:07:32,Activo,Buenos Aires,10,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,"Se acreditó al instante, excelente.",Disponibilidad y agilidad,Positivo,Sí
+R1013,2026-02-23 19:16:07,Churn,Buenos Aires,9,Promotor,El precio de compra o venta me parece adecuado,Precio,El precio es bueno comparado con otras apps.,Propuesta de valor y precio,Positivo,Sí
+R1014,2026-02-23 19:18:33,Churn,Misiones,8,Pasivo,,,,,,No
+R1015,2026-02-23 19:40:20,No convertido,Neuquen,9,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,"Todo instantáneo, sin demoras.",Disponibilidad y agilidad,Positivo,Sí
+R1016,2026-02-23 19:45:26,Activo,Santa Fe,8,Pasivo,Mejorar el precio de compra o venta,Precio,,,,Sí
+R1017,2026-02-23 20:59:00,Activo,Salta,10,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,"Todo instantáneo, sin demoras.",Disponibilidad y agilidad,Positivo,Sí
+R1018,2026-02-23 21:16:21,Churn,Buenos Aires,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"Muy fácil de usar, en pocos pasos compré.",UX y experiencia operativa,Positivo,Sí
+R1019,2026-02-23 21:46:05,No convertido,Buenos Aires,10,Promotor,,,,,,No
+R1020,2026-02-23 22:24:31,Churn,Cordoba,10,Promotor,El precio de compra o venta me parece adecuado,Precio,Transferir a otro banco fue rápido y sin problemas.,Disponibilidad y agilidad,Positivo,Sí
+R1021,2026-02-23 22:59:28,Churn,Cordoba,10,Promotor,Puedo transferir mis dólares fácilmente,Transferencias,Pude comprar a último momento antes de viajar.,Disponibilidad y agilidad,Positivo,Sí
+R1022,2026-02-24 08:01:29,Activo,Cordoba,10,Promotor,,,,,,No
+R1023,2026-02-24 08:09:10,Activo,Cordoba,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,,,,No
+R1024,2026-02-24 08:22:30,Activo,Cordoba,7,Pasivo,Brindarme una opción para generar rendimientos con mis dólares,Rendimientos en USD,Me gustaría poder retirar los dólares en efectivo.,Evolución del producto,Neutro,Sí
+R1025,2026-02-24 08:31:39,Activo,Catamarca,10,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,,,,No
+R1026,2026-02-24 08:54:15,Activo,Cordoba,8,Pasivo,,,,,,No
+R1027,2026-02-24 09:05:34,Churn,Santiago Del Estero,8,Pasivo,Brindarme una opción para generar rendimientos con mis dólares,Rendimientos en USD,La operación quedó pendiente un buen rato.,Disponibilidad y agilidad,Negativo,Sí
+R1028,2026-02-24 09:25:40,Churn,Neuquen,10,Promotor,Puedo transferir mis dólares fácilmente,Transferencias,Transferir a otro banco fue rápido y sin problemas.,Disponibilidad y agilidad,Positivo,Sí
+R1029,2026-02-24 09:36:00,Activo,Corrientes,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"La app es clara y simple, no hace falta saber de finanzas.",UX y experiencia operativa,Positivo,Sí
+R1030,2026-02-24 09:47:24,Activo,Buenos Aires,7,Pasivo,,,,,,No
+R1031,2026-02-24 09:58:09,Churn,Mendoza,10,Promotor,El precio de compra o venta me parece adecuado,Precio,,,,Sí
+R1032,2026-02-24 10:12:10,No convertido,Cordoba,7,Pasivo,,,,,,No
+R1033,2026-02-24 10:40:03,Churn,CABA,10,Promotor,Puedo vender dólares fácilmente en la app,Compra y venta,"Excelente experiencia, todo claro y ordenado.",UX y experiencia operativa,Positivo,Sí
+R1034,2026-02-24 11:18:43,No convertido,Catamarca,10,Promotor,,,,,,No
+R1035,2026-02-24 11:20:07,Activo,Buenos Aires,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,Me gusta lo simple que es el proceso de compra.,UX y experiencia operativa,Positivo,Sí
+R1036,2026-02-24 11:31:04,Activo,San Luis,5,Detractor,No me brindan una opción para generar rendimientos en dólares,Rendimientos en USD,No puedo extraer mis dólares en efectivo.,Evolución del producto,Negativo,Sí
+R1037,2026-02-24 11:39:23,Activo,Santa Cruz,10,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,"Antes esperaba un día con el MEP, acá es inmediato.",Disponibilidad y agilidad,Positivo,Sí
+R1038,2026-02-24 12:07:38,Churn,Cordoba,9,Promotor,El precio de compra o venta me parece adecuado,Precio,El tipo de cambio es justo.,Propuesta de valor y precio,Positivo,Sí
+R1039,2026-02-24 12:49:23,No convertido,Santa  Fe,1,Detractor,,,En otras apps el dólar está más barato.,Propuesta de valor y precio,Negativo,Sí
+R1040,2026-02-24 12:54:33,No convertido,Cordoba,8,Pasivo,Evitar demoras en la acreditación de mis dólares,Acreditación,,,,No
+R1041,2026-02-24 13:05:23,Activo,Buenos Aires,9,Promotor,Puedo transferir mis dólares fácilmente,Transferencias,"Antes esperaba un día con el MEP, acá es inmediato.",Disponibilidad y agilidad,Positivo,No
+R1042,2026-02-24 13:08:26,Churn,Chaco,8,Pasivo,Mejorar el precio de compra o venta,Precio,,,,No
+R1043,2026-02-24 13:54:41,Activo,Santa Fe,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,,,,No
+R1044,2026-02-24 14:07:08,Activo,Mendoza,8,Pasivo,,,,,,No
+R1045,2026-02-24 14:12:37,Activo,Buenos Aires,9,Promotor,El precio de compra o venta me parece adecuado,Precio,El precio es bueno comparado con otras apps.,Propuesta de valor y precio,Positivo,Sí
+R1046,2026-02-24 14:14:59,No convertido,Salta,5,Detractor,,,,,,No
+R1047,2026-02-24 14:49:13,Activo,Mendoza,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,Comprar dólares nunca fue tan sencillo.,UX y experiencia operativa,Positivo,Sí
+R1048,2026-02-24 14:55:05,Churn,CABA,10,Promotor,Puedo vender dólares fácilmente en la app,Compra y venta,"Excelente experiencia, todo claro y ordenado.",UX y experiencia operativa,Positivo,No
+R1049,2026-02-24 15:10:14,Activo,Cordoba,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,Me gusta lo simple que es el proceso de compra.,UX y experiencia operativa,Positivo,Sí
+R1050,2026-02-24 15:38:02,Churn,Mendoza,10,Promotor,,,,,,No
+R1051,2026-02-24 16:05:02,No convertido,Buenos Aires,7,Pasivo,,,,,,No
+R1052,2026-02-24 16:07:52,Churn,Mendoza,9,Promotor,El precio de compra o venta me parece adecuado,Precio,Me gusta lo simple que es el proceso de compra.,UX y experiencia operativa,Positivo,Sí
+R1053,2026-02-24 16:11:02,No convertido,Buenos Aires,7,Pasivo,Brindarme una opción para generar rendimientos con mis dólares,Rendimientos en USD,Me gustaría poder retirar los dólares en efectivo.,Evolución del producto,Neutro,Sí
+R1054,2026-02-24 16:17:36,Activo,Buenos Aires,9,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"Excelente experiencia, todo claro y ordenado.",UX y experiencia operativa,Positivo,Sí
+R1055,2026-02-24 16:51:40,Activo,Sin dato,8,Pasivo,Brindarme una opción para generar rendimientos con mis dólares,Rendimientos en USD,Estaría bueno que los dólares generen algún rendimiento.,Evolución del producto,Neutro,Sí
+R1056,2026-02-24 17:04:25,Churn,Santa Fe,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"Es muy cómoda de usar, sin vueltas.",UX y experiencia operativa,Positivo,Sí
+R1057,2026-02-24 17:19:36,Activo,Neuquen,10,Promotor,Es la mejor opción para comprar o vender dólares,Precio,,,,Sí
+R1058,2026-02-24 17:46:23,No convertido,Sin dato,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,Me gusta lo simple que es el proceso de compra.,UX y experiencia operativa,Positivo,Sí
+R1059,2026-02-24 18:13:40,Churn,Buenos Aires,6,Detractor,No puedo extraer mis dólares,Extracción,No puedo extraer mis dólares en efectivo.,Evolución del producto,Negativo,Sí
+R1060,2026-02-24 18:18:43,Activo,Santa Fe,10,Promotor,El precio de compra o venta me parece adecuado,Precio,Buena cotización y sin comisiones raras.,Propuesta de valor y precio,Positivo,No
+R1061,2026-02-24 18:29:14,No convertido,Salta,9,Promotor,,,,,,No
+R1062,2026-02-24 18:39:28,No convertido,Buenos Aires,10,Promotor,El precio de compra o venta me parece adecuado,Precio,Buena cotización y sin comisiones raras.,Propuesta de valor y precio,Positivo,No
+R1063,2026-02-24 19:01:15,No convertido,Cordoba,9,Promotor,,,"Muy buena app, ojalá agreguen inversiones en dólares.",Evolución del producto,Positivo,Sí
+R1064,2026-02-24 19:05:49,Activo,Neuquen,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"Es muy cómoda de usar, sin vueltas.",UX y experiencia operativa,Positivo,Sí
+R1065,2026-02-24 19:07:23,Churn,Neuquen,10,Promotor,El precio de compra o venta me parece adecuado,Precio,Tienen mejor cotización que mi banco.,Propuesta de valor y precio,Positivo,Sí
+R1066,2026-02-24 19:14:39,Churn,Corrientes,10,Promotor,,,,,,No
+R1067,2026-02-24 19:36:20,Activo,Buenos Aires,0,Detractor,,,,,,No
+R1068,2026-02-24 19:38:46,Activo,Formosa,9,Promotor,El precio de compra o venta me parece adecuado,Precio,"La acreditación es inmediata, eso es lo mejor.",Disponibilidad y agilidad,Positivo,Sí
+R1069,2026-02-24 19:56:49,Churn,Neuquen,10,Promotor,Puedo transferir mis dólares fácilmente,Transferencias,"Se acreditó al instante, excelente.",Disponibilidad y agilidad,Positivo,Sí
+R1070,2026-02-24 20:06:41,Activo,Tucuman,0,Detractor,Tuve problemas para transferir mis dólares,Transferencias,,,,No
+R1071,2026-02-24 20:48:01,Activo,Cordoba,10,Promotor,El precio de compra o venta me parece adecuado,Precio,El precio es bueno comparado con otras apps.,Propuesta de valor y precio,Positivo,Sí
+R1072,2026-02-24 20:48:20,No convertido,Corrientes,9,Promotor,,,,,,No
+R1073,2026-02-24 20:49:09,Activo,Misiones,8,Pasivo,Brindarme una opción para generar rendimientos con mis dólares,Rendimientos en USD,No encontraba dónde ver el comprobante.,UX y experiencia operativa,Negativo,Sí
+R1074,2026-02-24 21:11:05,Activo,Mendoza,10,Promotor,Puedo transferir mis dólares fácilmente,Transferencias,,,,No
+R1075,2026-02-24 21:18:39,Activo,Sin dato,8,Pasivo,Brindarme una opción para generar rendimientos con mis dólares,Rendimientos en USD,,,,No
+R1076,2026-02-24 21:33:34,Activo,Chubut,10,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,"Todo instantáneo, sin demoras.",Disponibilidad y agilidad,Positivo,Sí
+R1077,2026-02-24 21:57:51,No convertido,Santa Fe,10,Promotor,El precio de compra o venta me parece adecuado,Precio,"Antes esperaba un día con el MEP, acá es inmediato.",Disponibilidad y agilidad,Positivo,Sí
+R1078,2026-02-24 22:14:46,Activo,CABA,10,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,"Me pidieron documentación, lo resolví sin problema.",Seguridad y normativa,Neutro,Sí
+R1079,2026-02-24 22:17:41,Activo,Jujuy,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"Funciona, aunque podría ser más clara en algunos pasos.",UX y experiencia operativa,Neutro,Sí
+R1080,2026-02-24 22:17:50,Activo,Cordoba,5,Detractor,,,,,,No
+R1081,2026-02-24 22:23:23,Activo,Cordoba,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"Todo muy intuitivo, lo hice desde el celular en un minuto.",UX y experiencia operativa,Positivo,Sí
+R1082,2026-02-24 22:38:30,Churn,Buenos Aires,10,Promotor,Es la mejor opción para comprar o vender dólares,Precio,"Precio razonable, nada especial.",Propuesta de valor y precio,Neutro,Sí
+R1083,2026-02-24 22:51:20,No convertido,Cordoba,10,Promotor,,,,,,No
+R1084,2026-02-25 08:18:48,Churn,Cordoba,10,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,"Todo instantáneo, sin demoras.",Disponibilidad y agilidad,Positivo,Sí
+R1085,2026-02-25 09:16:20,Activo,CABA,5,Detractor,,,,,,No
+R1086,2026-02-25 10:09:20,Activo,Rio Negro,10,Promotor,El precio de compra o venta me parece adecuado,Precio,Buena cotización y sin comisiones raras.,Propuesta de valor y precio,Positivo,Sí
+R1087,2026-02-25 10:14:48,Activo,Tierra Del Fuego,10,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,,,,No
+R1088,2026-02-25 10:44:07,Activo,Chubut,10,Promotor,Es la mejor opción para comprar o vender dólares,Precio,El tipo de cambio es justo.,Propuesta de valor y precio,Positivo,No
+R1089,2026-02-25 11:52:41,Churn,Buenos Aires,10,Promotor,El precio de compra o venta me parece adecuado,Precio,,,,No
+R1090,2026-02-25 12:25:16,Activo,Cordoba,10,Promotor,Es la mejor opción para comprar o vender dólares,Precio,Tienen mejor cotización que mi banco.,Propuesta de valor y precio,Positivo,Sí
+R1091,2026-02-25 12:27:16,Churn,Mendoza,10,Promotor,Puedo vender dólares fácilmente en la app,Compra y venta,"Todo muy intuitivo, lo hice desde el celular en un minuto.",UX y experiencia operativa,Positivo,No
+R1092,2026-02-25 13:43:38,Activo,Buenos Aires,5,Detractor,No me brindan una opción para generar rendimientos en dólares,Rendimientos en USD,"Los dólares quedan quietos, no generan nada.",Evolución del producto,Negativo,No
+R1093,2026-02-25 13:55:10,Activo,Santa Fe,10,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,"Todo instantáneo, sin demoras.",Disponibilidad y agilidad,Positivo,Sí
+R1094,2026-02-25 14:16:49,No convertido,Chaco,10,Promotor,Puedo transferir mis dólares fácilmente,Transferencias,"Antes esperaba un día con el MEP, acá es inmediato.",Disponibilidad y agilidad,Positivo,Sí
+R1095,2026-02-25 14:49:02,No convertido,Rio Negro,10,Promotor,,,,,,No
+R1096,2026-02-25 15:13:20,Activo,Santa Fe,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"Práctica y fácil, la recomiendo siempre.",UX y experiencia operativa,Positivo,Sí
+R1097,2026-02-25 15:21:32,Activo,Cordoba,10,Promotor,Puedo transferir mis dólares fácilmente,Transferencias,"Antes esperaba un día con el MEP, acá es inmediato.",Disponibilidad y agilidad,Positivo,Sí
+R1098,2026-02-25 15:30:41,Churn,Misiones,10,Promotor,Puedo transferir mis dólares fácilmente,Transferencias,"Todo instantáneo, sin demoras.",Disponibilidad y agilidad,Positivo,No
+R1099,2026-02-25 15:33:51,Activo,San Juan,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,,,,No
+R1100,2026-02-25 16:10:05,Churn,Ciudad  Autonoma  De  Buenos  Aires,10,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,"Rapidísimo, compré y transferí en el momento.",Disponibilidad y agilidad,Positivo,No
+R1101,2026-02-25 16:18:01,Activo,Chubut,10,Promotor,El precio de compra o venta me parece adecuado,Precio,El tipo de cambio es justo.,Propuesta de valor y precio,Positivo,Sí
+R1102,2026-02-25 16:20:12,Churn,Santa Fe,7,Pasivo,Mejorar el precio de compra o venta,Precio,,,,No
+R1103,2026-02-25 16:25:38,Churn,Cordoba,10,Promotor,,,,,,No
+R1104,2026-02-25 16:47:11,No convertido,Cordoba,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"Muy fácil de usar, en pocos pasos compré.",UX y experiencia operativa,Positivo,Sí
+R1105,2026-02-25 16:54:26,Activo,Chaco,9,Promotor,El precio de compra o venta me parece adecuado,Precio,"Precio razonable, nada especial.",Propuesta de valor y precio,Neutro,Sí
+R1106,2026-02-25 19:01:36,Activo,Cordoba,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,Me gusta lo simple que es el proceso de compra.,UX y experiencia operativa,Positivo,Sí
+R1107,2026-02-25 19:09:14,Activo,Cordoba,10,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,Transferir a otro banco fue rápido y sin problemas.,Disponibilidad y agilidad,Positivo,Sí
+R1108,2026-02-25 20:01:00,No convertido,Misiones,10,Promotor,Puedo vender dólares fácilmente en la app,Compra y venta,,,,No
+R1109,2026-02-25 20:35:51,No convertido,Cordoba,10,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,"Todo instantáneo, sin demoras.",Disponibilidad y agilidad,Positivo,Sí
+R1110,2026-02-25 21:15:15,Activo,Buenos Aires,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"Es muy cómoda de usar, sin vueltas.",UX y experiencia operativa,Positivo,Sí
+R1111,2026-02-25 21:37:02,Activo,Cordoba,0,Detractor,No me brindan una opción para generar rendimientos en dólares,Rendimientos en USD,Le pondría más nota si los dólares rindieran algo.,Evolución del producto,Negativo,Sí
+R1112,2026-02-26 08:17:47,Churn,Buenos Aires,10,Promotor,El precio de compra o venta me parece adecuado,Precio,"Es muy cómoda de usar, sin vueltas.",UX y experiencia operativa,Positivo,Sí
+R1113,2026-02-26 08:36:58,Activo,Tucuman,9,Promotor,,,,,,No
+R1114,2026-02-26 08:48:41,Churn,Cordoba,2,Detractor,Tuve problemas para comprar mis dólares,Compra y venta,,,,No
+R1115,2026-02-26 08:54:28,Activo,Buenos Aires,10,Promotor,,,,,,No
+R1116,2026-02-26 08:58:38,No convertido,Cordoba,8,Pasivo,,,,,,No
+R1117,2026-02-26 09:18:08,No convertido,CABA,0,Detractor,Prefiero comprar o vender dólares en otra app o banco,Precio,La cotización no es competitiva.,Propuesta de valor y precio,Negativo,Sí
+R1118,2026-02-26 09:27:16,Activo,Catamarca,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"Muy fácil de usar, en pocos pasos compré.",UX y experiencia operativa,Positivo,Sí
+R1119,2026-02-26 09:34:42,Activo,Cordoba,9,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,Comprar dólares nunca fue tan sencillo.,UX y experiencia operativa,Positivo,Sí
+R1120,2026-02-26 10:04:00,Activo,Cordoba,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"Práctica y fácil, la recomiendo siempre.",UX y experiencia operativa,Positivo,Sí
+R1121,2026-02-26 10:40:35,Activo,Cordoba,10,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,"Rapidísimo, compré y transferí en el momento.",Disponibilidad y agilidad,Positivo,Sí
+R1122,2026-02-26 10:48:01,Activo,Santa Fe,8,Pasivo,,,,,,No
+R1123,2026-02-26 11:17:16,No convertido,Cordoba,7,Pasivo,Prefiero comprar o vender dólares en otra app o banco,Precio,"Depende del día, comparo antes de comprar.",Propuesta de valor y precio,Neutro,Sí
+R1124,2026-02-26 11:40:43,Activo,Buenos Aires,10,Promotor,Puedo transferir mis dólares fácilmente,Transferencias,,,,No
+R1125,2026-02-26 12:00:18,Activo,Buenos Aires,8,Pasivo,Mejorar el precio de compra o venta,Precio,"Precio razonable, nada especial.",Propuesta de valor y precio,Neutro,Sí
+R1126,2026-02-26 12:17:46,Churn,Santa Fe,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,,,,No
+R1127,2026-02-26 12:17:49,Churn,Corrientes,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"Es muy cómoda de usar, sin vueltas.",UX y experiencia operativa,Positivo,Sí
+R1128,2026-02-26 12:29:43,Activo,Chaco,8,Pasivo,Evitar demoras en la acreditación de mis dólares,Acreditación,,,,No
+R1129,2026-02-26 12:37:00,Activo,Buenos  Aires,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"Excelente experiencia, todo claro y ordenado.",UX y experiencia operativa,Positivo,No
+R1130,2026-02-26 12:57:39,Activo,Cordoba,10,Promotor,,,,,,No
+R1131,2026-02-26 12:59:02,Activo,Buenos Aires,9,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,,,,Sí
+R1132,2026-02-26 14:07:09,Activo,Buenos Aires,10,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,"Excelente experiencia, todo claro y ordenado.",UX y experiencia operativa,Positivo,No
+R1133,2026-02-26 14:16:47,No convertido,San Luis,9,Promotor,El precio de compra o venta me parece adecuado,Precio,"El precio está bien, a veces otras apps están un poco mejor.",Propuesta de valor y precio,Neutro,Sí
+R1134,2026-02-26 14:36:02,Churn,Neuquen,9,Promotor,El precio de compra o venta me parece adecuado,Precio,,,,No
+R1135,2026-02-26 14:46:24,Activo,Chaco,10,Promotor,Puedo transferir mis dólares fácilmente,Transferencias,Pude comprar a último momento antes de viajar.,Disponibilidad y agilidad,Positivo,Sí
+R1136,2026-02-26 15:08:28,No convertido,Tucuman,9,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,,,,No
+R1137,2026-02-26 15:49:43,No convertido,Sin dato,10,Promotor,Es la mejor opción para comprar o vender dólares,Precio,"Depende del día, comparo antes de comprar.",Propuesta de valor y precio,Neutro,Sí
+R1138,2026-02-26 15:51:46,Activo,CABA,3,Detractor,Por el precio de compra o venta,Precio,La cotización no es competitiva.,Propuesta de valor y precio,Negativo,Sí
+R1139,2026-02-26 16:15:49,No convertido,Cordoba,10,Promotor,El precio de compra o venta me parece adecuado,Precio,,,,No
+R1140,2026-02-26 17:12:33,Activo,Cordoba,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"Muy fácil de usar, en pocos pasos compré.",UX y experiencia operativa,Positivo,Sí
+R1141,2026-02-26 17:17:12,Activo,Entre Rios,10,Promotor,El precio de compra o venta me parece adecuado,Precio,Me siento seguro con mis dólares en la app.,Seguridad y normativa,Positivo,Sí
+R1142,2026-02-26 18:07:15,Churn,Santiago  Del  Estero,10,Promotor,El precio de compra o venta me parece adecuado,Precio,"El precio está bien, a veces otras apps están un poco mejor.",Propuesta de valor y precio,Neutro,Sí
+R1143,2026-02-26 18:07:46,Activo,Cordoba,6,Detractor,,,,,,No
+R1144,2026-02-26 18:09:33,Activo,San Luis,0,Detractor,No me brindan una opción para generar rendimientos en dólares,Rendimientos en USD,Sin rendimientos no tiene sentido dejar los dólares acá.,Evolución del producto,Negativo,Sí
+R1145,2026-02-26 18:16:06,Activo,Buenos  Aires,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"La app es clara y simple, no hace falta saber de finanzas.",UX y experiencia operativa,Positivo,No
+R1146,2026-02-26 18:17:32,Churn,Sin dato,9,Promotor,Puedo transferir mis dólares fácilmente,Transferencias,"Se acreditó al instante, excelente.",Disponibilidad y agilidad,Positivo,Sí
+R1147,2026-02-26 18:23:47,Activo,Cordoba,10,Promotor,El precio de compra o venta me parece adecuado,Precio,El tipo de cambio es justo.,Propuesta de valor y precio,Positivo,Sí
+R1148,2026-02-26 18:31:53,Activo,CABA,10,Promotor,El precio de compra o venta me parece adecuado,Precio,Conviene más que en el banco.,Propuesta de valor y precio,Positivo,Sí
+R1149,2026-02-26 18:38:40,Activo,Salta,0,Detractor,Prefiero comprar o vender dólares en otra app o banco,Precio,,,,No
+R1150,2026-02-26 18:42:55,No convertido,Salta,8,Pasivo,Mejorar el precio de compra o venta,Precio,Estaría bueno que los dólares generen algún rendimiento.,Evolución del producto,Neutro,Sí
+R1151,2026-02-26 19:26:47,Activo,Cordoba,10,Promotor,Es la mejor opción para comprar o vender dólares,Precio,Sin comentarios.,Sin tema,Neutro,Sí
+R1152,2026-02-26 20:04:29,Activo,Sin dato,10,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,Pude comprar a último momento antes de viajar.,Disponibilidad y agilidad,Positivo,Sí
+R1153,2026-02-26 20:04:30,Churn,Capital Federal,9,Promotor,El precio de compra o venta me parece adecuado,Precio,Buena cotización y sin comisiones raras.,Propuesta de valor y precio,Positivo,Sí
+R1154,2026-02-26 20:11:50,Activo,Buenos Aires,10,Promotor,El precio de compra o venta me parece adecuado,Precio,Conviene más que en el banco.,Propuesta de valor y precio,Positivo,Sí
+R1155,2026-02-26 20:15:13,Churn,Buenos Aires,0,Detractor,,,Es más caro que en otras billeteras.,Propuesta de valor y precio,Negativo,Sí
+R1156,2026-02-26 21:35:29,No convertido,Buenos Aires,0,Detractor,,,,,,No
+R1157,2026-02-26 21:51:24,Churn,Entre Rios,7,Pasivo,,,,,,No
+R1158,2026-02-26 22:12:46,Churn,Buenos Aires,10,Promotor,,,,,,No
+R1159,2026-02-27 08:26:51,Activo,Cordoba,10,Promotor,El precio de compra o venta me parece adecuado,Precio,Ok.,Sin tema,Neutro,Sí
+R1160,2026-02-27 08:27:02,Activo,Cordoba,10,Promotor,Puedo vender dólares fácilmente en la app,Compra y venta,,,,No
+R1161,2026-02-27 08:28:09,Activo,Corrientes,10,Promotor,El precio de compra o venta me parece adecuado,Precio,,,,No
+R1162,2026-02-27 08:53:32,No convertido,Buenos Aires,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,,,,No
+R1163,2026-02-27 09:19:58,Activo,Cordoba,10,Promotor,El precio de compra o venta me parece adecuado,Precio,,,,Sí
+R1164,2026-02-27 09:21:59,Activo,Salta,10,Promotor,Es la mejor opción para comprar o vender dólares,Precio,,,,No
+R1165,2026-02-27 09:32:42,Activo,Chaco,10,Promotor,,,,,,No
+R1166,2026-02-27 09:43:48,Churn,Corrientes,9,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"La app es clara y simple, no hace falta saber de finanzas.",UX y experiencia operativa,Positivo,Sí
+R1167,2026-02-27 10:05:42,Activo,Tucuman,10,Promotor,,,,,,No
+R1168,2026-02-27 10:14:26,Activo,Salta,10,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,Pude comprar a último momento antes de viajar.,Disponibilidad y agilidad,Positivo,Sí
+R1169,2026-02-27 10:15:24,Activo,Chaco,10,Promotor,,,Me gusta lo simple que es el proceso de compra.,UX y experiencia operativa,Positivo,Sí
+R1170,2026-02-27 10:17:51,Churn,Cordoba,8,Pasivo,Brindarme una opción para generar rendimientos con mis dólares,Rendimientos en USD,"Sumaría una opción de inversión en dólares, como un fondo.",Evolución del producto,Neutro,Sí
+R1171,2026-02-27 10:20:09,Churn,Cordoba,9,Promotor,Puedo transferir mis dólares fácilmente,Transferencias,,,,No
+R1172,2026-02-27 10:34:56,Churn,Cordoba,10,Promotor,El precio de compra o venta me parece adecuado,Precio,Sin comentarios.,Sin tema,Neutro,Sí
+R1173,2026-02-27 11:58:50,Activo,Corrientes,10,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,"La acreditación es inmediata, eso es lo mejor.",Disponibilidad y agilidad,Positivo,Sí
+R1174,2026-02-27 12:01:34,No convertido,Mendoza,8,Pasivo,,,,,,No
+R1175,2026-02-27 12:20:23,Churn,Santa Fe,10,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,"Rapidísimo, compré y transferí en el momento.",Disponibilidad y agilidad,Positivo,Sí
+R1176,2026-02-27 12:41:25,Activo,Ciudad  Autonoma  De  Buenos  Aires,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,Comprar dólares nunca fue tan sencillo.,UX y experiencia operativa,Positivo,Sí
+R1177,2026-02-27 13:53:57,Activo,CABA,10,Promotor,Puedo transferir mis dólares fácilmente,Transferencias,"Todo instantáneo, sin demoras.",Disponibilidad y agilidad,Positivo,Sí
+R1178,2026-02-27 14:13:16,No convertido,Santa  Cruz,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"Es muy cómoda de usar, sin vueltas.",UX y experiencia operativa,Positivo,Sí
+R1179,2026-02-27 14:27:55,Activo,Buenos  Aires,10,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,Transferir a otro banco fue rápido y sin problemas.,Disponibilidad y agilidad,Positivo,Sí
+R1180,2026-02-27 14:44:51,Activo,Buenos Aires,3,Detractor,Tuve problemas para comprar mis dólares,Compra y venta,El spread es alto comparado con la competencia.,Propuesta de valor y precio,Negativo,Sí
+R1181,2026-02-27 14:44:52,Activo,Chaco,10,Promotor,Puedo transferir mis dólares fácilmente,Transferencias,,,,No
+R1182,2026-02-27 14:52:26,Churn,Cordoba,8,Pasivo,Brindarme una opción para extraer mis dólares,Extracción,La transferencia tardó más de lo esperado.,Disponibilidad y agilidad,Negativo,Sí
+R1183,2026-02-27 15:03:14,Activo,Cordoba,7,Pasivo,Prefiero comprar o vender dólares en otra app o banco,Precio,"Precio razonable, nada especial.",Propuesta de valor y precio,Neutro,Sí
+R1184,2026-02-27 15:05:30,Churn,Tierra Del Fuego,8,Pasivo,Brindarme una opción para generar rendimientos con mis dólares,Rendimientos en USD,Me gustaría poder retirar los dólares en efectivo.,Evolución del producto,Neutro,Sí
+R1185,2026-02-27 15:45:19,Activo,La Rioja,10,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,Pude comprar a último momento antes de viajar.,Disponibilidad y agilidad,Positivo,Sí
+R1186,2026-02-27 16:33:52,Churn,Formosa,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"Es muy cómoda de usar, sin vueltas.",UX y experiencia operativa,Positivo,No
+R1187,2026-02-27 16:38:12,Activo,CABA,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,,,,No
+R1188,2026-02-27 17:15:26,No convertido,Buenos Aires,10,Promotor,,,,,,No
+R1189,2026-02-27 17:22:51,No convertido,Cordoba,7,Pasivo,Solucionar los problemas para transferir mis dólares,Transferencias,Quise operar fuera de horario y no pude.,Disponibilidad y agilidad,Negativo,Sí
+R1190,2026-02-27 17:25:52,Activo,Cordoba,9,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,"Se acreditó al instante, excelente.",Disponibilidad y agilidad,Positivo,Sí
+R1191,2026-02-27 18:52:39,Activo,Cordoba,10,Promotor,El precio de compra o venta me parece adecuado,Precio,Nada para agregar.,Sin tema,Neutro,Sí
+R1192,2026-02-27 19:12:22,Activo,Tucuman,10,Promotor,Puedo transferir mis dólares fácilmente,Transferencias,"La acreditación es inmediata, eso es lo mejor.",Disponibilidad y agilidad,Positivo,No
+R1193,2026-02-27 19:26:19,Churn,Mendoza,10,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,"Rapidísimo, compré y transferí en el momento.",Disponibilidad y agilidad,Positivo,Sí
+R1194,2026-02-27 20:20:56,Activo,Cordoba,10,Promotor,El precio de compra o venta me parece adecuado,Precio,Nada para agregar.,Sin tema,Neutro,Sí
+R1195,2026-02-27 20:30:52,Activo,Buenos Aires,10,Promotor,Puedo transferir mis dólares fácilmente,Transferencias,"Todo instantáneo, sin demoras.",Disponibilidad y agilidad,Positivo,Sí
+R1196,2026-02-27 20:35:07,Activo,Buenos Aires,10,Promotor,Es la mejor opción para comprar o vender dólares,Precio,Tienen mejor cotización que mi banco.,Propuesta de valor y precio,Positivo,Sí
+R1197,2026-02-27 21:06:53,Activo,CABA,10,Promotor,Puedo vender dólares fácilmente en la app,Compra y venta,,,,No
+R1198,2026-02-27 21:10:19,Churn,Cordoba,8,Pasivo,Brindarme una opción para extraer mis dólares,Extracción,Sería útil poder invertir los dólares desde la app.,Evolución del producto,Neutro,Sí
+R1199,2026-02-27 21:11:09,No convertido,Entre Rios,3,Detractor,Por el precio de compra o venta,Precio,,,,No
+R1200,2026-02-27 21:27:34,Activo,Chaco,10,Promotor,El precio de compra o venta me parece adecuado,Precio,"El precio está bien, a veces otras apps están un poco mejor.",Propuesta de valor y precio,Neutro,Sí
+R1201,2026-02-27 21:38:29,Activo,Cordoba,10,Promotor,El precio de compra o venta me parece adecuado,Precio,"Antes esperaba un día con el MEP, acá es inmediato.",Disponibilidad y agilidad,Positivo,Sí
+R1202,2026-02-27 21:48:35,Churn,Santa Fe,0,Detractor,No puedo extraer mis dólares,Extracción,Sin rendimientos no tiene sentido dejar los dólares acá.,Evolución del producto,Negativo,Sí
+R1203,2026-02-27 21:49:40,Churn,Buenos Aires,8,Pasivo,Brindarme una opción para generar rendimientos con mis dólares,Rendimientos en USD,Quise operar fuera de horario y no pude.,Disponibilidad y agilidad,Negativo,Sí
+R1204,2026-02-27 21:56:24,No convertido,Buenos Aires,9,Promotor,Puedo transferir mis dólares fácilmente,Transferencias,"La acreditación es inmediata, eso es lo mejor.",Disponibilidad y agilidad,Positivo,Sí
+R1205,2026-02-27 22:17:01,Activo,Cordoba,10,Promotor,Puedo transferir mis dólares fácilmente,Transferencias,"La acreditación es inmediata, eso es lo mejor.",Disponibilidad y agilidad,Positivo,Sí
+R1206,2026-02-27 22:17:53,Activo,Mendoza,10,Promotor,Puedo transferir mis dólares fácilmente,Transferencias,"La acreditación es inmediata, eso es lo mejor.",Disponibilidad y agilidad,Positivo,Sí
+R1207,2026-02-28 08:54:33,Activo,Mendoza,8,Pasivo,Mejorar el precio de compra o venta,Precio,,,,No
+R1208,2026-02-28 09:25:32,No convertido,Rio Negro,10,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,"Todo instantáneo, sin demoras.",Disponibilidad y agilidad,Positivo,Sí
+R1209,2026-02-28 09:26:29,No convertido,Buenos Aires,4,Detractor,Por el precio de compra o venta,Precio,Es más caro que en otras billeteras.,Propuesta de valor y precio,Negativo,Sí
+R1210,2026-02-28 09:51:45,Activo,Santa Fe,9,Promotor,El precio de compra o venta me parece adecuado,Precio,Pude comprar a último momento antes de viajar.,Disponibilidad y agilidad,Positivo,Sí
+R1211,2026-02-28 09:55:10,Activo,Corrientes,9,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"Es muy cómoda de usar, sin vueltas.",UX y experiencia operativa,Positivo,Sí
+R1212,2026-02-28 10:13:38,Activo,Cordoba,9,Promotor,El precio de compra o venta me parece adecuado,Precio,Conviene más que en el banco.,Propuesta de valor y precio,Positivo,Sí
+R1213,2026-02-28 10:27:57,Activo,Sin dato,10,Promotor,Puedo transferir mis dólares fácilmente,Transferencias,"Se acreditó al instante, excelente.",Disponibilidad y agilidad,Positivo,Sí
+R1214,2026-02-28 10:38:31,No convertido,Santiago Del Estero,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,Me gusta lo simple que es el proceso de compra.,UX y experiencia operativa,Positivo,Sí
+R1215,2026-02-28 10:42:15,No convertido,Chubut,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"La app es clara y simple, no hace falta saber de finanzas.",UX y experiencia operativa,Positivo,Sí
+R1216,2026-02-28 10:50:47,Activo,San Juan,10,Promotor,Es la mejor opción para comprar o vender dólares,Precio,Ok.,Sin tema,Neutro,Sí
+R1217,2026-02-28 11:04:51,No convertido,Buenos Aires,10,Promotor,Puedo vender dólares fácilmente en la app,Compra y venta,,,,No
+R1218,2026-02-28 11:14:03,Activo,Santa Fe,8,Pasivo,Brindarme una opción para generar rendimientos con mis dólares,Rendimientos en USD,Falta una cuenta remunerada en dólares.,Evolución del producto,Neutro,Sí
+R1219,2026-02-28 11:31:04,Churn,Cordoba,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"Es muy cómoda de usar, sin vueltas.",UX y experiencia operativa,Positivo,Sí
+R1220,2026-02-28 11:42:10,Activo,Tucuman,10,Promotor,,,,,,No
+R1221,2026-02-28 12:12:59,Churn,Cordoba,10,Promotor,El precio de compra o venta me parece adecuado,Precio,Sin comentarios.,Sin tema,Neutro,Sí
+R1222,2026-02-28 12:19:33,No convertido,Santa  Cruz,10,Promotor,El precio de compra o venta me parece adecuado,Precio,"Depende del día, comparo antes de comprar.",Propuesta de valor y precio,Neutro,Sí
+R1223,2026-02-28 12:21:38,Churn,Jujuy,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,,,,No
+R1224,2026-02-28 12:35:24,Activo,Buenos Aires,8,Pasivo,Brindarme una opción para generar rendimientos con mis dólares,Rendimientos en USD,Estaría bueno que los dólares generen algún rendimiento.,Evolución del producto,Neutro,Sí
+R1225,2026-02-28 13:03:31,No convertido,Salta,9,Promotor,,,,,,No
+R1226,2026-02-28 13:46:12,Activo,Cordoba,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,,,,No
+R1227,2026-02-28 14:02:49,Churn,Buenos Aires,9,Promotor,,,,,,No
+R1228,2026-02-28 14:17:22,Churn,Formosa,10,Promotor,,,,,,No
+R1229,2026-02-28 14:20:27,No convertido,Tierra Del Fuego,9,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,Me gusta lo simple que es el proceso de compra.,UX y experiencia operativa,Positivo,Sí
+R1230,2026-02-28 14:47:34,Churn,Neuquen,10,Promotor,,,,,,No
+R1231,2026-02-28 14:49:36,Activo,Buenos Aires,10,Promotor,,,,,,No
+R1232,2026-02-28 15:43:09,Activo,Entre Rios,5,Detractor,No me brindan una opción para generar rendimientos en dólares,Rendimientos en USD,Me pidieron justificar ingresos por un monto chico.,Seguridad y normativa,Negativo,Sí
+R1233,2026-02-28 15:51:37,Activo,CABA,9,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"Muy fácil de usar, en pocos pasos compré.",UX y experiencia operativa,Positivo,Sí
+R1234,2026-02-28 16:56:08,Activo,CABA,10,Promotor,Es la mejor opción para comprar o vender dólares,Precio,Nada para agregar.,Sin tema,Neutro,Sí
+R1235,2026-02-28 17:09:12,Churn,Entre Rios,10,Promotor,Es la mejor opción para comprar o vender dólares,Precio,Tienen mejor cotización que mi banco.,Propuesta de valor y precio,Positivo,Sí
+R1236,2026-02-28 17:41:39,No convertido,Cordoba,10,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,Pude comprar a último momento antes de viajar.,Disponibilidad y agilidad,Positivo,Sí
+R1237,2026-02-28 17:53:14,Activo,Tierra Del Fuego,10,Promotor,El precio de compra o venta me parece adecuado,Precio,Ok.,Sin tema,Neutro,Sí
+R1238,2026-02-28 17:53:57,Churn,Chaco,7,Pasivo,Brindarme una opción para generar rendimientos con mis dólares,Rendimientos en USD,Sería útil poder invertir los dólares desde la app.,Evolución del producto,Neutro,Sí
+R1239,2026-02-28 19:16:29,Activo,CABA,10,Promotor,Es la mejor opción para comprar o vender dólares,Precio,Me da confianza operar acá.,Seguridad y normativa,Positivo,Sí
+R1240,2026-02-28 19:34:59,Activo,Buenos Aires,10,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,"Se acreditó al instante, excelente.",Disponibilidad y agilidad,Positivo,Sí
+R1241,2026-02-28 20:17:16,No convertido,Cordoba,8,Pasivo,,,,,,No
+R1242,2026-02-28 20:41:13,Activo,Cordoba,10,Promotor,Puedo comprar dólares fácilmente en la app,Compra y venta,"Muy fácil de usar, en pocos pasos compré.",UX y experiencia operativa,Positivo,Sí
+R1243,2026-02-28 20:48:00,Activo,Santa Cruz,5,Detractor,Por el precio de compra o venta,Precio,El spread es alto comparado con la competencia.,Propuesta de valor y precio,Negativo,Sí
+R1244,2026-02-28 20:54:43,No convertido,Cordoba,8,Pasivo,,,,,,No
+R1245,2026-02-28 21:10:31,Activo,Santa Fe,10,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,"Antes esperaba un día con el MEP, acá es inmediato.",Disponibilidad y agilidad,Positivo,Sí
+R1246,2026-02-28 21:21:01,Activo,Cordoba,10,Promotor,El precio de compra o venta me parece adecuado,Precio,Ok.,Sin tema,Neutro,Sí
+R1247,2026-02-28 21:41:24,Churn,Cordoba,10,Promotor,La acreditación de los dólares en mi cuenta es inmediata,Acreditación,Transferir a otro banco fue rápido y sin problemas.,Disponibilidad y agilidad,Positivo,Sí
+R1248,2026-02-28 21:41:53,Churn,Buenos Aires,10,Promotor,El precio de compra o venta me parece adecuado,Precio,"Se acreditó al instante, excelente.",Disponibilidad y agilidad,Positivo,Sí
+R1249,2026-02-28 21:52:13,Activo,Sin dato,4,Detractor,,,,,,No
+R1250,2026-02-28 21:56:41,No convertido,Buenos Aires,9,Promotor,Puedo vender dólares fácilmente en la app,Compra y venta,"Está bien, cumple con lo que necesito.",UX y experiencia operativa,Neutro,Sí
